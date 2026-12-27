@@ -5,6 +5,7 @@ import json
 import re
 
 from common import CLUB_ORG, DATA, IGNORED, MAIN_REPO, gh, graphql
+from landed import mark
 
 ROSTERS = ["members", "first-year-roster", "gssoc-members", "council", "students"]
 PROFILE = """query($l:String!,$c:String){user(login:$l){login name avatarUrl(size:96) createdAt location
@@ -100,6 +101,7 @@ def main():
             people[user["login"].lower()] = user
     if len(people) < 100:
         raise SystemExit(f"Only {len(people)} accounts loaded; refusing to replace good data")
+    mark(people, {o for owners in json.loads((DATA / "owners.json").read_text()).values() for o in owners})
     known.write_text(json.dumps({k: {**v, "src": sorted(v["src"])} for k, v in sorted(found.items())}, ensure_ascii=False, indent=1) + "\n")
     (DATA / "cache").mkdir(exist_ok=True)
     (DATA / "cache" / "people.json").write_text(json.dumps({"people": people, "missing": missing}))
