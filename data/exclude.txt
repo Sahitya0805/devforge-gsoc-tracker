@@ -1,3 +1,9 @@
 # GitHub usernames to leave off the site, one per line.
 Sahitya0805
 Shristibot
+dhiraj-143r
+nithyarajmudhaliyar
+bhavesh-210
+ssagar1999
+nishtha-agarwal-211
+srishti-thukran
