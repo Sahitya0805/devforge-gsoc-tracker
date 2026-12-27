@@ -79,7 +79,9 @@ def fetch(login):
 
 def main():
     excluded = {l.strip().lower() for l in (DATA / "exclude.txt").read_text().splitlines() if l.strip() and l[0] != "#"}
-    found = {}
+    # Everyone found before stays, even when a source (such as star lists) can't be read this time.
+    known = DATA / "known.json"
+    found = {k: {**v, "src": set(v["src"])} for k, v in json.loads(known.read_text()).items() if k not in excluded} if known.exists() else {}
     for login, label, name in sources():
         key = login.lower()
         if "[bot]" in key or key in IGNORED or key in excluded:
@@ -98,6 +100,7 @@ def main():
             people[user["login"].lower()] = user
     if len(people) < 100:
         raise SystemExit(f"Only {len(people)} accounts loaded; refusing to replace good data")
+    known.write_text(json.dumps({k: {**v, "src": sorted(v["src"])} for k, v in sorted(found.items())}, ensure_ascii=False, indent=1) + "\n")
     (DATA / "cache").mkdir(exist_ok=True)
     (DATA / "cache" / "people.json").write_text(json.dumps({"people": people, "missing": missing}))
     print(len(people), "loaded;", len(missing), "not on GitHub:", [m["login"] for m in missing])

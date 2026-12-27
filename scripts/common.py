@@ -25,6 +25,9 @@ def gh(args, tries=4):
             return run.stdout
         if "HTTP 404" in run.stderr:
             return None
+        if "not accessible by integration" in run.stderr:
+            print("skipped, this token can't read", args[-3] if "--jq" in args else args[0])
+            return None
         time.sleep(4 * (attempt + 1))
     raise RuntimeError(f"gh api {args[:2]} failed: {run.stderr[:300]}")
 
