@@ -26,7 +26,7 @@ Once a season, after the previous programme ends, update the years in `scripts/b
 
 ## How the target works
 
-The target is last year's average: the PRs that people selected by an org for GSoC 2026 got merged there in the season they applied (1 September to the proposal deadline). Members are counted over the same months. It counts people with at least one merged PR and caps each person at 100. Orgs with fewer than three such people last year use their 2022 to 2026 average, and if that is also too few, last year's GSoC-wide average. It's a goal, not a probability of selection.
+The target is last year's average: the PRs that people selected by an org for GSoC 2026 got merged there in the season they applied (1 September to the proposal deadline). Members are rated on their total merged PRs in the org, including older work. It counts people with at least one merged PR and caps each person at 100. Orgs with fewer than three such people last year use their 2022 to 2026 average, and if that is also too few, last year's GSoC-wide average. It's a goal, not a probability of selection.
 
 ## Leave someone out
 

@@ -18,11 +18,11 @@ function drawMembers() {
   const q = $("q").value.toLowerCase().trim(), slug = $("fo").value;
   const list = members.filter(u => (!band || standing(u) === band) && (!slug || u.orgs.some(r => r.o === slug)) &&
     (!q || [u.l, u.n, ...u.orgs.map(r => bySlug[r.o].name)].join(" ").toLowerCase().includes(q)));
-  if (slug) list.sort((a, b) => b.orgs.find(r => r.o === slug).m - a.orgs.find(r => r.o === slug).m);
+  if (slug) list.sort((a, b) => b.orgs.find(r => r.o === slug).all - a.orgs.find(r => r.o === slug).all);
   $("mt").innerHTML = list.slice(0, shownM).map(u => {
     const r = u.orgs.find(x => x.o === slug) || u.orgs[0], g = r && bySlug[r.o], t = g?.target, more = u.orgs.length - 1;
     return `<button class="m" data-m="${esc(u.l)}"><span class="who">${avatar(u, 44)}<div><b>${esc(u.n || u.l)}</b><small>${esc(u.l)}</small></div></span>
-      ${r ? `<span class="line"><span>${esc(bySlug[r.o].name)}</span><span>${r.all} merged</span></span><span class="bar"><i style="width:${Math.min(100, 100 * r.m / t)}%"></i></span><span class="line"><span class="dim">${r.m} this season. Target ${t}, ${BASIS[g.basis]()}</span></span>`
+      ${r ? `<span class="line"><span>${esc(bySlug[r.o].name)}</span><span>${r.all} of ${t} merged</span></span><span class="bar"><i style="width:${Math.min(100, 100 * r.all / t)}%"></i></span><span class="line"><span class="dim">Target is ${BASIS[g.basis]()}</span></span>`
         : `<span class="line"><span class="dim">${plural(u.ext, "PR")} merged outside GSoC orgs</span></span>`}
       <span class="foot">${tag(r ? r.band : "no")}${more > 0 ? `<span>and ${plural(more, "more org")}</span>` : ""}${u.sel ? "<span>Selected in 2026</span>" : ""}</span></button>`;
   }).join("") || '<p class="dim">No members match. Clear the search or filters.</p>';
@@ -50,7 +50,7 @@ function drawOrgs() {
 
 function scale(o, merged) {
   const max = Math.max(...o.vals, merged, o.target), at = v => 100 * Math.sqrt(v / max), x = at(merged);
-  return `<div class="scale" role="img" aria-label="${merged} merged this season. Past selected contributors ranged from ${o.vals[0]} to ${o.vals.at(-1)}.">${o.vals.map(v => `<i style="left:${at(v)}%"></i>`).join("")}<b style="left:${x}%"></b><span style="${x > 55 ? `right:${100 - x}%` : `left:${x}%`}">This season: ${merged}</span></div>
+  return `<div class="scale" role="img" aria-label="${merged} merged in total. Past selected contributors ranged from ${o.vals[0]} to ${o.vals.at(-1)}.">${o.vals.map(v => `<i style="left:${at(v)}%"></i>`).join("")}<b style="left:${x}%"></b><span style="${x > 55 ? `right:${100 - x}%` : `left:${x}%`}">Total: ${merged}</span></div>
     <p class="note">Each grey mark is one person the org selected ${o.basis === "last" ? `in ${meta.year}` : `from ${meta.years[0]} to ${meta.year}`}, by PRs merged in their season (${o.vals[0]} to ${o.vals.at(-1)}).</p>`;
 }
 
@@ -60,8 +60,8 @@ function show(login) {
   const facts = [u.loc, `on GitHub since ${u.j}`, plural(u.r, "original public repo"), plural(u.f, "follower"), u.lang.join(", "), `found as ${u.src.join(", ")}`].filter(Boolean);
   const rows = u.orgs.map(r => {
     const o = bySlug[r.o], p = o.projects;
-    return `<section class="org"><h3>${esc(o.name)} ${tag(r.band)}</h3><p><b>${r.all} merged in total.</b> ${r.m} since 1 September, against a target of ${o.target} (${BASIS[o.basis]()}). ${r.op} open, ${r.cl} closed. Last PR ${day(r.last, true)}.</p>
-      ${o.own ? scale(o, r.m) : `<p class="note">Too few past contributors to compare here, so the target is last year's average across all of GSoC.</p>`}
+    return `<section class="org"><h3>${esc(o.name)} ${tag(r.band)}</h3><p><b>${r.all} merged in total</b>, against a target of ${o.target} (${BASIS[o.basis]()}). ${r.m} of them since 1 September. ${r.op} open, ${r.cl} closed. Last PR ${day(r.last, true)}.</p>
+      ${o.own ? scale(o, r.all) : `<p class="note">Too few past contributors to compare here, so the target is last year's average across all of GSoC.</p>`}
       <p class="note">${plural(p.at(-1), "project")} in 2026, ${p.at(-2)} in 2025. ${o.back}% chance the org returns.</p>
       ${r.tips.length ? `<b>How to improve</b><ul>${r.tips.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       ${r.prs.length ? `<b>Largest merged PRs</b><ul>${r.prs.map(x => `<li><a href="${link(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a> <small>${plural(x.s, "line")}</small></li>`).join("")}</ul>` : ""}</section>`;
