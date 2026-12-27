@@ -1,8 +1,8 @@
-"""Where each member stands among the people contributing to their main repo in an org.
+"""Where each member stands in an org, among the people contributing to the same main repo.
 
 The idea follows GSoC Spy (gsoc-spy.vercel.app): list a repo's recent PRs, leave out maintainers and
 bots, and count per person. Anyone who merges other people's PRs counts as a maintainer too,
-because GitHub hides many memberships. People are then ranked on total merged PRs in that repo."""
+because GitHub hides many memberships. People are then ranked on total merged PRs across all of the org's repos."""
 import collections
 import concurrent.futures as cf
 import datetime as dt
@@ -31,12 +31,12 @@ def main_repos(people, owners):
 
 
 def recent(repo, season):
-    """People who opened a PR since the season began: {login: {merged, opened, staff, known}} and the window start."""
+    """People who opened a PR since the season began: {login: {staff}} and the window start."""
     owner, name = repo.split("/")
     people, mergers, cursor, start = {}, set(), None, season
     for page in range(PAGES):
         data = graphql("""query($o:String!,$n:String!,$c:String){repository(owner:$o,name:$n){pullRequests(first:100,after:$c,orderBy:{field:CREATED_AT,direction:DESC}){
-          pageInfo{hasNextPage endCursor} nodes{createdAt state authorAssociation mergedBy{login} author{__typename login}}}}}""", o=owner, n=name, c=cursor)["repository"]
+          pageInfo{hasNextPage endCursor} nodes{createdAt authorAssociation mergedBy{login} author{__typename login}}}}}""", o=owner, n=name, c=cursor)["repository"]
         if not data:
             return None, None
         prs = data["pullRequests"]
@@ -45,11 +45,8 @@ def recent(repo, season):
                 continue
             if p["mergedBy"] and p["mergedBy"]["login"] != p["author"]["login"]:
                 mergers.add(p["mergedBy"]["login"])
-            one = people.setdefault(p["author"]["login"], {"merged": 0, "opened": 0, "staff": False, "known": False})
-            one["opened"] += 1
-            one["merged"] += p["state"] == "MERGED"
+            one = people.setdefault(p["author"]["login"], {"staff": False})
             one["staff"] |= p["authorAssociation"] in STAFF
-            one["known"] |= p["authorAssociation"] == "CONTRIBUTOR" or p["state"] == "MERGED"
         last = prs["nodes"][-1]["createdAt"][:10] if prs["nodes"] else ""
         if not prs["pageInfo"]["hasNextPage"] or last < season:
             break
@@ -61,13 +58,15 @@ def recent(repo, season):
     return people, start
 
 
-def totals(repo, logins):
-    """All-time merged PRs in the repo for each login."""
-    out = {}
-    for i in range(0, len(logins), 25):
-        part = logins[i:i + 25]
-        data = graphql("{" + " ".join(f'a{j}:search(type:ISSUE,query:"is:pr is:merged repo:{repo} author:{l}"){{issueCount}}' for j, l in enumerate(part)) + "}")
-        out.update({l: data[f"a{j}"]["issueCount"] for j, l in enumerate(part)})
+def totals(owners, logins, season):
+    """Merged PRs across the whole org for each login: {login: {total, season}}."""
+    where, out = " ".join(f"user:{o}" for o in owners), {}
+    for i in range(0, len(logins), 15):
+        part = logins[i:i + 15]
+        data = graphql("{" + " ".join(
+            f'{k}{j}:search(type:ISSUE,query:"is:pr is:merged is:public {where} author:{l}{extra}"){{issueCount}}'
+            for j, l in enumerate(part) for k, extra in (("a", ""), ("s", f" merged:>={season}"))) + "}")
+        out.update({l: {"total": data[f"a{j}"]["issueCount"], "season": data[f"s{j}"]["issueCount"]} for j, l in enumerate(part)})
     return out
 
 
@@ -85,18 +84,14 @@ def neighbours(rows, order, login, hidden):
     return [show(above[-1]) if above else None, show(order[i + 1]) if i + 1 < len(order) else None]
 
 
-def measure(repo, club, season, landed):
+def measure(repo, club, owners, season):
+    """club is {login: {total, season}}, counted from the PRs we already hold so it matches the profile."""
     people, start = recent(repo, season)
     if people is None:
         return None
-    lower = {l.lower(): l for l in people}
-    for l in club:
-        people.setdefault(lower.get(l.lower(), l), {"merged": 0, "opened": 0, "staff": False, "known": True})
     ours = {l.lower() for l in club}
-    people = {l: r for l, r in people.items() if l.lower() in ours or not (r["staff"] or BOTS.search(l))}
-    total = totals(repo, [l for l, r in people.items() if r["known"]])
-    rows = {l: {"total": total.get(l, 0) + landed.get((l.lower(), repo), 0), "season": r["merged"]} for l, r in people.items()}
-    return {"since": start, "rows": rows}
+    others = [l for l, r in people.items() if l.lower() not in ours and not (r["staff"] or BOTS.search(l))]
+    return {"since": start, "rows": {**totals(owners, others, season), **club}}
 
 
 def main():
@@ -106,14 +101,16 @@ def main():
     season = f"{deadline.year - 1}-09-01"
     hidden = {l.strip().lower() for l in (DATA / "exclude.txt").read_text().splitlines() if l.strip() and l[0] != "#"}
     old = json.loads(FILE.read_text()) if FILE.exists() else {}
-    picks, club = main_repos(people, owners), collections.defaultdict(list)
-    for (key, _), repo in picks.items():
-        club[repo].append(people[key]["login"])
-    landed = collections.Counter((key, "/".join(p["url"].split("/")[3:5])) for key, u in people.items() for p in u["prs"] if p.get("hand"))
+    picks, club = main_repos(people, owners), collections.defaultdict(dict)
+    slugs = {}
+    for (key, slug), repo in picks.items():
+        mine = [p for p in people[key]["prs"] if p["owner"] in owners[slug] and p["owner"] != key and p["state"] == "MERGED"]
+        club[repo][people[key]["login"]] = {"total": len(mine), "season": sum(p["merged"][:10] >= season for p in mine)}
+        slugs[repo] = slug
 
     def job(repo):
         try:
-            return repo, measure(repo, club[repo], season, landed)
+            return repo, measure(repo, club[repo], owners[slugs[repo]], season)
         except Exception as error:  # one busy repo must not lose the others; yesterday's ranking stays
             print("kept old ranking for", repo, str(error)[:120])
             return repo, None

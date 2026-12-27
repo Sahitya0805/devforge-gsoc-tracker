@@ -17,7 +17,7 @@ This needs Python 3.11+ and the [GitHub CLI](https://cli.github.com), signed in.
 ```bash
 python3 scripts/collect.py   # find accounts and fetch their public PRs
 python3 scripts/history.py   # projects per year from gsocorganizations.dev
-python3 scripts/standing.py  # rank members in their main repo, takes a few minutes
+python3 scripts/standing.py  # rank members in their orgs, takes a few minutes
 python3 scripts/build.py     # write public/data
 python3 -m unittest discover -s tests
 ```
@@ -36,7 +36,7 @@ Past project counts come from Google and the [GSoC Organizations](https://www.gs
 
 ## Where members stand
 
-Each member is ranked in the repo of that org where they have done most, against everyone who opened a PR there this season, by total merged PRs. Bots and known maintainers are left out. The idea comes from [GSoC Spy](https://gsoc-spy.vercel.app).
+Each member is compared with everyone who opened a PR this season in the repo of that org where the member has done most. The ranking uses total merged PRs across all of the org's repos. Bots and known maintainers are left out. The idea comes from [GSoC Spy](https://gsoc-spy.vercel.app).
 
 ## Leave someone out
 

@@ -82,14 +82,15 @@ class Data(unittest.TestCase):
             self.assertTrue(o["took"] and o["span"][0] <= o["exp"] <= o["span"][1], o["slug"])
 
     def test_standings_make_sense(self):
-        ranks, placed = load("standing"), 0
+        ranks, placed, same = load("standing"), 0, 0
         for m in load("members"):
             for r in m["orgs"]:
                 if "at" in r:
                     placed += 1
                     self.assertTrue(1 <= r["at"]["rank"] <= ranks[r["at"]["repo"]]["people"], m["l"])
-                    self.assertLessEqual(r["at"]["all"], r["all"], m["l"])
+                    same += (r["at"]["all"], r["at"]["m"]) == (r["all"], r["m"])
         self.assertGreater(placed, 50)
+        self.assertGreater(same, 0.9 * placed)   # a repo that failed to load keeps yesterday's ranking
 
     def test_histograms_add_up(self):
         meta = load("meta")

@@ -28,18 +28,21 @@ function drawMembers() {
   const q = $("q").value.toLowerCase().trim(), slug = $("fo").value;
   const list = members.filter(u => (!band || standing(u) === band) && (!slug || u.orgs.some(r => r.o === slug)) &&
     (!q || [u.l, u.n, ...u.orgs.map(r => bySlug[r.o].name)].join(" ").toLowerCase().includes(q)));
-  const pick = u => u.orgs.find(x => x.o === slug) || u.orgs[0], by = $("so").value;
+  const by = $("so").value, spot = r => r?.at?.all ? r.at.rank : 1e9;
+  const pick = u => u.orgs.find(x => x.o === slug) || (by === "pos" ? [...u.orgs].sort((a, b) => spot(a) - spot(b)) : by === "all" ? [...u.orgs].sort((a, b) => b.all - a.all) : u.orgs)[0];
   if (by === "all") list.sort((a, b) => (pick(b)?.all || 0) - (pick(a)?.all || 0));
-  else if (by === "pos") list.sort((a, b) => (pick(a)?.at?.all ? pick(a).at.rank : 1e9) - (pick(b)?.at?.all ? pick(b).at.rank : 1e9));
+  else if (by === "pos") list.sort((a, b) => spot(pick(a)) - spot(pick(b)));
   else if (slug) list.sort((a, b) => b.orgs.find(r => r.o === slug).all - a.orgs.find(r => r.o === slug).all);
   $("mt").innerHTML = list.slice(0, shownM).map(u => {
-    const r = pick(u), g = r && bySlug[r.o], t = g?.target, more = u.orgs.length - 1, a = r?.at?.all ? r.at : null;
-    return `<button class="m" data-m="${esc(u.l)}"><span class="top"><span class="who">${avatar(u, 44)}<span><b>${esc(u.n || u.l)}</b><small>${esc(u.l)}</small></span></span>
-      ${a ? `<span class="rank"><b>${nth(a.rank)}</b><small>of ${num(ranks[a.repo].people)}</small></span>` : ""}</span>
-      ${r ? `<span class="in"><b>${esc(g.name)}</b><small>${a ? `Position in ${esc(a.repo.split("/")[1])}` : "Not ranked until a PR is merged"}</small></span>
-        <span class="goal"><span class="bar"><i style="width:${Math.min(100, 100 * r.all / t)}%"></i></span><span><b>${r.all}</b> merged, target ${t}</span></span>`
-        : `<span class="in"><small>${plural(u.ext, "PR")} merged outside GSoC orgs</small></span>`}
-      <span class="foot">${tag(r ? r.band : "no")}${more > 0 ? `<span>${plural(more, "more org")}</span>` : ""}${u.sel ? "<span>Selected in 2026</span>" : ""}</span></button>`;
+    const first = pick(u), rows = [first, ...u.orgs.filter(r => r !== first)].filter(Boolean).slice(0, 3), more = u.orgs.length - rows.length;
+    return `<button class="m" data-m="${esc(u.l)}"><span class="who">${avatar(u, 44)}<span><b>${esc(u.n || u.l)}</b><small>${esc(u.l)}</small></span>${!first || first.at?.all ? tag(first ? first.band : "no") : ""}</span>
+      ${rows.map(r => {
+        const g = bySlug[r.o], a = r.at?.all ? r.at : null;
+        return `<span class="in"><span class="top"><span><b>${esc(g.name)}</b><small>${r.all ? `<b>${r.all}</b> merged, target ${g.target}` : r.op ? `${plural(r.op, "open PR")}, none merged yet` : "None merged"}</small></span>
+          ${a ? `<span class="rank"><b>${nth(a.rank)}</b><small>of ${num(ranks[a.repo].people)}</small></span>` : tag(r.band)}</span>
+          ${r.all ? `<span class="bar"><i style="width:${Math.min(100, 100 * r.all / g.target)}%"></i></span>` : ""}</span>`;
+      }).join("") || `<span class="in"><small>${plural(u.ext, "PR")} merged outside GSoC orgs</small></span>`}
+      ${more > 0 || u.sel ? `<span class="foot">${more > 0 ? `<span>${plural(more, "more org")}</span>` : ""}${u.sel ? "<span>Selected in 2026</span>" : ""}</span>` : ""}</button>`;
   }).join("") || '<p class="dim">No members match. Clear the search or filters.</p>';
   $("mc").textContent = `Showing ${Math.min(shownM, list.length)} of ${plural(list.length, "account")}`;
   $("mm").hidden = list.length <= shownM;
@@ -75,15 +78,15 @@ function scale(o, merged) {
 function place(r, u) {
   if (!r.at) return "";
   const a = r.at, s = ranks[a.repo], repo = `<a href="https://github.com/${esc(a.repo)}" target="_blank" rel="noopener">${esc(a.repo)}</a>`;
-  if (!a.all) return `<h4>Position</h4><p>Not ranked yet. Nothing is merged in ${repo}, where ${num(s.people)} people are contributing.</p>`;
+  if (!a.all) return `<h4>Position</h4><p>Not ranked yet. Nothing is merged in this org yet. ${num(s.people)} people are contributing to ${repo}.</p>`;
   const me = [a.rank, u.l, a.all, a.m, true], rows = s.top.filter(t => t[0] <= 3 && t[1] !== u.l);
   for (const n of [a.up, me, a.down]) if (n && !rows.some(t => t[1] && t[1] === n[1])) rows.push(n);
   rows.sort((x, y) => x[0] - y[0] || y[2] - x[2] || (y[4] || 0) - (x[4] || 0));
   const max = Math.max(...rows.map(t => t[2]), 1);
-  return `<h4>Position</h4><div class="pos"><b>${nth(a.rank)}</b><span>of ${num(s.people)} contributors in ${repo}, by total merged PRs</span></div>
+  return `<h4>Position</h4><div class="pos"><b>${nth(a.rank)}</b><span>of ${num(s.people)} contributors to ${repo}, by total merged PRs across the org</span></div>
     ${a.up ? `<p>${plural(a.up[2] - a.all, "more merged PR")} to reach ${nth(a.up[0])}.</p>` : ""}
     <ol class="ladder">${rows.map((t, i) => `${i && t[0] - rows[i - 1][0] > 1 ? '<li class="gap" aria-hidden="true"></li>' : ""}<li${t[4] ? ' class="me"' : ""}><b>${t[0]}</b><span>${!t[1] ? "Another contributor" : t[4] ? esc(u.n || u.l) : `<a href="https://github.com/${esc(t[1])}" target="_blank" rel="noopener">${esc(t[1])}</a>`}<i style="width:${Math.max(1, 100 * t[2] / max)}%"></i></span><b>${num(t[2])}</b></li>`).join("")}</ol>
-    <p class="note">${a.m ? `On PRs opened and merged since ${day(s.since)} alone: ${nth(a.fresh)}, with ${a.m}.` : `Nothing opened and merged since ${day(s.since)}.`} This covers everyone who opened a PR there since then, without bots and known maintainers. For other repos or periods, use <a href="https://gsoc-spy.vercel.app/" target="_blank" rel="noopener">GSoC Spy</a>.</p>`;
+    <p class="note">${a.m ? `On PRs merged since 1 September alone: ${nth(a.fresh)}, with ${a.m}.` : "Nothing merged since 1 September."} This compares everyone who opened a PR in that repo since ${day(s.since)}, without bots and known maintainers. For other repos or periods, use <a href="https://gsoc-spy.vercel.app/" target="_blank" rel="noopener">GSoC Spy</a>.</p>`;
 }
 
 function show(login) {
