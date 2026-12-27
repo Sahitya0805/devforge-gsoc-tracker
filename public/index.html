@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MergeBoard</title>
-<meta name="description" content="See which Google Summer of Code orgs DevForge members contribute to, how they compare with past selected contributors, and what to improve.">
+<meta name="description" content="See where every DevForge member stands in their Google Summer of Code org, and how many projects that org is likely to get in 2027.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="MergeBoard">
-<meta property="og:description" content="Members, their GSoC orgs, and how they compare with past selected contributors.">
+<meta property="og:description" content="Where DevForge members stand in their GSoC orgs, and projects expected in 2027.">
 <meta property="og:type" content="website">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&display=swap">
 <link rel="stylesheet" href="/styles.css">
 <script src="/theme.js"></script>
 </head>
@@ -26,30 +26,31 @@
 </div></nav>
 <main id="top">
 <header class="wrap hero">
-  <h1>Merge<b>Board</b></h1>
-  <p class="lead">DevForge members, the Google Summer of Code orgs they contribute to, and how they compare with people selected before.</p>
+  <h1>MergeBoard</h1>
+  <p class="lead">See where every DevForge member stands in their Google Summer of Code org, and how many projects that org is likely to get in 2027.</p>
   <div class="stats" id="stats"></div>
 </header>
-<section class="wrap two">
-  <div class="card"><h2 id="fh">When merges happen</h2><p id="fp" class="dim"></p><div id="hist" class="hist"></div>
-    <p class="key"><span id="k1"></span><span id="k2">By the proposal deadline</span></p></div>
-  <div class="card"><h2>Projects per year</h2><p class="dim" id="pp"></p><div id="years" class="years"></div>
-    <ol class="dates" id="dates"></ol></div>
-</section>
 <section class="wrap" id="members">
   <h2>Members</h2><p id="msum" class="dim"></p>
-  <div class="tools"><input id="q" type="search" placeholder="Search name, GitHub or org" aria-label="Search members" autocomplete="off"><select id="fo" aria-label="Filter by org"><option value="">All orgs</option></select></div>
+  <div class="tools"><input id="q" type="search" placeholder="Search name, GitHub or org" aria-label="Search members" autocomplete="off"><select id="fo" aria-label="Filter by org"><option value="">All orgs</option></select><select id="so" aria-label="Sort members"><option value="">Best standing first</option><option value="pos">Highest position first</option><option value="all">Most merged first</option></select></div>
   <div class="chips" id="fb" role="group" aria-label="Filter by standing"></div>
   <p class="dim count" id="mc" aria-live="polite"></p>
   <div class="grid" id="mt"><p class="dim">Loading members…</p></div>
   <button class="more" id="mm" hidden>Show more</button>
-  <details id="miss" class="card"></details>
+  <details id="miss"></details>
 </section>
 <section class="wrap" id="orgs">
-  <h2>GSoC orgs</h2><p id="osum" class="dim"></p>
-  <div class="tools"><input id="oq" type="search" placeholder="Search org or technology" aria-label="Search orgs" autocomplete="off"><select id="os" aria-label="Sort orgs"><option value="club">Most members here</option><option value="p">Most projects in 2026</option><option value="up">Biggest growth since 2025</option><option value="low">Lowest target</option><option value="exp">Most expected in 2027</option><option value="az">Name</option></select></div>
+  <h2>Projects and orgs</h2><p class="dim" id="pp"></p>
+  <div id="years"></div>
+  <div class="tools"><input id="oq" type="search" placeholder="Search org or technology" aria-label="Search orgs" autocomplete="off"><select id="os" aria-label="Sort orgs"><option value="club">Most members here</option><option value="exp">Most expected in 2027</option><option value="up">Biggest growth since 2025</option><option value="low">Lowest target</option><option value="az">Name</option></select></div>
+  <p id="osum" class="dim count"></p>
   <div class="grid" id="ot"></div>
   <button class="more" id="om" hidden>Show more</button>
+</section>
+<section class="wrap two" id="season">
+  <div><h2 id="fh">When merges happen</h2><p id="fp" class="dim"></p><div id="hist" class="hist"></div>
+    <p class="key"><span id="k1"></span><span id="k2">By the proposal deadline</span></p></div>
+  <div><h2>Dates for 2027</h2><ol class="dates" id="dates"></ol></div>
 </section>
 <section class="wrap" id="method">
   <h2>How it works</h2>

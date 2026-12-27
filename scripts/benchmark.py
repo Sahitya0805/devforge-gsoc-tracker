@@ -21,7 +21,12 @@ from common import DATA, graphql, norm
 LATEST = 2026
 YEARS = range(2022, LATEST + 1)
 API = "https://summerofcode.withgoogle.com/api"
+RENAMED = {"openms": "openms inc"}   # an org's earlier name: the name it uses now
 NOT_USERS = {"about", "gist", "orgs", "search", "users", "topics", "pulls", "issues", "features", "notifications"}
+
+
+def org_key(name):
+    return RENAMED.get(norm(name), norm(name))
 
 
 def get(path):
@@ -117,8 +122,8 @@ def measure(batch, owners, year, deadline):
 def year_job(year):
     owners = json.loads((DATA / "owners.json").read_text())
     slugs = {norm(o["name"]): o["slug"] for o in json.loads((DATA / "gsoc.json").read_text())["orgs"]}
-    items = [{"p": p, "org": slugs[norm(p["organization_name"])], "u": direct_username(p)}
-             for p in projects(year) if norm(p["organization_name"]) in slugs]
+    items = [{"p": p, "org": slugs[org_key(p["organization_name"])], "u": direct_username(p)}
+             for p in projects(year) if org_key(p["organization_name"]) in slugs]
     direct = sum(bool(t["u"]) for t in items)
     resolve([t for t in items if not t["u"]])
     known = [t for t in items if t["u"]]
@@ -137,14 +142,14 @@ def year_job(year):
 def orgs_job():
     orgs = {y: get(f"program/{y}/organizations/") for y in YEARS}
     listing = {y: projects(y) for y in YEARS}
-    counts = {y: collections.Counter(norm(p["organization_name"]) for p in listing[y]) for y in YEARS}
+    counts = {y: collections.Counter(org_key(p["organization_name"]) for p in listing[y]) for y in YEARS}
     keep = [{"slug": o["slug"], "name": o["name"], "tech": o["tech_tags"][:6], "cat": o["categories"], "ideas": o["ideas_link"],
              "guide": o["contributor_guidance_url"], "ai": o["ai_policy_url"], "projects": [counts[y][norm(o["name"])] for y in YEARS]} for o in orgs[LATEST]]
     selected = {direct_username(p).lower(): {"org": p["organization_name"], "title": p["title"]}
                 for p in listing[LATEST] if p.get("github_username") and direct_username(p)}
     (DATA / "gsoc.json").write_text(json.dumps({
         "year": LATEST, "years": list(YEARS), "listed": [len(listing[y]) for y in YEARS], "orgs": keep, "selected": selected,
-        "names": {y: sorted({norm(o["name"]) for o in orgs[y]}) for y in YEARS}, "timeline": milestones(LATEST + 1)}, ensure_ascii=False, indent=1) + "\n")
+        "names": {y: sorted({org_key(o["name"]) for o in orgs[y]}) for y in YEARS}, "timeline": milestones(LATEST + 1)}, ensure_ascii=False, indent=1) + "\n")
     print("orgs", len(keep), "listed", {y: len(listing[y]) for y in YEARS})
 
 

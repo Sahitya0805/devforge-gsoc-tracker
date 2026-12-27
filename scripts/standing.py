@@ -7,11 +7,13 @@ import collections
 import concurrent.futures as cf
 import datetime as dt
 import json
+import re
 
 from common import DATA, graphql
 
 PAGES = 20         # newest 2,000 PRs per repo; the window start is saved when that cuts the season short
 STAFF = {"OWNER", "MEMBER", "COLLABORATOR"}
+BOTS = re.compile(r"bot$|^bot-|^miss-islington$", re.I)   # accounts GitHub lists as people
 FILE = DATA / "standing.json"
 
 
@@ -75,6 +77,14 @@ def rank(rows, login, field):
     return 1 + sum(r[field] > mine for r in rows.values())
 
 
+def neighbours(rows, order, login, hidden):
+    """The closest person with more merged PRs, and the next one down: [rank, login, total, season]."""
+    show = lambda l: [rank(rows, l, "total"), None if l.lower() in hidden else l, rows[l]["total"], rows[l]["season"]]
+    i = order.index(login)
+    above = [l for l in order[:i] if rows[l]["total"] > rows[login]["total"]]
+    return [show(above[-1]) if above else None, show(order[i + 1]) if i + 1 < len(order) else None]
+
+
 def measure(repo, club, season, landed):
     people, start = recent(repo, season)
     if people is None:
@@ -83,7 +93,7 @@ def measure(repo, club, season, landed):
     for l in club:
         people.setdefault(lower.get(l.lower(), l), {"merged": 0, "opened": 0, "staff": False, "known": True})
     ours = {l.lower() for l in club}
-    people = {l: r for l, r in people.items() if l.lower() in ours or not r["staff"]}
+    people = {l: r for l, r in people.items() if l.lower() in ours or not (r["staff"] or BOTS.search(l))}
     total = totals(repo, [l for l, r in people.items() if r["known"]])
     rows = {l: {"total": total.get(l, 0) + landed.get((l.lower(), repo), 0), "season": r["merged"]} for l, r in people.items()}
     return {"since": start, "rows": rows}
@@ -119,7 +129,7 @@ def main():
         top = sorted(rows, key=lambda l: (-rows[l]["total"], -rows[l]["season"], l.lower()))
         out[repo] = {"since": found["since"], "people": len(rows),
                      "top": [[rank(rows, l, "total"), l, rows[l]["total"], rows[l]["season"]] for l in top[:5] if l.lower() not in hidden and rows[l]["total"]],
-                     "club": {l.lower(): [rank(rows, l, "total"), rank(rows, l, "season"), rows[l]["total"], rows[l]["season"]]
+                     "club": {l.lower(): [rank(rows, l, "total"), rank(rows, l, "season"), rows[l]["total"], rows[l]["season"], *neighbours(rows, top, l, hidden)]
                               for l in rows if l.lower() in {c.lower() for c in club[repo]}}}
     FILE.write_text(json.dumps(out, indent=0, sort_keys=True) + "\n")
     print(len(out), "repos ranked,", sum(r["people"] for r in out.values()), "people compared,", sum(r["since"] > season for r in out.values()), "with a shorter window")

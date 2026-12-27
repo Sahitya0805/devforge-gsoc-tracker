@@ -142,7 +142,8 @@ def main(now=None):
     repos = main_repos(raw["people"], json.loads((DATA / "owners.json").read_text()))
     for slug, o in orgs.items():
         h = past["orgs"][slug]
-        o.update(outlook(list(h["years"].values()), past["errors"]), took=len(h["years"]), first=min(h["years"], default=None), page=h["page"], next=h["next"])
+        o.update(outlook(list(h["years"].values()), past["errors"]), took=len(h["years"]), first=min(h["years"], default=None), page=h["page"], next=h["next"],
+                 hist=[h["years"].get(str(y)) for y in range(2016, gsoc["year"] + 1)])
     deadline = dt.date.fromisoformat(gsoc["timeline"]["proposal_deadline"])
     season = f"{deadline.year - 1}-09-01"
     members = []
@@ -167,7 +168,7 @@ def main(now=None):
             repo = repos[key, r["o"]]
             place = standing.get(repo, {}).get("club", {}).get(key)
             if place:
-                r["at"] = {"repo": repo, "rank": place[0], "fresh": place[1], "all": place[2], "m": place[3]}
+                r["at"] = {"repo": repo, "rank": place[0], "fresh": place[1], "all": place[2], "m": place[3], "up": place[4], "down": place[5]}
         rows.sort(key=lambda r: (-RANK[r["band"]], -r["all"], -r["op"]))
         members.append({"l": u["login"], "n": u["name"] or u["roster"] or "", "a": u["avatar"], "loc": u["location"] or "", "j": u["created"][:4],
                         "f": u["followers"], "r": u["repos"], "lang": u["langs"], "src": u["src"], "ext": elsewhere, "orgs": rows,
@@ -180,10 +181,10 @@ def main(now=None):
     meta = {"updated": now.strftime("%Y-%m-%dT%H:%MZ"), "then": then.isoformat(), "year": gsoc["year"], "years": gsoc["years"], "listed": gsoc["listed"],
             "early": groups(early), "final": groups([len(d) for d in dates]), "measuredLatest": len(dates), "measured": len(overall),
             "active": sum(c > 0 for c in overall), "target": target_of([len(d) for d in dates]), "back": back, "timeline": gsoc["timeline"], "season": season, "announced": past["announced"],
-            "expected": round(st.mean(gsoc["listed"][-3:]), -1), "average": round(st.mean(past["totals"].values())), "since": int(min(past["totals"])),
+            "expected": round(st.mean(gsoc["listed"][-3:]), -1), "average": round(st.mean(past["totals"].values())), "since": int(min(past["totals"])), "totals": list(past["totals"].values()),
             "missing": [m for m in raw["missing"] if m["login"].lower() not in aliases]}
     OUT.mkdir(parents=True, exist_ok=True)
-    keep = ("slug", "name", "tech", "cat", "ideas", "guide", "ai", "projects", "vals", "own", "basis", "target", "low", "streak", "back", "avg", "exp", "span", "took", "first", "page", "next")
+    keep = ("slug", "name", "tech", "cat", "ideas", "guide", "ai", "projects", "vals", "own", "basis", "target", "low", "streak", "back", "avg", "exp", "span", "took", "first", "page", "next", "hist")
     write_lines(OUT / "members.json", members)
     (OUT / "standing.json").write_text(json.dumps({r: {k: s[k] for k in ("since", "people", "top")} for r, s in standing.items()}, sort_keys=True) + "\n")
     write_lines(OUT / "orgs.json", [{k: o[k] for k in keep} for o in orgs.values()])
