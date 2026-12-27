@@ -1,0 +1,1 @@
+# GitHub usernames to leave off the site, one per line.

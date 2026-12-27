@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevForge GSoC Tracker</title>
+<meta name="description" content="See which Google Summer of Code orgs DevForge members contribute to, how they compare with past selected contributors, and what to improve.">
+<meta name="theme-color" content="#010107">
+<meta property="og:title" content="DevForge GSoC Tracker">
+<meta property="og:description" content="Members, their GSoC orgs, and how they compare with past selected contributors.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon-32x32.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#members">Skip to members</a>
+<nav aria-label="Main"><div class="wrap">
+  <a class="brand" href="#top"><img src="/logo.png" alt="" width="40" height="40"><span>Dev<b>Forge</b></span></a>
+  <div class="links"><a href="#members">Members</a><a href="#orgs">Orgs</a><a href="#method">How it works</a></div>
+  <a class="pill" href="https://devforge.club">Club site</a>
+</div></nav>
+<main id="top">
+<header class="wrap hero">
+  <h1>GSoC <b>tracker</b></h1>
+  <p class="lead">Every DevForge GitHub account, the Google Summer of Code orgs they contribute to, and how they compare with people selected before.</p>
+  <div class="stats" id="stats"></div>
+</header>
+<section class="wrap two">
+  <div class="card"><h2 id="fh">When merges happen</h2><p id="fp" class="dim"></p><div id="hist" class="hist"></div>
+    <p class="key"><span id="k1"></span><span id="k2">By the proposal deadline</span></p></div>
+  <div class="card"><h2>Projects per year</h2><p class="dim" id="pp"></p><div id="years" class="years"></div>
+    <ol class="dates" id="dates"></ol></div>
+</section>
+<section class="wrap" id="members">
+  <h2>Members</h2><p id="msum" class="dim"></p>
+  <div class="tools"><input id="q" type="search" placeholder="Search name, GitHub or org" aria-label="Search members" autocomplete="off"><select id="fo" aria-label="Filter by org"><option value="">All orgs</option></select></div>
+  <div class="chips" id="fb" role="group" aria-label="Filter by standing"></div>
+  <p class="dim count" id="mc" aria-live="polite"></p>
+  <div class="grid" id="mt"><p class="dim">Loading members…</p></div>
+  <button class="more" id="mm" hidden>Show more</button>
+  <details id="miss" class="card"></details>
+</section>
+<section class="wrap" id="orgs">
+  <h2>GSoC orgs</h2><p id="osum" class="dim"></p>
+  <div class="tools"><input id="oq" type="search" placeholder="Search org or technology" aria-label="Search orgs" autocomplete="off"><select id="os" aria-label="Sort orgs"><option value="club">Most members here</option><option value="p">Most projects in 2026</option><option value="up">Biggest growth since 2025</option><option value="low">Lowest target</option><option value="az">Name</option></select></div>
+  <div class="grid" id="ot"></div>
+  <button class="more" id="om" hidden>Show more</button>
+</section>
+<section class="wrap" id="method">
+  <h2>How it works</h2>
+  <div class="grid how">
+    <div class="card"><h3>What the target is</h3><p>The average number of PRs that people selected by that org had merged there before the proposal deadline, across <span id="yr"></span>. The average counts people with at least one merged PR, and no one counts for more than 100.</p></div>
+    <div class="card"><h3>What each standing means</h3><p><b>Strong:</b> at or above the target. <b>On track:</b> inside the range the org usually selects. <b>Building:</b> something merged, below that range. <b>Open only:</b> PRs waiting, none merged. <b>None merged:</b> all PRs closed.</p></div>
+    <div class="card"><h3>It isn't a probability</h3><p>GSoC doesn't publish how many people apply to each org, so nobody can work out a true percentage. The proposal, mentor contact and project fit also matter, and can't be seen here.</p></div>
+    <div class="card"><h3>Many are selected with none merged</h3><p id="zero"></p></div>
+    <div class="card"><h3>Chance an org returns</h3><p id="rets"></p></div>
+    <div class="card"><h3>Limits of the data</h3><p>GSoC published GitHub usernames only from 2026, so earlier years rely on report links. Orgs with fewer than three people to compare use the GSoC-wide target, and nobody is rated Strong there. Work on GitLab or private servers isn't counted.</p></div>
+  </div>
+</section>
+</main>
+<footer class="wrap"><p>Public data from <a href="https://github.com/NST-DEVFORGE">GitHub</a> and <a href="https://summerofcode.withgoogle.com/">Google Summer of Code</a>. <span id="upd"></span></p><p class="dim">Not affiliated with Google.</p></footer>
+<dialog id="dlg" aria-labelledby="dn"><div id="in"></div></dialog>
+<noscript><p class="wrap">This site needs JavaScript to load the member data.</p></noscript>
+<script src="/app.js" defer></script>
+</body>
+</html>

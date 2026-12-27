@@ -1,0 +1,7475 @@
+{
+ "year": 2026,
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "listed": [
+  1054,
+  904,
+  1127,
+  1191,
+  1096
+ ],
+ "orgs": [
+  {
+   "slug": "boa",
+   "name": "Boa",
+   "tech": [
+    "javascript",
+    "rust"
+   ],
+   "cat": [
+    "Programming languages",
+    "Web"
+   ],
+   "ideas": "https://boajs.dev/roadmap",
+   "guide": "https://boajs.dev/docs/contributing",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "slug": "flare",
+   "name": "FLARE",
+   "tech": [
+    "python",
+    "Sandbox",
+    "ida-pro"
+   ],
+   "cat": [
+    "Security",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/mandiant/flare-gsoc/blob/2026/doc/project-ideas.md",
+   "guide": "https://github.com/mandiant/flare-gsoc/blob/2026/doc/contributor-guidance.md",
+   "ai": null,
+   "projects": [
+    0,
+    4,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "slug": "mit-app-inventor",
+   "name": "MIT App Inventor",
+   "tech": [
+    "javascript",
+    "java",
+    "gwt",
+    "swift"
+   ],
+   "cat": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/mit-cml/appinventor-sources/wiki/Google-Summer-of-Code-2026",
+   "guide": "https://community.appinventor.mit.edu/t/google-summer-of-code-gsoc-2026/163196",
+   "ai": null,
+   "projects": [
+    5,
+    6,
+    5,
+    5,
+    3
+   ]
+  },
+  {
+   "slug": "owasp-foundation",
+   "name": "OWASP Foundation",
+   "tech": [
+    "python",
+    "javascript",
+    "java",
+    "ZAP",
+    "Juice Shop"
+   ],
+   "cat": [
+    "Security"
+   ],
+   "ideas": "https://owasp.org/www-community/initiatives/gsoc/gsoc2026ideas",
+   "guide": null,
+   "ai": null,
+   "projects": [
+    15,
+    11,
+    10,
+    12,
+    26
+   ]
+  },
+  {
+   "slug": "sugar-labs",
+   "name": "Sugar Labs",
+   "tech": [
+    "python",
+    "gtk",
+    "typescript",
+    "javascipt",
+    "LLM"
+   ],
+   "cat": [
+    "End user applications",
+    "Programming languages"
+   ],
+   "ideas": "https://github.com/sugarlabs/GSoC/blob/master/Ideas-2026.md",
+   "guide": "https://github.com/sugarlabs/GSoC",
+   "ai": null,
+   "projects": [
+    9,
+    8,
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "slug": "stear-group",
+   "name": "Ste||ar group",
+   "tech": [
+    "c++",
+    "hpc"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Programming languages"
+   ],
+   "ideas": "https://github.com/STEllAR-GROUP/hpx/wiki/Google-Summer-of-Code-(GSoC)-2026#2026-hpx-project-ideas",
+   "guide": "https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template",
+   "ai": null,
+   "projects": [
+    4,
+    5,
+    4,
+    6,
+    4
+   ]
+  },
+  {
+   "slug": "gprmax",
+   "name": "gprMax",
+   "tech": [
+    "python",
+    "cuda",
+    "openmp",
+    "mpi",
+    "opencl"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/gprMax/GSoC/blob/main/project-ideas-2026.md",
+   "guide": "https://github.com/gprMax/GSoC/blob/main/project-template.md",
+   "ai": null,
+   "projects": [
+    0,
+    4,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "slug": "cbioportal-for-cancer-genomics",
+   "name": "cBioPortal for Cancer Genomics",
+   "tech": [
+    "mysql",
+    "javascript",
+    "java",
+    "react",
+    "typescript"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/cBioPortal/GSoC/issues?q=is%3Aissue%20state%3Aopen%20label%3AGSoC-2026",
+   "guide": "https://github.com/cBioPortal/GSoC",
+   "ai": null,
+   "projects": [
+    2,
+    6,
+    9,
+    3,
+    5
+   ]
+  },
+  {
+   "slug": "learning-unlimited",
+   "name": "Learning Unlimited",
+   "tech": [
+    "python",
+    "javascript",
+    "django",
+    "html",
+    "css"
+   ],
+   "cat": [
+    "End user applications",
+    "Web"
+   ],
+   "ideas": "https://docs.google.com/document/d/e/2PACX-1vQHE4OyXDdhDPkP2X7OWdSjauW_rQi1Fhr3RwEgTrSjDbrHO3nePDCdJkCheeocMrRTdqbHqnmb9WcG/pub",
+   "guide": "https://docs.google.com/document/d/e/2PACX-1vSQrzex-1PlqTGwOiFmiFnGlm1_3ajsf-Wo2z-9hUzJybZQOBD4EraIH_iW7Qn87TPB2SR5O_JX1T6C/pub",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "data-for-the-common-good",
+   "name": "Data for the Common Good",
+   "tech": [
+    "python",
+    "javascript",
+    "kubernetes",
+    "reactjs",
+    "terraform"
+   ],
+   "cat": [
+    "Web",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://chicagopcdc.github.io/GSoC/ideas",
+   "guide": "https://chicagopcdc.github.io/GSoC/proposal",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "slug": "submitty",
+   "name": "Submitty",
+   "tech": [
+    "python",
+    "postgresql",
+    "javascript",
+    "c++",
+    "php"
+   ],
+   "cat": [
+    "End user applications",
+    "Web"
+   ],
+   "ideas": "https://submitty.org/developer/getting_started/project_ideas",
+   "guide": "https://submitty.org/developer/google_summer_of_code/GSoC_application",
+   "ai": null,
+   "projects": [
+    3,
+    3,
+    4,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "synfig",
+   "name": "Synfig",
+   "tech": [
+    "python",
+    "c++",
+    "gtk",
+    "gtkmm"
+   ],
+   "cat": [
+    "Media"
+   ],
+   "ideas": "https://github.com/synfig/synfig-docs-dev/blob/master/docs/gsoc/2026/ideas.rst",
+   "guide": "https://synfig-docs-dev.readthedocs.io/en/latest/gsoc/2026/getting-started.html",
+   "ai": null,
+   "projects": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "slug": "omegaup",
+   "name": "omegaUp",
+   "tech": [
+    "python",
+    "mysql",
+    "php",
+    "typescript",
+    "vue.js"
+   ],
+   "cat": [
+    "End user applications",
+    "Web"
+   ],
+   "ideas": "https://github.com/omegaup/omegaup/blob/main/frontend/www/docs/Google-Summer-of-Code-2026.md",
+   "guide": "https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2025",
+   "ai": null,
+   "projects": [
+    1,
+    3,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "slug": "ruby",
+   "name": "Ruby",
+   "tech": [
+    "c",
+    "java",
+    "ruby on rails",
+    "ruby",
+    "rubygems"
+   ],
+   "cat": [
+    "Programming languages",
+    "Web"
+   ],
+   "ideas": "https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List-(2026)",
+   "guide": "https://github.com/rubygsoc/rubygsoc/wiki/Getting-Involved",
+   "ai": null,
+   "projects": [
+    3,
+    4,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "slug": "aboutcode",
+   "name": "AboutCode",
+   "tech": [
+    "python",
+    "javascript",
+    "Django+PostgreSQL",
+    "C/Rust/Go"
+   ],
+   "cat": [
+    "Security",
+    "Development tools"
+   ],
+   "ideas": "https://github.com/aboutcode-org/aboutcode/wiki/GSOC-2026-project-ideas",
+   "guide": "https://github.com/aboutcode-org/aboutcode/wiki/GSOC-2026",
+   "ai": null,
+   "projects": [
+    5,
+    2,
+    4,
+    5,
+    2
+   ]
+  },
+  {
+   "slug": "konflux",
+   "name": "Konflux",
+   "tech": [
+    "python",
+    "go",
+    "docker",
+    "kubernetes",
+    "tekton"
+   ],
+   "cat": [
+    "Infrastructure and cloud",
+    "Development tools"
+   ],
+   "ideas": "https://github.com/konflux-ci/community/wiki/Google-Summer-of-Code-&-Outreachy-Project-Ideas-%E2%80%90-2026",
+   "guide": null,
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "librehealth",
+   "name": "LibreHealth",
+   "tech": [
+    "python",
+    "javascript",
+    "android",
+    "java",
+    "dart/flutter"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://forums.librehealth.io/ideas",
+   "guide": "https://forums.librehealth.io/t/readme-making-a-successful-gsoc-proposal/4359",
+   "ai": null,
+   "projects": [
+    4,
+    5,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "slug": "rocketchat",
+   "name": "rocket.chat",
+   "tech": [
+    "javascript",
+    "typescript",
+    "node",
+    "LLM",
+    "generative ai"
+   ],
+   "cat": [
+    "Social and communication",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/RocketChat/google-summer-of-code/blob/main/google-summer-of-code-2026.md#-project-ideas",
+   "guide": "https://github.com/RocketChat/google-summer-of-code/blob/main/google-summer-of-code-2026.md#how-to-apply",
+   "ai": null,
+   "projects": [
+    12,
+    10,
+    17,
+    19,
+    10
+   ]
+  },
+  {
+   "slug": "gnu-compiler-collection-gcc",
+   "name": "GNU Compiler Collection (GCC)",
+   "tech": [
+    "c/c++",
+    "gnu make",
+    "gnu autotools"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "ideas": "https://gcc.gnu.org/wiki/SummerOfCode",
+   "guide": "https://gcc.gnu.org/wiki/SummerOfCode",
+   "ai": null,
+   "projects": [
+    3,
+    6,
+    7,
+    6,
+    5
+   ]
+  },
+  {
+   "slug": "gnome-foundation",
+   "name": "GNOME Foundation",
+   "tech": [
+    "c",
+    "linux",
+    "rust",
+    "gtk",
+    "Flatpak"
+   ],
+   "cat": [
+    "Operating systems",
+    "Development tools"
+   ],
+   "ideas": "https://gsoc.gnome.org/2026/",
+   "guide": "https://gsoc.gnome.org",
+   "ai": null,
+   "projects": [
+    9,
+    9,
+    8,
+    5,
+    6
+   ]
+  },
+  {
+   "slug": "django-software-foundation-8o",
+   "name": "Django Software Foundation",
+   "tech": [
+    "python",
+    "django"
+   ],
+   "cat": [
+    "Web"
+   ],
+   "ideas": "https://code.djangoproject.com/wiki/SummerOfCode2026",
+   "guide": "https://code.djangoproject.com/wiki/SummerOfCode2026",
+   "ai": null,
+   "projects": [
+    2,
+    1,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "slug": "zulip",
+   "name": "Zulip",
+   "tech": [
+    "python",
+    "django",
+    "flutter",
+    "css",
+    "typescript"
+   ],
+   "cat": [
+    "End user applications",
+    "Social and communication"
+   ],
+   "ideas": "https://zulip.readthedocs.io/en/latest/outreach/gsoc.html",
+   "guide": "https://zulip.readthedocs.io/en/latest/outreach/apply.html",
+   "ai": null,
+   "projects": [
+    15,
+    13,
+    17,
+    12,
+    11
+   ]
+  },
+  {
+   "slug": "open-healthcare-network",
+   "name": "Open HealthCare Network",
+   "tech": [
+    "python",
+    "django",
+    "react",
+    "typescript",
+    "NextJs"
+   ],
+   "cat": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "ideas": "https://github.com/ohcnetwork/care_fe/issues?q=is%3Aissue%20state%3Aopen%20label%3AGSoC",
+   "guide": "https://oss.ohc.network/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    3,
+    4,
+    1
+   ]
+  },
+  {
+   "slug": "circuitverseorg",
+   "name": "CircuitVerse.org",
+   "tech": [
+    "javascript",
+    "ruby",
+    "rails",
+    "canvas",
+    "vue"
+   ],
+   "cat": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "ideas": "https://github.com/CircuitVerse/CircuitVerse/wiki/GSoC'26-Project-List",
+   "guide": "https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit",
+   "ai": null,
+   "projects": [
+    4,
+    4,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "slug": "learning-equality",
+   "name": "Learning Equality",
+   "tech": [
+    "python",
+    "javascript",
+    "django",
+    "vue.js"
+   ],
+   "cat": [
+    "End user applications",
+    "Other"
+   ],
+   "ideas": "https://docs.google.com/document/d/e/2PACX-1vShAAywLDbBu5WH-Wv44rxetISCOQmHxBwxDw63Nt_OcpPVIZW2jjT8sd_GLTpeNvspze8W-_c9JUdl/pub",
+   "guide": "https://learningequality.org/r/gsoc-contributor-guidelines",
+   "ai": null,
+   "projects": [
+    3,
+    3,
+    4,
+    5,
+    3
+   ]
+  },
+  {
+   "slug": "uc-ospo",
+   "name": "UC OSPO",
+   "tech": [
+    "python",
+    "javascript",
+    "c/c++",
+    "machine learning",
+    "pytorch"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://ucsc-ospo.github.io/osre26/#projects",
+   "guide": "https://ucsc-ospo.github.io/osre26/#forstudents",
+   "ai": null,
+   "projects": [
+    9,
+    14,
+    16,
+    15,
+    15
+   ]
+  },
+  {
+   "slug": "nixos-foundation",
+   "name": "NixOS Foundation",
+   "tech": [
+    "git",
+    "nix"
+   ],
+   "cat": [
+    "Programming languages",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://github.com/NixOS/GSoC/blob/main/ideas/2026.md",
+   "guide": "https://github.com/NixOS/GSoC/blob/main/contributor-guide.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    3,
+    0,
+    4
+   ]
+  },
+  {
+   "slug": "open-genome-informatics",
+   "name": "Open Genome Informatics",
+   "tech": [
+    "python",
+    "react",
+    "r-project",
+    "graph",
+    "angular"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://gmod.org/wiki/GSOC_Project_Ideas_2026",
+   "guide": "http://gmod.org/wiki/GSoC",
+   "ai": null,
+   "projects": [
+    2,
+    1,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "scummvm",
+   "name": "ScummVM",
+   "tech": [
+    "python",
+    "opengl",
+    "c++",
+    "assembly",
+    "sdl"
+   ],
+   "cat": [
+    "End user applications",
+    "Media"
+   ],
+   "ideas": "https://www.scummvm.org/gsoc-2026-ideas",
+   "guide": "https://wiki.scummvm.org/index.php/GSoC_Application",
+   "ai": null,
+   "projects": [
+    3,
+    4,
+    2,
+    5,
+    4
+   ]
+  },
+  {
+   "slug": "internet-archive",
+   "name": "Internet Archive",
+   "tech": [
+    "python",
+    "javascript",
+    "go",
+    "elasticsearch",
+    "hadoop"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Media"
+   ],
+   "ideas": "https://docs.google.com/document/d/1EjzrHVapOZuzdI_Qqd_ravaTgiDWnxlMRbjjbzfd_-I/edit?tab=t.0",
+   "guide": null,
+   "ai": null,
+   "projects": [
+    0,
+    5,
+    2,
+    5,
+    3
+   ]
+  },
+  {
+   "slug": "cncf",
+   "name": "CNCF",
+   "tech": [
+    "prometheus",
+    "kubernetes",
+    "OpenTelemetry",
+    "envoy"
+   ],
+   "cat": [
+    "Data",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://github.com/cncf/mentoring/blob/main/programs/summerofcode/2026.md",
+   "guide": "https://github.com/cncf/mentoring",
+   "ai": null,
+   "projects": [
+    16,
+    14,
+    11,
+    11,
+    5
+   ]
+  },
+  {
+   "slug": "mariadb",
+   "name": "MariaDB",
+   "tech": [
+    "python",
+    "c/c++",
+    "perl",
+    "databases"
+   ],
+   "cat": [
+    "Data"
+   ],
+   "ideas": "https://mariadb.com/docs/general-resources/community/contributing-participating/google-summers-of-code/google-summer-of-code-2026",
+   "guide": "",
+   "ai": null,
+   "projects": [
+    6,
+    5,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "slug": "erofs-filesystem",
+   "name": "EROFS filesystem",
+   "tech": [
+    "c",
+    "android",
+    "linux kernel",
+    "Containerd",
+    "gVisor"
+   ],
+   "cat": [
+    "Operating systems",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://erofs.docs.kernel.org/en/latest/gsoc.html",
+   "guide": null,
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "kubeflow",
+   "name": "Kubeflow",
+   "tech": [
+    "python",
+    "go",
+    "kubernetes",
+    "typescript",
+    "YAML"
+   ],
+   "cat": [
+    "Infrastructure and cloud",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://www.kubeflow.org/events/upcoming-events/gsoc-2026/",
+   "guide": null,
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    8,
+    11,
+    8
+   ]
+  },
+  {
+   "slug": "openmrs",
+   "name": "OpenMRS",
+   "tech": [
+    "mysql",
+    "javascript",
+    "java",
+    "reactjs",
+    "fhir"
+   ],
+   "cat": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "ideas": "https://openmrs.atlassian.net/wiki/spaces/RES/pages/752844801/Summer+of+Code+2026",
+   "guide": "https://wiki.openmrs.org/display/RES/GSoC+-+Proposal+Guidelines",
+   "ai": null,
+   "projects": [
+    5,
+    9,
+    6,
+    8,
+    7
+   ]
+  },
+  {
+   "slug": "eclipse-foundation",
+   "name": "Eclipse Foundation",
+   "tech": [
+    "java",
+    "rtos",
+    "eclipsejavaide",
+    "jakartaee",
+    "softwaredefinedvehicles"
+   ],
+   "cat": [
+    "Programming languages",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://gitlab.eclipse.org/eclipsefdn/emo-team/gsoc-at-the-ef/-/issues/?sort=created_date&state=opened&label_name%5B%5D=GSoC%202026&first_page_size=100",
+   "guide": "https://gitlab.eclipse.org/eclipsefdn/emo-team/gsoc-at-the-ef/-/blob/main/README.md",
+   "ai": null,
+   "projects": [
+    5,
+    6,
+    5,
+    5,
+    6
+   ]
+  },
+  {
+   "slug": "tardis-rt-collaboration",
+   "name": "TARDIS RT Collaboration",
+   "tech": [
+    "python",
+    "numba",
+    "numpy",
+    "jupyter",
+    "pandas"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://tardis-sn.github.io/summer_of_code/ideas/",
+   "guide": "https://tardis-sn.github.io/summer_of_code/gsoc_home/",
+   "ai": null,
+   "projects": [
+    4,
+    6,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "slug": "dart",
+   "name": "Dart",
+   "tech": [
+    "flutter",
+    "dart"
+   ],
+   "cat": [
+    "Programming languages"
+   ],
+   "ideas": "https://github.com/dart-lang/sdk/blob/main/docs/gsoc/Dart-GSoC-2026-Project-Ideas.md",
+   "guide": "https://github.com/dart-lang/sdk/blob/main/docs/gsoc/Dart-GSoC-2025-Project-Ideas.md",
+   "ai": null,
+   "projects": [
+    3,
+    2,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "slug": "llvm-compiler-infrastructure",
+   "name": "LLVM Compiler Infrastructure",
+   "tech": [
+    "llvm",
+    "c++",
+    "clang",
+    "mlir"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "ideas": "https://llvm.org/OpenProjects.html",
+   "guide": "https://discourse.llvm.org/t/gsoc-2026-projects-proposals-and-other-information/89967",
+   "ai": null,
+   "projects": [
+    13,
+    20,
+    12,
+    13,
+    11
+   ]
+  },
+  {
+   "slug": "humanai",
+   "name": "HumanAI",
+   "tech": [
+    "python",
+    "machine learning",
+    "c++",
+    "data analysis",
+    "artificial intelligence"
+   ],
+   "cat": [
+    "Media",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://humanai.foundation/activities/gsoc2026.html",
+   "guide": null,
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    11,
+    14,
+    13
+   ]
+  },
+  {
+   "slug": "moganlab",
+   "name": "MoganLab",
+   "tech": [
+    "c++",
+    "qt",
+    "scheme"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/MoganLab/GSoC-2026-MoganLab/blob/main/ideas/main.md",
+   "guide": "https://github.com/XmacsLabs/mogan/blob/main/devel/Develop_on_Linux.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "slug": "precice",
+   "name": "preCICE",
+   "tech": [
+    "c",
+    "python",
+    "shell",
+    "c++"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Other"
+   ],
+   "ideas": "https://precice.org/community-contribute-open-projects.html",
+   "guide": "https://precice.org/community-contribute-open-projects.html#google-summer-of-code",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "slug": "lablua",
+   "name": "LabLua",
+   "tech": [
+    "lua",
+    "luarocks",
+    "kernel",
+    "lunatik",
+    "pallene"
+   ],
+   "cat": [
+    "Operating systems",
+    "Programming languages"
+   ],
+   "ideas": "https://github.com/labluapucrio/gsoc",
+   "guide": "https://github.com/labluapucrio/gsoc/blob/main/apply.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "slug": "freecad",
+   "name": "FreeCAD",
+   "tech": [
+    "python",
+    "c++",
+    "qt",
+    "OpenCASCADE",
+    "OpenInventor"
+   ],
+   "cat": [
+    "End user applications",
+    "Media"
+   ],
+   "ideas": "https://wiki.freecad.org/Google_Summer_of_Code_2026",
+   "guide": "https://wiki.freecad.org/GSoC_Checklist",
+   "ai": null,
+   "projects": [
+    0,
+    4,
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "slug": "librecube-initiative",
+   "name": "LibreCube Initiative",
+   "tech": [
+    "python",
+    "rust",
+    "docker",
+    "raspberry pi",
+    "micropython"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://librecube.org/google-summer-of-code/",
+   "guide": "https://librecube.org/google-summer-of-code-proposal/",
+   "ai": null,
+   "projects": [
+    1,
+    0,
+    4,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "fossasia-bg",
+   "name": "FOSSASIA",
+   "tech": [
+    "c",
+    "python",
+    "javascript",
+    "django",
+    "android"
+   ],
+   "cat": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://docs.google.com/document/d/1Tz1KxYefreKzBr98C4vbCv9UwnchZoyTwO8rBrz_lmg/edit?tab=t.0#heading=h.9sjk3ie7l2o2",
+   "guide": "https://fossasia.org",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    5,
+    16,
+    18
+   ]
+  },
+  {
+   "slug": "52north-spatial-information-research-gmbh",
+   "name": "52°North Spatial Information Research GmbH",
+   "tech": [
+    "javascript",
+    "android",
+    "java",
+    "web services",
+    "ogc standards"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://52north.org/outreach-dissemination/google-summer-of-code/project-ideas/",
+   "guide": "https://52north.org/software/contribute/",
+   "ai": null,
+   "projects": [
+    5,
+    3,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "slug": "sympy",
+   "name": "SymPy",
+   "tech": [
+    "python",
+    "numpy",
+    "jupyter"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://github.com/sympy/sympy/wiki/GSoC-Ideas",
+   "guide": "https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions",
+   "ai": null,
+   "projects": [
+    3,
+    5,
+    5,
+    6,
+    5
+   ]
+  },
+  {
+   "slug": "the-honeynet-project",
+   "name": "The Honeynet Project",
+   "tech": [
+    "python",
+    "javascript",
+    "django",
+    "go",
+    "docker"
+   ],
+   "cat": [
+    "Security"
+   ],
+   "ideas": "https://www.honeynet.org/gsoc/gsoc-2026/google-summer-of-code-2026-project-ideas/",
+   "guide": "https://www.honeynet.org/gsoc/",
+   "ai": null,
+   "projects": [
+    6,
+    6,
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "slug": "grame",
+   "name": "GRAME",
+   "tech": [
+    "c",
+    "javascript",
+    "c++",
+    "rust",
+    "typescript"
+   ],
+   "cat": [
+    "Programming languages",
+    "Media"
+   ],
+   "ideas": "https://github.com/grame-cncm/faustideas/blob/master/GSOC.md",
+   "guide": "https://github.com/grame-cncm/faustideas",
+   "ai": null,
+   "projects": [
+    1,
+    2,
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "slug": "ankidroid",
+   "name": "AnkiDroid",
+   "tech": [
+    "android",
+    "rust",
+    "kotlin",
+    "mobile"
+   ],
+   "cat": [
+    "End user applications"
+   ],
+   "ideas": "https://docs.google.com/document/d/1ygIJl-Tp5_wJDKkSXrCC8h5K3WUG8D4BcJa_j70F0Zo",
+   "guide": "https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code",
+   "ai": null,
+   "projects": [
+    3,
+    0,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "slug": "haskellorg",
+   "name": "Haskell.org",
+   "tech": [
+    "haskell",
+    "ghc"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "ideas": "https://summer.haskell.org/ideas.html",
+   "guide": "https://summer.haskell.org/tips.html",
+   "ai": null,
+   "projects": [
+    10,
+    0,
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "slug": "neovim",
+   "name": "Neovim",
+   "tech": [
+    "c",
+    "lua",
+    "Zig"
+   ],
+   "cat": [
+    "End user applications",
+    "Development tools"
+   ],
+   "ideas": "https://github.com/neovim/neovim/wiki/Google-Summer-of-Code",
+   "guide": "https://github.com/neovim/neovim/wiki/Google-Summer-of-Code",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    3,
+    2
+   ]
+  },
+  {
+   "slug": "mofa-org",
+   "name": "MoFA Org",
+   "tech": [
+    "python",
+    "rust"
+   ],
+   "cat": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/mofa-org/GSoC/blob/main/ideas-list.md",
+   "guide": "https://github.com/mofa-org/GSoC/blob/main/README.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "slug": "mixxx",
+   "name": "Mixxx",
+   "tech": [
+    "javascript",
+    "c++",
+    "qt",
+    "pytorch",
+    "onnx"
+   ],
+   "cat": [
+    "End user applications"
+   ],
+   "ideas": "https://github.com/mixxxdj/mixxx/wiki/GSOC-2026-Ideas",
+   "guide": "https://github.com/mixxxdj/mixxx/wiki/Gsocadvice",
+   "ai": null,
+   "projects": [
+    2,
+    0,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "slug": "united-nations-office-of-information-communication-technology",
+   "name": "United Nations Office of Information Communication Technology",
+   "tech": [
+    "python",
+    "javascript",
+    "css"
+   ],
+   "cat": [
+    "End user applications",
+    "Other"
+   ],
+   "ideas": "https://opensource.unicc.org/un/unoict/mentorship-programme/google-summer-of-code/-/blob/main/README.md",
+   "guide": "https://opensource.unicc.org/un/unoict/mentorship-programme/google-summer-of-code/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "slug": "qc-devs",
+   "name": "QC-Devs",
+   "tech": [
+    "python",
+    "github",
+    "c++",
+    "julia",
+    "jupyter"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://qcdevs.org/join/qcdevs_gsoc/",
+   "guide": "https://qcdevs.org/join/qcdevs_gsoc/#contributor-guidance",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    2,
+    4,
+    3
+   ]
+  },
+  {
+   "slug": "c2si",
+   "name": "C2SI",
+   "tech": [
+    "python",
+    "java",
+    "go",
+    "nodejs",
+    "tensorflow"
+   ],
+   "cat": [
+    "End user applications",
+    "Security"
+   ],
+   "ideas": "https://c2si.org/gsoc/",
+   "guide": "https://docs.google.com/document/d/e/2PACX-1vREmzfBRMW1QmehqstK9v094j1t6IvPA5qbvj8MOV7x2wQETcn-AsnhzCaOuO12ltltwBh_cpoRj7pi/pub",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    12,
+    0,
+    14
+   ]
+  },
+  {
+   "slug": "unikraft",
+   "name": "Unikraft",
+   "tech": [
+    "c",
+    "xen",
+    "golang",
+    "kvm",
+    "assembly language"
+   ],
+   "cat": [
+    "Operating systems",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://github.com/unikraft/gsoc/blob/staging/gsoc-2026/ideas.md",
+   "guide": "https://unikraft.org/docs/contributing/",
+   "ai": null,
+   "projects": [
+    3,
+    4,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "slug": "the-openroad-initiative",
+   "name": "The OpenROAD Initiative",
+   "tech": [
+    "python",
+    "verilog",
+    "c++",
+    "tcl",
+    "OpenRoad"
+   ],
+   "cat": [
+    "Infrastructure and cloud",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://docs.google.com/document/d/1X6xxUonxgEQ_iD5G5vFp2ZOH1vbkRSspEdYrpSf4khE/edit?usp=sharing",
+   "guide": "https://openroad.readthedocs.io/en/latest/contrib/GettingInvolved.html",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "git",
+   "name": "Git",
+   "tech": [
+    "shell script",
+    "git",
+    "c language"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "ideas": "https://git.github.io/SoC-2026-Ideas/",
+   "guide": "https://git.github.io/General-Application-Information/",
+   "ai": null,
+   "projects": [
+    2,
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "slug": "st-jude-childrens-research-hospital-ai",
+   "name": "St. Jude Children's Research Hospital",
+   "tech": [
+    "python",
+    "rust",
+    "simd",
+    "WDL"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Programming languages"
+   ],
+   "ideas": "https://gist.github.com/claymcleod/ee8e62831a4975cba2032d888bb52080",
+   "guide": "https://gist.github.com/claymcleod/ee8e62831a4975cba2032d888bb52080",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "slug": "mllam",
+   "name": "MLLAM",
+   "tech": [
+    "python",
+    "numpy",
+    "pytorch",
+    "xarray",
+    "Zarr"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/mllam/neural-lam/wiki/GSoC-ideas",
+   "guide": "https://github.com/mllam/neural-lam/wiki/GSoC-ideas",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "slug": "international-catrobat-association",
+   "name": "International Catrobat Association",
+   "tech": [
+    "python",
+    "javascript",
+    "swift",
+    "kotlin",
+    "flutter"
+   ],
+   "cat": [
+    "Programming languages",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://developer.catrobat.org/pages/development/google-summer-of-code/2026/",
+   "guide": "https://docs.google.com/document/d/1vOGY2C80raXLV6RVRHXoqiAhcnBJFeZdU8wqMm-Rgo0/edit?usp=sharing",
+   "ai": null,
+   "projects": [
+    11,
+    7,
+    8,
+    7,
+    12
+   ]
+  },
+  {
+   "slug": "alaska",
+   "name": "Alaska",
+   "tech": [
+    "python",
+    "mysql",
+    "java",
+    "matlab",
+    "dicom"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/uaanchorage/GSoC",
+   "guide": "https://github.com/uaanchorage/GSoC/blob/main/CONTRIBUTOR-GUIDE.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    4,
+    8,
+    8
+   ]
+  },
+  {
+   "slug": "ardupilot",
+   "name": "ArduPilot",
+   "tech": [
+    "python",
+    "lua",
+    "c++",
+    "pixhawk"
+   ],
+   "cat": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "ideas": "https://ardupilot.org/dev/docs/gsoc-ideas-list.html",
+   "guide": "https://ardupilot.org/dev/docs/gsoc.html",
+   "ai": null,
+   "projects": [
+    4,
+    4,
+    4,
+    5,
+    2
+   ]
+  },
+  {
+   "slug": "invesalius",
+   "name": "Invesalius",
+   "tech": [
+    "python",
+    "cython",
+    "numpy",
+    "dicom",
+    "Vtk"
+   ],
+   "cat": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "ideas": "https://github.com/invesalius/gsoc/blob/main/gsoc_2026_ideas.md",
+   "guide": "https://github.com/invesalius/gsoc/blob/main/gsoc_application.md",
+   "ai": null,
+   "projects": [
+    0,
+    2,
+    5,
+    6,
+    5
+   ]
+  },
+  {
+   "slug": "gambit-the-package-for-computation-in-game-theory",
+   "name": "Gambit: The package for computation in game theory",
+   "tech": [
+    "python",
+    "c++",
+    "wxwidgets",
+    "visualization"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://www.gambit-project.org/gsoc_2026/",
+   "guide": "https://www.gambit-project.org/gsoc_2026/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "kornia",
+   "name": "Kornia",
+   "tech": [
+    "cuda",
+    "rust",
+    "deep learning",
+    "data science",
+    "Spatial AI"
+   ],
+   "cat": [
+    "Programming languages",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/kornia/kornia-rs/wiki/%5B2026%5D-Google-Sumer-of-Code-Application",
+   "guide": "https://github.com/kornia/kornia-rs/wiki/Google-Sumer-of-Code-Application",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    2,
+    2
+   ]
+  },
+  {
+   "slug": "gnu-mailman",
+   "name": "GNU Mailman",
+   "tech": [
+    "python",
+    "django",
+    "rest",
+    "sqlalchemy",
+    "zope"
+   ],
+   "cat": [
+    "Social and communication"
+   ],
+   "ideas": "https://wiki.list.org/DEV/Google%20Summer%20of%20Code%202026",
+   "guide": "https://wiki.list.org/DEV/Google%20Summer%20of%20Code%202022",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "mdanalysis",
+   "name": "MDAnalysis",
+   "tech": [
+    "python",
+    "cython",
+    "c/c++"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas",
+   "guide": "https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code",
+   "ai": null,
+   "projects": [
+    2,
+    2,
+    3,
+    4,
+    3
+   ]
+  },
+  {
+   "slug": "open-food-facts",
+   "name": "Open Food Facts",
+   "tech": [
+    "python",
+    "javascript",
+    "machine learning",
+    "perl",
+    "flutter"
+   ],
+   "cat": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "ideas": "https://wiki.openfoodfacts.org/GSOC/2026_ideas_list",
+   "guide": "https://world.openfoodfacts.org/google-summer-of-code",
+   "ai": null,
+   "projects": [
+    4,
+    0,
+    0,
+    4,
+    3
+   ]
+  },
+  {
+   "slug": "rizin",
+   "name": "Rizin",
+   "tech": [
+    "c",
+    "python",
+    "go",
+    "c++",
+    "qt"
+   ],
+   "cat": [
+    "Security"
+   ],
+   "ideas": "https://rizin.re/gsoc/2026/#project-ideas",
+   "guide": "https://rizin.re/gsoc/2026",
+   "ai": null,
+   "projects": [
+    2,
+    1,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "slug": "fossology",
+   "name": "FOSSology",
+   "tech": [
+    "python",
+    "postgresql",
+    "c/c++",
+    "go",
+    "php"
+   ],
+   "cat": [
+    "Web",
+    "Security"
+   ],
+   "ideas": "https://github.com/fossology/fossology/discussions/3267",
+   "guide": "",
+   "ai": null,
+   "projects": [
+    6,
+    5,
+    7,
+    10,
+    7
+   ]
+  },
+  {
+   "slug": "the-mifos-initiative",
+   "name": "The Mifos Initiative",
+   "tech": [
+    "android",
+    "java",
+    "kotlin",
+    "spring",
+    "angular"
+   ],
+   "cat": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://mifosforge.jira.com/wiki/spaces/RES/pages/5021990914/2026+Google+Summer+of+Code+Ideas+List",
+   "guide": "https://mifosforge.jira.com/wiki/spaces/RES/pages/4456638/Application+Template",
+   "ai": null,
+   "projects": [
+    9,
+    10,
+    11,
+    13,
+    13
+   ]
+  },
+  {
+   "slug": "the-linux-foundation",
+   "name": "The Linux Foundation",
+   "tech": [
+    "c",
+    "linux",
+    "cups",
+    "ai",
+    "fuzz-testing"
+   ],
+   "cat": [
+    "Operating systems"
+   ],
+   "ideas": "https://github.com/LinuxFoundationGSoC/ProjectIdeas/wiki/Google-Summer-of-Code-2026",
+   "guide": "https://github.com/LinuxFoundationGSoC/ProjectIdeas/wiki/Google-Summer-of-Code-2026",
+   "ai": null,
+   "projects": [
+    14,
+    10,
+    19,
+    21,
+    18
+   ]
+  },
+  {
+   "slug": "kde-community",
+   "name": "KDE Community",
+   "tech": [
+    "c++",
+    "qt",
+    "qml",
+    "data structures"
+   ],
+   "cat": [
+    "End user applications"
+   ],
+   "ideas": "https://community.kde.org/GSoC/2026/Ideas",
+   "guide": "https://community.kde.org/GSoC",
+   "ai": null,
+   "projects": [
+    6,
+    7,
+    10,
+    12,
+    11
+   ]
+  },
+  {
+   "slug": "open-science-labs",
+   "name": "Open Science Labs",
+   "tech": [
+    "python",
+    "javascript",
+    "llvm",
+    "c++",
+    "docker"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Development tools"
+   ],
+   "ideas": "https://opensciencelabs.org/opportunities/gsoc/project-ideas",
+   "guide": "https://opensciencelabs.org/opportunities/gsoc/guides/contributor/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    4,
+    7
+   ]
+  },
+  {
+   "slug": "webpack",
+   "name": "webpack",
+   "tech": [
+    "javascript",
+    "typescript",
+    "node"
+   ],
+   "cat": [
+    "Web",
+    "Development tools"
+   ],
+   "ideas": "https://docs.google.com/document/d/1Mr_IPVdbupGwmGtcvLlVqFEL8wYN_rlfHUghJ2EPBVE/edit?usp=sharing",
+   "guide": "https://webpack.js.org/contribute/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    3,
+    1,
+    3
+   ]
+  },
+  {
+   "slug": "the-netbsd-foundation",
+   "name": "The NetBSD Foundation",
+   "tech": [
+    "c",
+    "shell script",
+    "make",
+    "unix",
+    "bsd"
+   ],
+   "cat": [
+    "Operating systems",
+    "Programming languages"
+   ],
+   "ideas": "https://wiki.NetBSD.org/projects/gsoc/",
+   "guide": "https://wiki.NetBSD.org/projects/gsoc/",
+   "ai": null,
+   "projects": [
+    5,
+    2,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "slug": "gnu-image-manipulation-program",
+   "name": "GNU Image Manipulation Program",
+   "tech": [
+    "c",
+    "GEGL"
+   ],
+   "cat": [
+    "End user applications",
+    "Media"
+   ],
+   "ideas": "https://developer.gimp.org/core/internship/ideas/",
+   "guide": "https://developer.gimp.org/core/internship/",
+   "ai": null,
+   "projects": [
+    1,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "slug": "gemini-cli",
+   "name": "Gemini CLI",
+   "tech": [
+    "typescript",
+    "GenAI",
+    "MCP",
+    "Software Agent",
+    "A2A"
+   ],
+   "cat": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://docs.google.com/document/d/1iaMZliqwUn-ACyZAbgzdXmDiQZ7l5gp8UQIIY2BnPO8/edit?usp=sharing",
+   "guide": "https://github.com/google-gemini/gemini-cli/blob/main/CONTRIBUTING.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "slug": "genome-assembly-and-annotation",
+   "name": "Genome Assembly and Annotation",
+   "tech": [
+    "python",
+    "mysql",
+    "docker",
+    "pytorch",
+    "nextflow"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://www.ebi.ac.uk/about/events/events/public-event/2025/2026-google-summer-of-code/",
+   "guide": "https://www.ebi.ac.uk/about/events/events/public-event/2025/2026-google-summer-of-code/#contributor-guide",
+   "ai": null,
+   "projects": [
+    6,
+    5,
+    0,
+    0,
+    7
+   ]
+  },
+  {
+   "slug": "gnu-radio",
+   "name": "GNU Radio",
+   "tech": [
+    "python",
+    "c++",
+    "qt",
+    "simd"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://wiki.gnuradio.org/index.php/GSoCIdeas",
+   "guide": "https://www.gnuradio.org/gsoc/",
+   "ai": null,
+   "projects": [
+    1,
+    1,
+    2,
+    4,
+    3
+   ]
+  },
+  {
+   "slug": "wagtail",
+   "name": "Wagtail",
+   "tech": [
+    "python",
+    "javascript",
+    "django"
+   ],
+   "cat": [
+    "Web"
+   ],
+   "ideas": "https://github.com/wagtail/gsoc/blob/main/project-ideas.md",
+   "guide": "https://wagtail.org/gsoc/",
+   "ai": null,
+   "projects": [
+    3,
+    2,
+    2,
+    4,
+    4
+   ]
+  },
+  {
+   "slug": "sagemath",
+   "name": "SageMath",
+   "tech": [
+    "python",
+    "cython"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://wiki.sagemath.org/GSoC/2026",
+   "guide": "https://wiki.sagemath.org/GSoC/Contributors",
+   "ai": null,
+   "projects": [
+    5,
+    6,
+    6,
+    6,
+    3
+   ]
+  },
+  {
+   "slug": "metasploit",
+   "name": "Metasploit",
+   "tech": [
+    "c",
+    "python",
+    "postgresql",
+    "ruby",
+    "assembly"
+   ],
+   "cat": [
+    "Security"
+   ],
+   "ideas": "https://github.com/rapid7/metasploit-framework/blob/master/docs/metasploit-framework.wiki/GSoC-2026-Project-Ideas.md",
+   "guide": "https://github.com/rapid7/metasploit-framework/wiki/How-to-Apply-to-GSoC",
+   "ai": null,
+   "projects": [
+    1,
+    1,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "ceph",
+   "name": "Ceph",
+   "tech": [
+    "python",
+    "javascript",
+    "c++"
+   ],
+   "cat": [
+    "Data",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://ceph.io/en/developers/google-summer-of-code/",
+   "guide": "https://docs.ceph.com/en/latest/dev/developer_guide/",
+   "ai": null,
+   "projects": [
+    1,
+    3,
+    3,
+    5,
+    3
+   ]
+  },
+  {
+   "slug": "open-transit-software-foundation",
+   "name": "Open Transit Software Foundation",
+   "tech": [
+    "android",
+    "java",
+    "golang",
+    "docker",
+    "ios"
+   ],
+   "cat": [
+    "End user applications",
+    "Web"
+   ],
+   "ideas": "https://opentransitsoftwarefoundation.org/2026/01/google-summer-of-code-2026-project-ideas/",
+   "guide": "https://opentransitsoftwarefoundation.org/2024/02/how-to-craft-a-successful-gsoc-proposal/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "slug": "meshery",
+   "name": "Meshery",
+   "tech": [
+    "javascript",
+    "golang",
+    "kubernetes",
+    "ai",
+    "visual design"
+   ],
+   "cat": [
+    "Infrastructure and cloud",
+    "Development tools"
+   ],
+   "ideas": "https://meshery.io/programs/gsoc/2026",
+   "guide": "https://docs.meshery.io/project/contributing",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "slug": "apache-software-foundation",
+   "name": "Apache Software Foundation",
+   "tech": [
+    "c",
+    "java",
+    "c++"
+   ],
+   "cat": [
+    "Web",
+    "Other"
+   ],
+   "ideas": "https://s.apache.org/gsoc2026ideas",
+   "guide": "https://community.apache.org/gsoc/",
+   "ai": null,
+   "projects": [
+    33,
+    25,
+    20,
+    25,
+    34
+   ]
+  },
+  {
+   "slug": "dora-rs-tb",
+   "name": "dora-rs",
+   "tech": [
+    "python",
+    "ros",
+    "c++",
+    "rust"
+   ],
+   "cat": [
+    "End user applications",
+    "Programming languages"
+   ],
+   "ideas": "https://github.com/dora-rs/dora/wiki/GSoC_2026",
+   "guide": "https://github.com/dora-rs/dora/blob/main/CONTRIBUTING.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "slug": "national-resource-for-network-biology-nrnb",
+   "name": "National Resource for Network Biology (NRNB)",
+   "tech": [
+    "python",
+    "javascript",
+    "html",
+    "css",
+    "LLM"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://github.com/nrnb/GoogleSummerOfCode/issues",
+   "guide": "https://docs.google.com/document/d/1UdlsHvWoP3lU7QAPzlqs1ctQKeaWrXwdcOEuSIkdmio/edit?usp=sharing",
+   "ai": null,
+   "projects": [
+    8,
+    8,
+    11,
+    8,
+    7
+   ]
+  },
+  {
+   "slug": "uramaki-lab",
+   "name": "Uramaki LAB",
+   "tech": [
+    "python",
+    "javascript",
+    "html",
+    "css",
+    "Firebase"
+   ],
+   "cat": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://ruxailab.github.io/gsoc/",
+   "guide": "https://github.com/ruxailab/gsoc/tree/main",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    3,
+    5,
+    3
+   ]
+  },
+  {
+   "slug": "deepchem",
+   "name": "DeepChem",
+   "tech": [
+    "python",
+    "numpy",
+    "pytorch",
+    "HuggingFace"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/deepchem/deepchem/discussions/4703",
+   "guide": "https://forum.deepchem.io/t/gsoc-proposal-guidelines-2024/1102",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    8,
+    6,
+    5
+   ]
+  },
+  {
+   "slug": "typelevel",
+   "name": "Typelevel",
+   "tech": [
+    "linux",
+    "node.js",
+    "jvm",
+    "scala",
+    "wasm"
+   ],
+   "cat": [
+    "Programming languages",
+    "Web"
+   ],
+   "ideas": "https://typelevel.org/gsoc/ideas.html",
+   "guide": "https://typelevel.org/gsoc/",
+   "ai": "https://typelevel.org/projects/contributing-guide.html",
+   "projects": [
+    0,
+    0,
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "slug": "stichting-su2",
+   "name": "Stichting SU2",
+   "tech": [
+    "python",
+    "c++"
+   ],
+   "cat": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "ideas": "https://su2code.github.io/gsoc/Introduction/",
+   "guide": "https://su2code.github.io/gsoc/Participation/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "slug": "the-jpf-team-hg",
+   "name": "The JPF team",
+   "tech": [
+    "android",
+    "java",
+    "distributed systems",
+    "jvm"
+   ],
+   "cat": [
+    "Programming languages",
+    "Security"
+   ],
+   "ideas": "https://github.com/javapathfinder/jpf-core/wiki/GSoC-2026-Project-Ideas",
+   "guide": "https://github.com/javapathfinder/jpf-core/wiki/JPF-Google-Summer-of-Code-2024",
+   "ai": null,
+   "projects": [
+    2,
+    2,
+    3,
+    3,
+    2
+   ]
+  },
+  {
+   "slug": "kiwix",
+   "name": "Kiwix",
+   "tech": [
+    "python",
+    "c++",
+    "nodejs",
+    "kotlin",
+    "vue.js"
+   ],
+   "cat": [
+    "End user applications",
+    "Other"
+   ],
+   "ideas": "https://kiwix.org/en/google-summer-of-code/",
+   "guide": "https://kiwix.org/en/writing-your-google-summer-of-code-application/",
+   "ai": null,
+   "projects": [
+    0,
+    2,
+    3,
+    2,
+    3
+   ]
+  },
+  {
+   "slug": "aossie",
+   "name": "AOSSIE",
+   "tech": [
+    "python",
+    "javascript",
+    "flutter",
+    "Blockchain",
+    "Solidity"
+   ],
+   "cat": [
+    "End user applications",
+    "Other"
+   ],
+   "ideas": "https://github.com/AOSSIE-Org/Info/blob/main/GSoC-Ideas/2026/index.md",
+   "guide": "https://github.com/AOSSIE-Org/Info/blob/main/GoogleSummerOfCode.md",
+   "ai": null,
+   "projects": [
+    8,
+    6,
+    18,
+    19,
+    21
+   ]
+  },
+  {
+   "slug": "metacall",
+   "name": "MetaCall",
+   "tech": [
+    "python",
+    "c++",
+    "rust",
+    "nodejs",
+    "docker"
+   ],
+   "cat": [
+    "Programming languages",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://github.com/metacall/gsoc-2026",
+   "guide": "https://github.com/metacall/gsoc-2026",
+   "ai": null,
+   "projects": [
+    5,
+    4,
+    7,
+    0,
+    6
+   ]
+  },
+  {
+   "slug": "numfocus",
+   "name": "NumFOCUS",
+   "tech": [
+    "python",
+    "c++",
+    "r",
+    "julia"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://github.com/numfocus/gsoc/blob/master/2026/ideas-list.md",
+   "guide": "https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-contributors.md",
+   "ai": null,
+   "projects": [
+    37,
+    24,
+    35,
+    31,
+    26
+   ]
+  },
+  {
+   "slug": "postgresql",
+   "name": "PostgreSQL",
+   "tech": [
+    "c",
+    "python",
+    "postgresql",
+    "javascript",
+    "go"
+   ],
+   "cat": [
+    "Data",
+    "Web"
+   ],
+   "ideas": "https://wiki.postgresql.org/wiki/GSoC_2026",
+   "guide": "https://wiki.postgresql.org/wiki/GSoC",
+   "ai": null,
+   "projects": [
+    7,
+    12,
+    5,
+    7,
+    6
+   ]
+  },
+  {
+   "slug": "gnu-project-av",
+   "name": "GNU Project",
+   "tech": [
+    "c",
+    "c++",
+    "gcc",
+    "autotools",
+    "GNU"
+   ],
+   "cat": [
+    "Operating systems",
+    "Development tools"
+   ],
+   "ideas": "https://www.gnu.org/s/soc-projects/ideas.html",
+   "guide": "https://www.gnu.org/software/soc-projects/guidelines.html",
+   "ai": null,
+   "projects": [
+    0,
+    7,
+    3,
+    0,
+    4
+   ]
+  },
+  {
+   "slug": "free-and-open-source-silicon-foundation",
+   "name": "Free and Open Source Silicon Foundation",
+   "tech": [
+    "verilog",
+    "vhdl",
+    "risc-v",
+    "compiler"
+   ],
+   "cat": [
+    "Other",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://fossi-foundation.org/gsoc/gsoc26-ideas",
+   "guide": "https://www.fossi-foundation.org/gsoc",
+   "ai": null,
+   "projects": [
+    8,
+    5,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "slug": "project-mesa",
+   "name": "Project Mesa",
+   "tech": [
+    "python",
+    "gis",
+    "object oriented programming",
+    "LLMs",
+    "network topology"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/mesa/mesa/wiki/GSoC-2026-Project-Ideas",
+   "guide": "https://github.com/projectmesa/mesa/wiki/Google-Summer-of-Code-2026",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    3,
+    4,
+    3
+   ]
+  },
+  {
+   "slug": "the-p4-language-consortium",
+   "name": "The P4 Language Consortium",
+   "tech": [
+    "llvm",
+    "c++",
+    "linux kernel",
+    "mlir",
+    "ebpf"
+   ],
+   "cat": [
+    "Programming languages",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://github.com/p4lang/gsoc/blob/main/program/2026/ideas_list.md",
+   "guide": "https://github.com/p4lang/gsoc/blob/main/program/2026/application_instructions.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "slug": "osgeo-open-source-geospatial-foundation",
+   "name": "OSGeo (Open Source Geospatial Foundation)",
+   "tech": [
+    "c",
+    "python",
+    "javascript",
+    "java",
+    "c++"
+   ],
+   "cat": [
+    "End user applications",
+    "Other"
+   ],
+   "ideas": "https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2026_Ideas",
+   "guide": "https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students",
+   "ai": null,
+   "projects": [
+    6,
+    7,
+    7,
+    9,
+    6
+   ]
+  },
+  {
+   "slug": "kolibrios-project-team",
+   "name": "KolibriOS Project Team",
+   "tech": [
+    "c",
+    "assembly",
+    "asm",
+    "fasm",
+    "pci"
+   ],
+   "cat": [
+    "Operating systems"
+   ],
+   "ideas": "https://wiki.kolibrios.org/wiki/Ideas_Page",
+   "guide": "https://wiki.kolibrios.org/wiki/Ideas_Page#Google_Summer_of_Code'26_Contributor_Requirements",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    2,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "openelis-global",
+   "name": "OpenELIS Global",
+   "tech": [
+    "postgresql",
+    "javascript",
+    "java",
+    "react",
+    "spring"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://uwdigi.atlassian.net/wiki/spaces/OG/pages/931594241/GSoC+2026",
+   "guide": "https://uwdigi.atlassian.net/wiki/spaces/OG/pages/245694473/GSoC+Guidelines+for+Students",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "slug": "libssh",
+   "name": "libssh",
+   "tech": [
+    "c",
+    "git",
+    "ci",
+    "ssh",
+    "sftp"
+   ],
+   "cat": [
+    "Programming languages",
+    "Security"
+   ],
+   "ideas": "https://www.libssh.org/development/google-summer-of-code/",
+   "guide": "https://www.libssh.org/development/google-summer-of-code/",
+   "ai": null,
+   "projects": [
+    1,
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "slug": "haiku",
+   "name": "Haiku",
+   "tech": [
+    "c++",
+    "posix",
+    "unix"
+   ],
+   "cat": [
+    "Operating systems",
+    "End user applications"
+   ],
+   "ideas": "https://www.haiku-os.org/community/gsoc/2026/ideas",
+   "guide": "https://www.haiku-os.org/community/gsoc/2026/contributors",
+   "ai": null,
+   "projects": [
+    3,
+    3,
+    5,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "jabref-ev",
+   "name": "JabRef e.V.",
+   "tech": [
+    "java",
+    "javafx",
+    "ai",
+    "bibtex"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://jabref.github.io/GSoC/projects/",
+   "guide": "https://github.com/JabRef/jabref/wiki/GSOC-Application",
+   "ai": null,
+   "projects": [
+    1,
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "slug": "ffmpeg",
+   "name": "FFmpeg",
+   "tech": [
+    "c",
+    "git",
+    "asm"
+   ],
+   "cat": [
+    "Media"
+   ],
+   "ideas": "https://trac.ffmpeg.org/wiki/SponsoringPrograms/GSoC/2026",
+   "guide": "https://trac.ffmpeg.org/wiki/SponsoringPrograms/GSoC/2025",
+   "ai": null,
+   "projects": [
+    2,
+    3,
+    7,
+    3,
+    3
+   ]
+  },
+  {
+   "slug": "liquid-galaxy-project",
+   "name": "Liquid Galaxy project",
+   "tech": [
+    "linux",
+    "android",
+    "nodejs",
+    "flutter",
+    "Google Earth"
+   ],
+   "cat": [
+    "Data"
+   ],
+   "ideas": "https://www.liquidgalaxy.eu/2026/01/gsoc-2026-project-ideas.html",
+   "guide": "https://www.liquidgalaxy.eu/2025/11/GSoC2026.html",
+   "ai": null,
+   "projects": [
+    9,
+    11,
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "slug": "metaflow",
+   "name": "Metaflow",
+   "tech": [
+    "python",
+    "javascript",
+    "kubernetes"
+   ],
+   "cat": [
+    "Infrastructure and cloud",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/Netflix/metaflow/blob/master/GSOC_2026_PROPOSALS.md",
+   "guide": "https://github.com/Netflix/metaflow/blob/master/GSOC_CONTRIBUTOR_GUIDANCE.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "slug": "checkstyle",
+   "name": "checkstyle",
+   "tech": [
+    "java",
+    "antlr",
+    "artificial-intelligence"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "ideas": "https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2026-Project-Ideas",
+   "guide": "https://github.com/checkstyle/checkstyle/blob/master/.github/GSOC.md",
+   "ai": null,
+   "projects": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "slug": "fortran-lang",
+   "name": "Fortran-lang",
+   "tech": [
+    "python",
+    "c++",
+    "fortran"
+   ],
+   "cat": [
+    "Programming languages"
+   ],
+   "ideas": "https://github.com/fortran-lang/webpage/wiki/GSoC-2026-Project-ideas",
+   "guide": "https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Contributor-Instructions",
+   "ai": null,
+   "projects": [
+    5,
+    3,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "slug": "libreoffice",
+   "name": "LibreOffice",
+   "tech": [
+    "python",
+    "java",
+    "c++"
+   ],
+   "cat": [
+    "End user applications"
+   ],
+   "ideas": "https://wiki.documentfoundation.org/Development/GSoC/Ideas",
+   "guide": "https://wiki.documentfoundation.org/Development/GSoC/2026#How_to_apply",
+   "ai": null,
+   "projects": [
+    2,
+    5,
+    7,
+    7,
+    3
+   ]
+  },
+  {
+   "slug": "jderobot",
+   "name": "JdeRobot",
+   "tech": [
+    "python",
+    "ros",
+    "gazebo",
+    "opencv",
+    "tensorflow"
+   ],
+   "cat": [
+    "Other",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://jderobot.github.io/activities/gsoc/2026#ideas-list",
+   "guide": "https://jderobot.github.io/activities/gsoc/2026#application-instructions-for-gsoc-2026",
+   "ai": null,
+   "projects": [
+    6,
+    4,
+    5,
+    7,
+    5
+   ]
+  },
+  {
+   "slug": "drupal-association",
+   "name": "Drupal Association",
+   "tech": [
+    "mysql",
+    "javascript",
+    "html",
+    "php",
+    "symfony"
+   ],
+   "cat": [
+    "Web",
+    "Social and communication"
+   ],
+   "ideas": "https://www.drupal.org/project/issues/gsoc?text=2026&status=All&priorities=All&categories=All&version=All&component=All",
+   "guide": "https://www.drupal.org/community/contributor-guide/reference-information/google-summer-of-code/for-gsoc-students-where-to",
+   "ai": null,
+   "projects": [
+    3,
+    4,
+    6,
+    7,
+    5
+   ]
+  },
+  {
+   "slug": "the-rust-foundation",
+   "name": "The Rust Foundation",
+   "tech": [
+    "python",
+    "rust"
+   ],
+   "cat": [
+    "Programming languages"
+   ],
+   "ideas": "https://github.com/rust-lang/google-summer-of-code",
+   "guide": "https://github.com/rust-lang/google-summer-of-code/blob/main/gsoc/proposal-guide.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    9,
+    18,
+    13
+   ]
+  },
+  {
+   "slug": "swift",
+   "name": "Swift",
+   "tech": [
+    "c++",
+    "cmake",
+    "swift"
+   ],
+   "cat": [
+    "Programming languages"
+   ],
+   "ideas": "https://www.swift.org/gsoc2026/",
+   "guide": "https://www.swift.org/contributing/",
+   "ai": null,
+   "projects": [
+    5,
+    3,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "slug": "pharo-consortium",
+   "name": "Pharo Consortium",
+   "tech": [
+    "git",
+    "smalltalk",
+    "pharo",
+    "spec",
+    "SUnit"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "ideas": "https://gsoc.pharo.org/ideas",
+   "guide": "https://gsoc.pharo.org/",
+   "ai": null,
+   "projects": [
+    0,
+    6,
+    0,
+    7,
+    5
+   ]
+  },
+  {
+   "slug": "dbpedia",
+   "name": "DBpedia",
+   "tech": [
+    "python",
+    "javascript",
+    "java",
+    "scala",
+    "rdf"
+   ],
+   "cat": [
+    "Data",
+    "Web"
+   ],
+   "ideas": "https://forum.dbpedia.org/tag/gsoc2026-ideas",
+   "guide": "https://docs.google.com/document/d/e/2PACX-1vQA3I-8JnxH78UOyVhVy1cpDCxwWvqs8BCN9YsR8UqOBiA-OigrSFd9SvTd2AuWdko1TSPtjip6NM65/pub",
+   "ai": null,
+   "projects": [
+    4,
+    6,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "slug": "the-libreswan-project",
+   "name": "The Libreswan Project",
+   "tech": [
+    "c",
+    "kernel",
+    "nss",
+    "RFCs",
+    "libevent"
+   ],
+   "cat": [
+    "Security",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://github.com/libreswan/libreswan/wiki/GSoC-2026-Code-Project-Ideas",
+   "guide": "https://github.com/libreswan/libreswan/wiki/GSoC-Contributor-Guidance",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "joomla",
+   "name": "Joomla!",
+   "tech": [
+    "mysql",
+    "javascript",
+    "html",
+    "php",
+    "ai"
+   ],
+   "cat": [
+    "End user applications",
+    "Web"
+   ],
+   "ideas": "https://community.joomla.org/gsoc/projects-2026.html",
+   "guide": "https://community.joomla.org/gsoc",
+   "ai": null,
+   "projects": [
+    4,
+    0,
+    0,
+    4,
+    3
+   ]
+  },
+  {
+   "slug": "python-software-foundation",
+   "name": "Python Software Foundation",
+   "tech": [
+    "python",
+    "javascript"
+   ],
+   "cat": [
+    "End user applications",
+    "Programming languages"
+   ],
+   "ideas": "https://python-gsoc.org/ideas.html",
+   "guide": "https://python-gsoc.org/index.html#gettingstarted",
+   "ai": null,
+   "projects": [
+    28,
+    22,
+    30,
+    16,
+    13
+   ]
+  },
+  {
+   "slug": "criu",
+   "name": "CRIU",
+   "tech": [
+    "c",
+    "python",
+    "linux",
+    "go"
+   ],
+   "cat": [
+    "Operating systems",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://criu.org/Google_Summer_of_Code_Ideas",
+   "guide": "https://github.com/checkpoint-restore/criu/blob/criu-dev/CONTRIBUTING.md",
+   "ai": null,
+   "projects": [
+    2,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "slug": "wikimedia-foundation-nd",
+   "name": "Wikimedia Foundation",
+   "tech": [
+    "javascript",
+    "html",
+    "php",
+    "css",
+    "Phyton"
+   ],
+   "cat": [
+    "Web"
+   ],
+   "ideas": "https://www.mediawiki.org/wiki/Google_Summer_of_Code/2026#Projects",
+   "guide": "https://www.mediawiki.org/wiki/Google_Summer_of_Code/Participants#Application_process_steps",
+   "ai": null,
+   "projects": [
+    7,
+    9,
+    9,
+    0,
+    8
+   ]
+  },
+  {
+   "slug": "cuneiform-digital-library-initiative-cdli",
+   "name": "Cuneiform Digital Library Initiative (CDLI)",
+   "tech": [
+    "mysql",
+    "javascript",
+    "docker",
+    "php",
+    "SCSS"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Web"
+   ],
+   "ideas": "https://gitlab.com/cdli/framework/-/wikis/Google-Summer-of-Code-GSoC-2026-Cuneiform-Digital-Library-Initiative-(CDLI)-ideas-list",
+   "guide": "https://gitlab.com/cdli/framework/-/wikis/Writing-a-GSoC-proposal-for-CDLI",
+   "ai": null,
+   "projects": [
+    7,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "slug": "geomscale",
+   "name": "GeomScale",
+   "tech": [
+    "python",
+    "c++",
+    "r",
+    "jupyter",
+    "github-actions"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/GeomScale/gsoc26/wiki/table-of-proposed-coding-projects",
+   "guide": "https://github.com/GeomScale/gsoc26/wiki",
+   "ai": null,
+   "projects": [
+    6,
+    3,
+    7,
+    6,
+    4
+   ]
+  },
+  {
+   "slug": "qemu",
+   "name": "QEMU",
+   "tech": [
+    "c",
+    "python",
+    "linux",
+    "rust"
+   ],
+   "cat": [
+    "Infrastructure and cloud",
+    "Development tools"
+   ],
+   "ideas": "https://wiki.qemu.org/Google_Summer_of_Code_2026",
+   "guide": "https://wiki.qemu.org/Google_Summer_of_Code_2026",
+   "ai": null,
+   "projects": [
+    4,
+    6,
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "slug": "json-schema",
+   "name": "JSON Schema",
+   "tech": [
+    "python",
+    "javascript",
+    "typescript",
+    ".net",
+    "JSON Schema"
+   ],
+   "cat": [
+    "Data",
+    "Programming languages"
+   ],
+   "ideas": "https://github.com/json-schema-org/community/blob/main/programs/mentoring/gsoc/gsoc-2026.md",
+   "guide": "https://github.com/json-schema-org/community/blob/main/programs/mentoring/gsoc/CONTRIBUTOR-GUIDANCE.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    8,
+    6,
+    5
+   ]
+  },
+  {
+   "slug": "brl-cad",
+   "name": "BRL-CAD",
+   "tech": [
+    "python",
+    "c/c++",
+    "opengl",
+    "opencl",
+    "scripting"
+   ],
+   "cat": [
+    "Media",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/opencax/GSoC/issues?q=is%3Aissue+is%3Aopen+label%3A%22GSoC+2026%22",
+   "guide": "https://opencax.github.io/gsoc_checklist.html",
+   "ai": null,
+   "projects": [
+    7,
+    5,
+    9,
+    6,
+    7
+   ]
+  },
+  {
+   "slug": "openastronomy",
+   "name": "OpenAstronomy",
+   "tech": [
+    "c",
+    "python",
+    "c++",
+    "julia"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://openastronomy.org/gsoc/gsoc2026/#/projects",
+   "guide": "https://openastronomy.org/gsoc/contributor_guidelines.html",
+   "ai": null,
+   "projects": [
+    8,
+    6,
+    8,
+    5,
+    4
+   ]
+  },
+  {
+   "slug": "graphite",
+   "name": "Graphite",
+   "tech": [
+    "rust",
+    "vulkan",
+    "webgpu"
+   ],
+   "cat": [
+    "End user applications",
+    "Media"
+   ],
+   "ideas": "https://graphite.art/volunteer/guide/student-projects/",
+   "guide": "https://graphite.art/volunteer/guide/student-projects/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "slug": "joplin",
+   "name": "Joplin",
+   "tech": [
+    "javascript",
+    "react",
+    "typescript",
+    "electron",
+    "React-Native"
+   ],
+   "cat": [
+    "End user applications",
+    "Security"
+   ],
+   "ideas": "https://github.com/joplin/gsoc/blob/master/ideas.md",
+   "guide": "https://github.com/joplin/gsoc/?tab=readme-ov-file#google-summer-of-code-2025",
+   "ai": null,
+   "projects": [
+    6,
+    0,
+    4,
+    0,
+    5
+   ]
+  },
+  {
+   "slug": "d-language-foundation",
+   "name": "D Language Foundation",
+   "tech": [
+    "linux",
+    "make",
+    "d",
+    "windows",
+    "C\\C++"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "ideas": "https://dlang.github.io/GSoC/gsoc-2026/project-ideas.html",
+   "guide": "https://dlang.github.io/GSoC/#become-a-dlang-gsocc-contributor",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "slug": "jenkins-wp",
+   "name": "Jenkins",
+   "tech": [
+    "javascript",
+    "java",
+    "go",
+    "docker",
+    "kubernetes"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "ideas": "https://www.jenkins.io/projects/gsoc/2026/project-ideas/",
+   "guide": "https://www.jenkins.io/projects/gsoc/contributors",
+   "ai": null,
+   "projects": [
+    4,
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "slug": "the-julia-language",
+   "name": "The Julia Language",
+   "tech": [
+    "machine learning",
+    "julia",
+    "data science",
+    "compilers",
+    "garbage-collection"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Programming languages"
+   ],
+   "ideas": "https://julialang.org/jsoc/projects/",
+   "guide": "https://julialang.org/jsoc/guidelines/",
+   "ai": null,
+   "projects": [
+    19,
+    14,
+    19,
+    13,
+    12
+   ]
+  },
+  {
+   "slug": "sw360",
+   "name": "SW360",
+   "tech": [
+    "java",
+    "react",
+    "couchdb",
+    "SpringBoot"
+   ],
+   "cat": [
+    "Web",
+    "Security"
+   ],
+   "ideas": "https://eclipse.dev/sw360/gsoc/gsoc-projects-2026/",
+   "guide": "https://eclipse.dev/sw360/docs/development/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "slug": "ccextractor-development",
+   "name": "CCExtractor Development",
+   "tech": [
+    "c",
+    "linux",
+    "rust",
+    "flutter"
+   ],
+   "cat": [
+    "End user applications",
+    "Media"
+   ],
+   "ideas": "https://ccextractor.org/docs/ideas_page_for_summer_of_code_2026/",
+   "guide": "https://ccextractor.org/docs/ideas_page_for_summer_of_code_2025/#your-proposal",
+   "ai": null,
+   "projects": [
+    10,
+    7,
+    8,
+    10,
+    6
+   ]
+  },
+  {
+   "slug": "openwisp",
+   "name": "OpenWISP",
+   "tech": [
+    "python",
+    "javascript",
+    "django",
+    "lua",
+    "openwrt"
+   ],
+   "cat": [
+    "End user applications",
+    "Web"
+   ],
+   "ideas": "https://openwisp.io/docs/dev/developer/gsoc-ideas-2026.html",
+   "guide": "https://openwisp.io/docs/developer/contributing.html",
+   "ai": null,
+   "projects": [
+    2,
+    1,
+    1,
+    5,
+    5
+   ]
+  },
+  {
+   "slug": "kubevirt",
+   "name": "KubeVirt",
+   "tech": [
+    "golang",
+    "grpc"
+   ],
+   "cat": [
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://github.com/kubevirt/community/wiki/Google-Summer-of-Code-2026",
+   "guide": "https://github.com/kubevirt/community/wiki/Google-Summer-of-Code-2026#how-and-where-to-find-help",
+   "ai": null,
+   "projects": [
+    0,
+    1,
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "slug": "open-science-initiative-for-perfusion-imaging",
+   "name": "Open Science Initiative for Perfusion Imaging",
+   "tech": [
+    "python",
+    "github"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://docs.google.com/document/d/e/2PACX-1vTs3n_pm3ZM7t-6rKooThwrBtCRQMCkYJcbIyl0ekhm5O4jBgC0BqdBDFKVUDhDvbFM1ShBoV3Q2pFM/pub",
+   "guide": "https://docs.google.com/document/d/e/2PACX-1vSa8Nvl_Ays9ZL3nYO1UL4hSB9vG2QXfSzWcEaN4jnuWNRJ3Vj58YX0FWI02llw17JaC_jMquAmBoAk/pub",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "slug": "ioos",
+   "name": "IOOS",
+   "tech": [
+    "python",
+    "java",
+    "r",
+    "Zarr",
+    "NetCDF"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://github.com/ioos/gsoc/blob/main/2026/ideas-list.md",
+   "guide": "https://github.com/ioos/gsoc/blob/main/contributor-guidance.md",
+   "ai": null,
+   "projects": [
+    4,
+    0,
+    6,
+    8,
+    7
+   ]
+  },
+  {
+   "slug": "videolan",
+   "name": "VideoLAN",
+   "tech": [
+    "c",
+    "c++",
+    "qt",
+    "assembly",
+    "video"
+   ],
+   "cat": [
+    "End user applications",
+    "Media"
+   ],
+   "ideas": "https://wiki.videolan.org/SoC_2026/",
+   "guide": "https://wiki.videolan.org/SoC_2024/",
+   "ai": null,
+   "projects": [
+    6,
+    10,
+    13,
+    13,
+    15
+   ]
+  },
+  {
+   "slug": "stdlib",
+   "name": "stdlib",
+   "tech": [
+    "c",
+    "javascript",
+    "node.js",
+    "typescript",
+    "webassembly"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://github.com/stdlib-js/google-summer-of-code/blob/main/ideas.md",
+   "guide": "https://github.com/stdlib-js/google-summer-of-code",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "slug": "gnu-octave",
+   "name": "GNU Octave",
+   "tech": [
+    "c++",
+    "hg"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Programming languages"
+   ],
+   "ideas": "https://wiki.octave.org/wiki/index.php?title=Summer_of_Code_-_Getting_Started#Suggested_projects",
+   "guide": "https://wiki.octave.org/Summer_of_Code_-_Getting_Started",
+   "ai": null,
+   "projects": [
+    3,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "slug": "cgal-project",
+   "name": "CGAL Project",
+   "tech": [
+    "c++",
+    "qt"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://github.com/CGAL/cgal/wiki/Project-Ideas",
+   "guide": "https://github.com/CGAL/cgal/wiki/Project-Ideas#information-candidates-should-supply",
+   "ai": null,
+   "projects": [
+    6,
+    10,
+    5,
+    5,
+    7
+   ]
+  },
+  {
+   "slug": "accord-project",
+   "name": "Accord Project",
+   "tech": [
+    "python",
+    "javascript",
+    "json",
+    "react",
+    "artificial intelligence"
+   ],
+   "cat": [
+    "Programming languages",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Code-2026-Ideas-List",
+   "guide": "https://github.com/accordproject/techdocs/blob/master/CONTRIBUTING.md",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    3,
+    5,
+    5
+   ]
+  },
+  {
+   "slug": "neutralinojs",
+   "name": "Neutralinojs",
+   "tech": [
+    "c",
+    "javascript",
+    "node.js",
+    "c++",
+    "typescript"
+   ],
+   "cat": [
+    "Web",
+    "Development tools"
+   ],
+   "ideas": "https://github.com/neutralinojs/gsoc2026/blob/main/project-ideas.md",
+   "guide": "https://neutralino.js.org/docs/contributing/framework-developer-guide/",
+   "ai": null,
+   "projects": [
+    1,
+    0,
+    3,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "cern-hsf",
+   "name": "CERN-HSF",
+   "tech": [
+    "python",
+    "c/c++",
+    "data analysis",
+    "artificial intelligence",
+    "container orchestration"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://hepsoftwarefoundation.org/gsoc/2026/summary.html",
+   "guide": "https://hepsoftwarefoundation.org/activities/gsoc.html#for-students",
+   "ai": null,
+   "projects": [
+    21,
+    16,
+    17,
+    25,
+    25
+   ]
+  },
+  {
+   "slug": "api-dash",
+   "name": "API Dash",
+   "tech": [
+    "python",
+    "react",
+    "flutter",
+    "typescript",
+    "ai"
+   ],
+   "cat": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/foss42/apidash/discussions/1054",
+   "guide": "https://github.com/foss42/apidash/discussions/1048",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "slug": "opensuse-project",
+   "name": "openSUSE Project",
+   "tech": [
+    "python",
+    "c/c++",
+    "go",
+    "ruby",
+    "reactjs javascript"
+   ],
+   "cat": [
+    "Operating systems",
+    "Development tools"
+   ],
+   "ideas": "https://github.com/openSUSE/mentoring/issues",
+   "guide": "https://github.com/openSUSE/mentoring/wiki/Contributor-Guidance-for-Google-Summer-of-Code",
+   "ai": null,
+   "projects": [
+    4,
+    8,
+    11,
+    7,
+    7
+   ]
+  },
+  {
+   "slug": "r-project-for-statistical-computing",
+   "name": "R project for statistical computing",
+   "tech": [
+    "c",
+    "javascript",
+    "c++",
+    "r-project",
+    "fortran"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://github.com/rstats-gsoc/gsoc2026/wiki/table-of-proposed-coding-projects",
+   "guide": "https://github.com/rstats-gsoc/gsoc2022/wiki",
+   "ai": null,
+   "projects": [
+    13,
+    9,
+    16,
+    21,
+    25
+   ]
+  },
+  {
+   "slug": "pecan-project",
+   "name": "PEcAn Project",
+   "tech": [
+    "r",
+    "docker",
+    "api",
+    "geospatial"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://pecanproject.github.io/gsoc_ideas",
+   "guide": "https://pecanproject.github.io/gsoc",
+   "ai": null,
+   "projects": [
+    5,
+    4,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "slug": "openafs",
+   "name": "OpenAFS",
+   "tech": [
+    "c",
+    "python",
+    "javascript",
+    "git",
+    "tcp/udp"
+   ],
+   "cat": [
+    "Operating systems",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://www.openafs.org/gsoc/project-ideas.html",
+   "guide": "https://www.openafs.org/gsoc.html",
+   "ai": null,
+   "projects": [
+    2,
+    0,
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "slug": "openvino-toolkit",
+   "name": "OpenVINO Toolkit",
+   "tech": [
+    "python",
+    "c++",
+    "arm",
+    "x86"
+   ],
+   "cat": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code#project-ideas-for-2026",
+   "guide": "https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code#application-template",
+   "ai": null,
+   "projects": [
+    3,
+    5,
+    8,
+    14,
+    17
+   ]
+  },
+  {
+   "slug": "open-technologies-alliance-gfoss",
+   "name": "Open Technologies Alliance - GFOSS",
+   "tech": [
+    "javascript",
+    "c/c++",
+    "nodejs",
+    "python 3",
+    "Machine Learning (ML)"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://ellak.gr/wiki/index.php?title=Google_Summer_of_Code_2026_proposed_ideas",
+   "guide": "https://ellak.gr/wiki/index.php?title=Google_Summer_of_Code_2026_proposed_ideas",
+   "ai": null,
+   "projects": [
+    9,
+    7,
+    9,
+    8,
+    7
+   ]
+  },
+  {
+   "slug": "neuroinformatics-unit",
+   "name": "Neuroinformatics Unit",
+   "tech": [
+    "python",
+    "numpy",
+    "pytorch",
+    "Scipy",
+    "napari"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://neuroinformatics.dev/get-involved/gsoc/2026",
+   "guide": "https://neuroinformatics.dev/get-involved/gsoc/guidelines",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "slug": "the-ns-3-network-simulator-project",
+   "name": "The ns-3 Network Simulator Project",
+   "tech": [
+    "python",
+    "django",
+    "c++"
+   ],
+   "cat": [
+    "Science and medicine"
+   ],
+   "ideas": "https://www.nsnam.org/wiki/GSOC2026Projects",
+   "guide": "https://www.nsnam.org/wiki/GSOC2026ContributorGuide",
+   "ai": null,
+   "projects": [
+    2,
+    3,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "slug": "openstreetmap",
+   "name": "OpenStreetMap",
+   "tech": [
+    "python",
+    "javascript",
+    "c++",
+    "docker",
+    "glTF"
+   ],
+   "cat": [
+    "Data",
+    "End user applications"
+   ],
+   "ideas": "https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026/Project_ideas",
+   "guide": "https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026",
+   "ai": null,
+   "projects": [
+    4,
+    4,
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "slug": "processing-foundation",
+   "name": "Processing Foundation",
+   "tech": [
+    "javascript",
+    "java",
+    "typescript",
+    "webgl",
+    "GitHub Actions"
+   ],
+   "cat": [
+    "Programming languages",
+    "Media"
+   ],
+   "ideas": "https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2026)#project-ideas-list",
+   "guide": "https://github.com/processing/Processing-Foundation-GSoC",
+   "ai": null,
+   "projects": [
+    8,
+    8,
+    0,
+    3,
+    6
+   ]
+  },
+  {
+   "slug": "open-robotics",
+   "name": "Open Robotics",
+   "tech": [
+    "python",
+    "ros",
+    "gazebo",
+    "c++",
+    "Bevy"
+   ],
+   "cat": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/osrf/osrf_wiki/wiki/GSoC-2026",
+   "guide": "https://github.com/osrf/osrf_wiki/wiki/GSoC-2026#application-template-for-students",
+   "ai": null,
+   "projects": [
+    2,
+    3,
+    5,
+    9,
+    7
+   ]
+  },
+  {
+   "slug": "blender-foundation",
+   "name": "Blender Foundation",
+   "tech": [
+    "c",
+    "python",
+    "opengl",
+    "c++",
+    "vulkan"
+   ],
+   "cat": [
+    "End user applications",
+    "Media"
+   ],
+   "ideas": "https://developer.blender.org/docs/programs/gsoc/ideas/",
+   "guide": "https://developer.blender.org/docs/programs/gsoc/",
+   "ai": null,
+   "projects": [
+    3,
+    5,
+    6,
+    8,
+    8
+   ]
+  },
+  {
+   "slug": "metabrainz-foundation-inc",
+   "name": "MetaBrainz Foundation Inc",
+   "tech": [
+    "python",
+    "machine learning",
+    "perl",
+    "postgres",
+    "spark"
+   ],
+   "cat": [
+    "Data",
+    "Media"
+   ],
+   "ideas": "https://wiki.musicbrainz.org/Development/Summer_of_Code/2026",
+   "guide": "https://wiki.musicbrainz.org/Development/Summer_of_Code/2026",
+   "ai": null,
+   "projects": [
+    7,
+    7,
+    8,
+    6,
+    7
+   ]
+  },
+  {
+   "slug": "oppia-foundation",
+   "name": "Oppia Foundation",
+   "tech": [
+    "python",
+    "google app engine",
+    "angular",
+    "typescript",
+    "Apache Beam"
+   ],
+   "cat": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/oppia/oppia/wiki/Google-Summer-of-Code-2026",
+   "guide": "https://github.com/oppia/oppia/wiki/Google-Summer-of-Code-2026#getting-started",
+   "ai": null,
+   "projects": [
+    14,
+    5,
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "slug": "debian",
+   "name": "Debian",
+   "tech": [
+    "python",
+    "java",
+    "perl",
+    "c++",
+    "rust"
+   ],
+   "cat": [
+    "Operating systems",
+    "End user applications"
+   ],
+   "ideas": "https://wiki.debian.org/SummerOfCode2026/Projects",
+   "guide": "https://wiki.debian.org/SummerOfCode2026",
+   "ai": null,
+   "projects": [
+    2,
+    0,
+    7,
+    8,
+    5
+   ]
+  },
+  {
+   "slug": "tiled",
+   "name": "Tiled",
+   "tech": [
+    "c++",
+    "qt"
+   ],
+   "cat": [
+    "End user applications"
+   ],
+   "ideas": "https://github.com/mapeditor/tiled/wiki/GSoC-2026#project-ideas",
+   "guide": "https://github.com/mapeditor/tiled/wiki/GSoC-2026#application-process",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "slug": "the-freebsd-project",
+   "name": "The FreeBSD Project",
+   "tech": [
+    "c",
+    "llvm",
+    "assembly",
+    "make",
+    "POSIX shell"
+   ],
+   "cat": [
+    "Operating systems"
+   ],
+   "ideas": "https://wiki.freebsd.org/SummerOfCodeIdeas",
+   "guide": "https://www.freebsd.org/projects/summerofcode/",
+   "ai": null,
+   "projects": [
+    7,
+    6,
+    9,
+    12,
+    10
+   ]
+  },
+  {
+   "slug": "kotlin-foundation",
+   "name": "Kotlin Foundation",
+   "tech": [
+    "kotlin",
+    "jvm",
+    "ai",
+    "Parsers & Compilers",
+    "Multiplatform"
+   ],
+   "cat": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "ideas": "https://kotlinlang.org/docs/gsoc-2026.html",
+   "guide": "https://kotlinlang.org/docs/gsoc-overview.html",
+   "ai": null,
+   "projects": [
+    0,
+    4,
+    4,
+    7,
+    2
+   ]
+  },
+  {
+   "slug": "jboss-community",
+   "name": "JBoss Community",
+   "tech": [
+    "java",
+    "react",
+    "golang",
+    "cloud"
+   ],
+   "cat": [
+    "Web",
+    "Infrastructure and cloud"
+   ],
+   "ideas": "https://redhat.atlassian.net/wiki/spaces/GSOC/pages/183304705/Google+Summer+of+Code+2026+Ideas",
+   "guide": "https://spaces.redhat.com/display/GSOC/Google+Summer+of+Code+-+contributor+guide",
+   "ai": null,
+   "projects": [
+    9,
+    0,
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "slug": "openms-inc",
+   "name": "OpenMS Inc",
+   "tech": [
+    "python",
+    "cython",
+    "c++",
+    "pytorch",
+    "Streamlit"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://openms.de/news/gsoc2026/",
+   "guide": "https://openms.de/news/gsoc2026/",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "qubes-os-f3",
+   "name": "Qubes OS",
+   "tech": [
+    "c",
+    "python",
+    "xen"
+   ],
+   "cat": [
+    "Operating systems",
+    "Security"
+   ],
+   "ideas": "https://doc.qubes-os.org/en/latest/developer/general/gsoc.html#project-ideas",
+   "guide": "https://doc.qubes-os.org/en/latest/developer/general/gsoc.html#information-for-students",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "slug": "jitsi",
+   "name": "Jitsi",
+   "tech": [
+    "javascript",
+    "java",
+    "react",
+    "kotlin",
+    "webrtc"
+   ],
+   "cat": [
+    "Media",
+    "Web"
+   ],
+   "ideas": "https://github.com/jitsi/gsoc-ideas/blob/master/2026/README.md",
+   "guide": "https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-contributing",
+   "ai": null,
+   "projects": [
+    6,
+    0,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "slug": "malariagen",
+   "name": "MalariaGEN",
+   "tech": [
+    "python",
+    "GCS"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://docs.google.com/document/d/178LEZEsC0xbknHDId83k5XzIDRtnyVw243Ta0fhlvPM/edit?tab=t.0",
+   "guide": "https://docs.google.com/document/d/178LEZEsC0xbknHDId83k5XzIDRtnyVw243Ta0fhlvPM/edit?usp=sharing",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "slug": "incf",
+   "name": "INCF",
+   "tech": [
+    "python",
+    "javascript",
+    "java",
+    "c++",
+    "gpu"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://docs.google.com/document/d/1XkelmTUV8zMtg99GsZhbYvPoyUG5uzEIWji7IXj0M4k/edit?tab=t.0",
+   "guide": "https://docs.google.com/document/d/16H8MlUl_0EbhL1IC4ddRZKYeMAd9JtAHCuxY5piZOGc/",
+   "ai": null,
+   "projects": [
+    35,
+    22,
+    27,
+    25,
+    22
+   ]
+  },
+  {
+   "slug": "german-center-for-open-source-ai",
+   "name": "German Center for Open Source AI",
+   "tech": [
+    "python",
+    "pytorch",
+    "scikit-learn"
+   ],
+   "cat": [
+    "Data",
+    "Artificial Intelligence"
+   ],
+   "ideas": "https://github.com/gc-os-ai/mentoring-projects/blob/main/2026/ideas_list.md",
+   "guide": "https://github.com/gc-os-ai/mentoring-projects/blob/main/README.md#contributor-guides",
+   "ai": null,
+   "projects": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "slug": "rtems-project",
+   "name": "RTEMS Project",
+   "tech": [
+    "python",
+    "c/c++",
+    "assembly",
+    "posix"
+   ],
+   "cat": [
+    "Operating systems",
+    "Science and medicine"
+   ],
+   "ideas": "https://projects.rtems.org/gsoc/",
+   "guide": "https://projects.rtems.org/gsoc/",
+   "ai": null,
+   "projects": [
+    4,
+    3,
+    5,
+    8,
+    8
+   ]
+  },
+  {
+   "slug": "machine-learning-for-science-ml4sci",
+   "name": "Machine Learning for Science (ML4SCI)",
+   "tech": [
+    "python",
+    "machine learning",
+    "c++",
+    "data analysis",
+    "artificial intelligence"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Data"
+   ],
+   "ideas": "https://ml4sci.org/activities/gsoc2026.html",
+   "guide": null,
+   "ai": null,
+   "projects": [
+    20,
+    23,
+    26,
+    31,
+    30
+   ]
+  },
+  {
+   "slug": "global-alliance-for-genomics-and-health",
+   "name": "Global Alliance for Genomics and Health",
+   "tech": [
+    "python",
+    "postgresql",
+    "java",
+    "react",
+    "rust"
+   ],
+   "cat": [
+    "Science and medicine",
+    "Web"
+   ],
+   "ideas": "https://docs.google.com/document/d/1SeDP5Ny7Gt42g5oY9jdN15Wx6RXtJ9dDcaPeYBvKBcE/edit?tab=t.0#heading=h.qflicizcqlm",
+   "guide": "https://docs.google.com/document/d/1Sje_91qcUMkRK9d_BS_8Y-c2r7cCa8h4Csy6d0-xKlQ/edit?usp=sharing",
+   "ai": null,
+   "projects": [
+    8,
+    7,
+    5,
+    0,
+    4
+   ]
+  }
+ ],
+ "selected": {
+  "tusharthakur04": {
+   "org": "webpack",
+   "title": "Webpack: New Documentation Website"
+  },
+  "harz05": {
+   "org": "CERN-HSF",
+   "title": "ML Inference on heterogeneous architectures using SOFIE"
+  },
+  "reach2saksham": {
+   "org": "AOSSIE",
+   "title": "Engineering i18n, l10n ready, dual theme, WCAG 2.2 aware & optimized frontends, pages & npm packages"
+  },
+  "aadyot1": {
+   "org": "Zulip",
+   "title": "Cluster of priority features focused on message feed, compose, and channel settings"
+  },
+  "aakarsh751": {
+   "org": "R project for statistical computing",
+   "title": "RobStatTM-Py: Python Wrappers for Modern Robust Statistical Estimation"
+  },
+  "cheweaaron609-png": {
+   "org": "Python Software Foundation",
+   "title": "Open World Holidays Framework Generate l10n file on per locale basis"
+  },
+  "klankers": {
+   "org": "IOOS",
+   "title": "Filling the gaps within the IOOS quality control schema for ocean glider data."
+  },
+  "muhammadaashiraslam": {
+   "org": "preCICE",
+   "title": "Website Modernization Migration from Jekyll to Hugo"
+  },
+  "aashirvad08": {
+   "org": "CERN-HSF",
+   "title": "Publication of OmniFold Weights A Standardized Format for ML Based Unfolding Results"
+  },
+  "aashishpanthi": {
+   "org": "Processing Foundation",
+   "title": "Continued Development of Translation Tracker"
+  },
+  "san1357": {
+   "org": "QC-Devs",
+   "title": "Better Linking Between Libcint and Gbasis"
+  },
+  "abd002": {
+   "org": "The Linux Foundation",
+   "title": "COSMIC Desktop Printer Setup Tool"
+  },
+  "abderhman487": {
+   "org": "VideoLAN",
+   "title": "Vulkan video filters: deinterlace, adjust, sharpen and others"
+  },
+  "abhaybansal16": {
+   "org": "OWASP Foundation",
+   "title": "Intelligent Execution Engine, Adaptive Scheduling & Advanced Tooling Integration"
+  },
+  "abhaykumardas": {
+   "org": "OpenVINO Toolkit",
+   "title": "FLASH: A Framework for Synthetic Anomaly Generation in Industrial Anomaly Detection"
+  },
+  "codewithabhay10": {
+   "org": "Jitsi",
+   "title": "Multi Screen Support for Jitsi Meet"
+  },
+  "itsabhinavm": {
+   "org": "Wikimedia Foundation",
+   "title": "Montage Improvements"
+  },
+  "abhishek-kumar-rai5": {
+   "org": "PEcAn Project",
+   "title": "LLM-Assisted Extraction of Agronomic and Ecological Experiments into Structured Data"
+  },
+  "abhishekmishra2808": {
+   "org": "Apache Software Foundation",
+   "title": "Add Multi-User and POSIX File Permission Support to Apache NuttX"
+  },
+  "abhishrestha": {
+   "org": "The Linux Foundation",
+   "title": "Fuzz and Test the go-mfp CPython Binding"
+  },
+  "larythelord": {
+   "org": "NumFOCUS",
+   "title": "Numba Optimized Implementations for scikit bio Performance Critical Functions"
+  },
+  "abracodeabra1": {
+   "org": "Alaska",
+   "title": "Support for Logarithmic Number Systems in Large Language Models"
+  },
+  "axeonv": {
+   "org": "MoganLab",
+   "title": "GSoC 2026 - Tianyou Liu - Julia Plugin with Virtual Environment Support"
+  },
+  "glight2000": {
+   "org": "dora-rs",
+   "title": "Improve Getting Started Documentation"
+  },
+  "dybucc": {
+   "org": "The Rust Foundation",
+   "title": "libc: transition differing bit-width time and offset variants and deprecate bug-prone constants"
+  },
+  "adit-0132": {
+   "org": "R project for statistical computing",
+   "title": "Multilingual documentation of R packages"
+  },
+  "goyaladitya05": {
+   "org": "OpenVINO Toolkit",
+   "title": "OpenVINO GenAI: Add Image-to-Video Support to LTX Video Generation Pipeline"
+  },
+  "obsidiannnn": {
+   "org": "Ruby",
+   "title": "Eliminating Shim Methods via Method Rewriting in LowType"
+  },
+  "arcoder181105": {
+   "org": "Open Transit Software Foundation",
+   "title": "Maglev Next Generation REST API Server"
+  },
+  "quant-quasar": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "Radiomics Feature Extraction and Calcium Phenotype Discovery"
+  },
+  "itz-agasta": {
+   "org": "OpenStreetMap",
+   "title": "Category Support in Nominatim"
+  },
+  "hanyucrocks": {
+   "org": "Zulip",
+   "title": "Zulip's REST API Documentation: Complete Endpoint Coverage and OpenAPI Spec Refactoring"
+  },
+  "ahmedxgouda": {
+   "org": "OWASP Foundation",
+   "title": "Optimize Nest GraphQL API and CI/CD."
+  },
+  "ahmed-idani": {
+   "org": "CERN-HSF",
+   "title": "Fine grained storage for the DUNE experiment"
+  },
+  "ahmed-kamal2004": {
+   "org": "PostgreSQL",
+   "title": "pgmoneta Non-blocking IO, MCP and AI infrastructure"
+  },
+  "3idey": {
+   "org": "CRIU",
+   "title": "Add Support for SCM_CREDENTIALS / SCM_PIDFD and Friends"
+  },
+  "ahmedsobhy01": {
+   "org": "VideoLAN",
+   "title": "Vulkan hardware decoder interop and external rendering for VLC via libplacebo"
+  },
+  "ahmedosamaali": {
+   "org": "cBioPortal for Cancer Genomics",
+   "title": "Automated Clinical Metadata Harmonization Dashboard"
+  },
+  "airajena": {
+   "org": "Apache Software Foundation",
+   "title": "Fineract Business Intelligence"
+  },
+  "akascape": {
+   "org": "GNU Image Manipulation Program",
+   "title": "New Shortcuts Editing Dialog"
+  },
+  "akashgite1": {
+   "org": "MIT App Inventor",
+   "title": "Internationalization Support for Applications Built with MIT App Inventor"
+  },
+  "akshatrai07": {
+   "org": "CERN-HSF",
+   "title": "EKO Oxidation: Maturing the Rust Core of EKO"
+  },
+  "aanokh": {
+   "org": "Apache Software Foundation",
+   "title": "Dynamic Memory Management for Apache AsterixDB"
+  },
+  "alieissa-commits": {
+   "org": "Eclipse Foundation",
+   "title": "Eclipse ThreadX Getting Started: A Modern Board Enablement Framework"
+  },
+  "indalok": {
+   "org": "Rizin",
+   "title": "Classes Analysis for C++ ObjectiveC Swift Dlang Java"
+  },
+  "alok-work23": {
+   "org": "Jitsi",
+   "title": "Jitsi Chat Moderation and Editing System (XMPP-based Implementation)"
+  },
+  "aman-raj-srivastva": {
+   "org": "IOOS",
+   "title": "Integrating Empirical Dynamic Modeling (EDM) into the Fisheries Integrated Modeling System (FIMS)"
+  },
+  "ghostiee-11": {
+   "org": "NumFOCUS",
+   "title": "Lumen + Xarray Integration"
+  },
+  "amitkumarashutosh": {
+   "org": "rocket.chat",
+   "title": "High-Performance Message Parser Rewrite"
+  },
+  "amitdevv": {
+   "org": "GNU Mailman",
+   "title": "Improved UI for Subscription Management"
+  },
+  "ammaarrahmed": {
+   "org": "Open Robotics",
+   "title": "Client Library System Performance Monitoring Enhancements"
+  },
+  "aamrindersingh": {
+   "org": "The Libreswan Project",
+   "title": "Add HOST-TO-HOST Support on BSD"
+  },
+  "arkhamknight25": {
+   "org": "NixOS Foundation",
+   "title": "Remove the Build Hook Mechanism, Store Extensions"
+  },
+  "developeramrit": {
+   "org": "AOSSIE",
+   "title": "StablePay: Enabling a Multi-Stablecoin Payment Experience"
+  },
+  "ananya-in-tech": {
+   "org": "OWASP Foundation",
+   "title": "BLT Vanish: A Cybersecurity Guardian that protects a Person’s Digital Life in Real-time"
+  },
+  "andresfercervell": {
+   "org": "Gambit: The package for computation in game theory",
+   "title": "Implementing the Herings & Peeters Differentiable Homotopy in Gambit"
+  },
+  "aneesafatima": {
+   "org": "AOSSIE",
+   "title": "Carbon-Aware Local Fitness Tracker"
+  },
+  "coderangshu": {
+   "org": "The FreeBSD Project",
+   "title": "NanoBSD Reimagined"
+  },
+  "sharoniv0x86": {
+   "org": "Neutralinojs",
+   "title": "CLI Plugin to generate platform-specific installers"
+  },
+  "anishk85": {
+   "org": "JdeRobot",
+   "title": "RoboticsAcademy: Drone Cat-Mouse Chase with Two Concurrent Drones"
+  },
+  "ankitsharma101": {
+   "org": "Eclipse Foundation",
+   "title": "Improving the Eclipse Theia Framework Adopter Experience"
+  },
+  "ankushhkapoor": {
+   "org": "Python Software Foundation",
+   "title": "OWHF: Enhancing Indian Holidays: National and Subdivision Accuracy with Comprehensive Localization"
+  },
+  "antubattle": {
+   "org": "CERN-HSF",
+   "title": "Automatic answering and evaluation of support tickets"
+  },
+  "anukah": {
+   "org": "The ns-3 Network Simulator Project",
+   "title": "Integrating 5G NR module with ns-3-ai"
+  },
+  "anvika-singhal": {
+   "org": "The Julia Language",
+   "title": "komamripy - Python Wrapper for KomaMRI"
+  },
+  "ao-chuba": {
+   "org": "QC-Devs",
+   "title": "Improve Robustness of Poisson Solver"
+  },
+  "apoorv7g": {
+   "org": "Accord Project",
+   "title": "Automated Compilation Verification Across All Concerto Code Generation Languages"
+  },
+  "aqib-nawab": {
+   "org": "C2SI",
+   "title": "Proposal for B0Bot"
+  },
+  "aqil-ahmad": {
+   "org": "FOSSASIA",
+   "title": "Implement Exhibitor and Sponsor Management Plugin for Eventyay"
+  },
+  "archie-2006": {
+   "org": "GNU Mailman",
+   "title": "Dynamic Sublists (Conversations) for GNU Mailman 3"
+  },
+  "ar-in0": {
+   "org": "RTEMS Project",
+   "title": "lwIP TCP/IP Network Stack Improvements"
+  },
+  "armaanngupta": {
+   "org": "Cuneiform Digital Library Initiative (CDLI)",
+   "title": "MCP Server and Agent for CDLI"
+  },
+  "armoredvortex": {
+   "org": "The Honeynet Project",
+   "title": "GreedyBear: Dashboard Modularization"
+  },
+  "arnavballincode": {
+   "org": "FOSSASIA",
+   "title": "VoxBento: Real-Time Speech Translation and Multilingual Interpretation"
+  },
+  "arnavdham": {
+   "org": "CERN-HSF",
+   "title": "Apache Arrow Interface for PODIO"
+  },
+  "hanara2112": {
+   "org": "German Center for Open Source AI",
+   "title": "Pairwise Causal Discovery Algorithms in pgmpy"
+  },
+  "ashike24": {
+   "org": "OWASP Foundation",
+   "title": "OWASP GenAI Security Project : FinBot CTF (Agentic AI Security “Juice Shop”)"
+  },
+  "ashum9": {
+   "org": "MoFA Org",
+   "title": "Cognitive Ecosystem: Unified Agent Coordination, Observability, and Intelligence for MoFA"
+  },
+  "sneaky-potato": {
+   "org": "LabLua",
+   "title": "Lunatik eBPF Abstraction Layer: TC, Scheduler binding and eBPF Maps"
+  },
+  "ashwani1330": {
+   "org": "JdeRobot",
+   "title": "Robotics Academy: Palletizing with an Industrial Robot Exercise"
+  },
+  "aprabou": {
+   "org": "UC OSPO",
+   "title": "Extensions to the Scenic Driving Domain"
+  },
+  "aster89": {
+   "org": "Haskell.org",
+   "title": "Case split plugin"
+  },
+  "atharv3221": {
+   "org": "checkstyle",
+   "title": "Improve Google Style coverage on false negatives"
+  },
+  "atharvamhaske": {
+   "org": "Open Science Labs",
+   "title": "Implement Provider Security & Ecosystem Expansion"
+  },
+  "atharva0506": {
+   "org": "AOSSIE",
+   "title": "Chainvoice: Private On-Chain Invoicing with ThruBox Encrypted Relay"
+  },
+  "atharvyadav22": {
+   "org": "Kiwix",
+   "title": "Testing & Reliability Engineering for Kiwix Android"
+  },
+  "icebka": {
+   "org": "CERN-HSF",
+   "title": "Characterizing I/O Performance for ML Data Loaders at Scale using Darshan"
+  },
+  "atta-ullah01": {
+   "org": "The P4 Language Consortium",
+   "title": "Polyglot P4TC: Python and Rust API Wrappers for P4TC"
+  },
+  "avanishsalunke": {
+   "org": "GNU Octave",
+   "title": "Add LinearModel and CompactLinearModel objects to the statistics package"
+  },
+  "avantika11036": {
+   "org": "UC OSPO",
+   "title": "Developing a User-Centric Website for the Network Simulation Bridge (NSB)"
+  },
+  "avinxshkd": {
+   "org": "Alaska",
+   "title": "A Reference Implementation for concore Library in Julia"
+  },
+  "aviralgarg05": {
+   "org": "Apache Software Foundation",
+   "title": "Apache NuttX- Create a NuttX Distribution Layer with Dynamic ELF Application and Library Support"
+  },
+  "ayman-art": {
+   "org": "OWASP Foundation",
+   "title": "Adding the EoP Game to the card browser"
+  },
+  "bakayu": {
+   "org": "The Linux Foundation",
+   "title": "COSMIC Desktop Print Dialog"
+  },
+  "xarsenicx": {
+   "org": "Mixxx",
+   "title": "Rebuild the LateNight theme in QML"
+  },
+  "ayush-vish": {
+   "org": "UC OSPO",
+   "title": "DATA PORTABILITY BACKUP AND OFFLINE PEERCHAT FOR PEERSKY BROWSER"
+  },
+  "acidicneko": {
+   "org": "RTEMS Project",
+   "title": "Add packaging options to RTEMS Deployment."
+  },
+  "ayushman1210": {
+   "org": "PEcAn Project",
+   "title": "Benchmarking and Validation Framework"
+  },
+  "jaisheesh-2006": {
+   "org": "CNCF",
+   "title": "Demonstrating Kpt Configuration-as-Data with the OpenTelemetry Demo"
+  },
+  "nagarjuna0033": {
+   "org": "The Mifos Initiative",
+   "title": "Mifos Pay: Personal Money Management & Financial Analytics Module"
+  },
+  "bandhan-majumder": {
+   "org": "Jitsi",
+   "title": "Document Picture-in-Picture for browser meetings"
+  },
+  "blueee04": {
+   "org": "INCF",
+   "title": "Explainable Spatio-Temporal Graph Evolution for Developmental Neuroscience"
+  },
+  "abdelrahman725": {
+   "org": "Zulip",
+   "title": "Optimize performance and scalability, and LLM conversation summaries"
+  },
+  "beingamanforever": {
+   "org": "GNU Octave",
+   "title": "Add anova Classdef Object to the GNU Octave Statistics Package"
+  },
+  "bhargav-j47": {
+   "org": "The Linux Foundation",
+   "title": "device tree bindings : Convert  to DT schema"
+  },
+  "bhavjsh": {
+   "org": "FOSSASIA",
+   "title": "Feature Expansion and Optimization of Smart Badge Apps"
+  },
+  "bhudevbhanpuriya": {
+   "org": "OSGeo (Open Source Geospatial Foundation)",
+   "title": "Time-Travel Data Access and Versioning UI for istSOS Web Administration"
+  },
+  "bhumikagarggg": {
+   "org": "Meshery",
+   "title": "Graph Database Integration"
+  },
+  "bipullamsal": {
+   "org": "VideoLAN",
+   "title": "Test harness for VLC Lua scripts"
+  },
+  "bjarneh22": {
+   "org": "R project for statistical computing",
+   "title": "Integrating Distributional Copula Regression into the gamboostLSS Package"
+  },
+  "rosette2237": {
+   "org": "Apache Software Foundation",
+   "title": "CPU/GPU Checkpoint and Restore for Airavata Linkspan"
+  },
+  "bd103": {
+   "org": "St. Jude Children's Research Hospital",
+   "title": "WDL Python Bindings"
+  },
+  "annonnymmousss": {
+   "org": "Graphite",
+   "title": "Text Improvement"
+  },
+  "c88-yq": {
+   "org": "Open Robotics",
+   "title": "Scalable Multi-Robot Integration and Automated Bridging for ROS 2 and Gazebo"
+  },
+  "chandankt-git": {
+   "org": "Open Science Labs",
+   "title": "MedVision + Explainability: Medical Image Analysis with Interpretable AI"
+  },
+  "x15sr71": {
+   "org": "CCExtractor Development",
+   "title": "CCExtractor v1.00 Release"
+  },
+  "zhang-charlie": {
+   "org": "JBoss Community",
+   "title": "WildFly Elytron Native PEM KeyStore for Kubernetes TLS Secrets"
+  },
+  "chetanr25": {
+   "org": "United Nations Office of Information Communication Technology",
+   "title": "FireForm: An Open Source “Report Once, File Everywhere” System for First Responders"
+  },
+  "chidwipak": {
+   "org": "DeepChem",
+   "title": "Implement RFDiffusion and RFDiffusion All-Atom in DeepChem"
+  },
+  "brawlerxull": {
+   "org": "CCExtractor Development",
+   "title": "CCExtractor: TaskWarrior Mobile App"
+  },
+  "chinmay": {
+   "org": "NumFOCUS",
+   "title": "Large Scale HEOM Solver Using PETSc"
+  },
+  "chisomnwa": {
+   "org": "Internet Archive",
+   "title": "From Messy Subjects to First-Class Genre Tags"
+  },
+  "cloud0310": {
+   "org": "The Rust Foundation",
+   "title": "XDG path support for rustup"
+  },
+  "codebreaker32": {
+   "org": "Project Mesa",
+   "title": "Continuous-Time Agent State and Event-Driven Actions for Mesa"
+  },
+  "contruect": {
+   "org": "Apache Software Foundation",
+   "title": "HugeGraph Query Engine Dependency Modernization"
+  },
+  "cott3r": {
+   "org": "International Catrobat Association",
+   "title": "SeaSee’r: Immersive ROV Mapping"
+  },
+  "ctrlvnt": {
+   "org": "FOSSASIA",
+   "title": "Enhance the feature set of the Flutter Badge Magic and Magic E-paper applications"
+  },
+  "ultradagon": {
+   "org": "Tiled",
+   "title": "Tiled: New Hardware Renderer"
+  },
+  "dakshhhhh16": {
+   "org": "Alaska",
+   "title": "Telehealth Effectiveness and Necessity Tracker for Alaska (TENeT)"
+  },
+  "thatsdc": {
+   "org": "Jenkins",
+   "title": "AI Chatbot to Guide User Workflow"
+  },
+  "darshan-dev57": {
+   "org": "The JPF team",
+   "title": "Java 17 Support for Java Pathfinder (JPF)"
+  },
+  "mrquantum1915": {
+   "org": "Rizin",
+   "title": "Function prelude detection plugin"
+  },
+  "riverdave": {
+   "org": "LLVM Compiler Infrastructure",
+   "title": "CIR Combine: Cross-Boundary Analysis for Heterogeneous CUDA/HIP Compilation"
+  },
+  "arcceus": {
+   "org": "CRIU",
+   "title": "Enabling Checkpoint/Restore of Rootless Containers"
+  },
+  "derrickunleashed": {
+   "org": "R project for statistical computing",
+   "title": "C++ Acceleration and Modern Architectures for {torchvision} in R"
+  },
+  "dev10-sys": {
+   "org": "Sugar Labs",
+   "title": "GTK4 Transition Part 2: Sugar Shell"
+  },
+  "devanuragt": {
+   "org": "LibreHealth",
+   "title": "Enhancement Cross-Platform Synchronization for NeoRoo using d2 library"
+  },
+  "devsuryansh": {
+   "org": "Data for the Common Good",
+   "title": "Data Density Heatmap Application"
+  },
+  "dhanashreepetare": {
+   "org": "DBpedia",
+   "title": "Databus Python Client: Manifest-Driven Reproducible Workflow Orchestration"
+  },
+  "dhanavanthesh": {
+   "org": "Open Technologies Alliance - GFOSS",
+   "title": "Python Bindings and Real Time 3D Visualization for OpenTRIM"
+  },
+  "dhruvshetty22": {
+   "org": "Zulip",
+   "title": "Make Zulip Integrations Accessible, Bot Permissions Management and OAuth  System"
+  },
+  "dilkhush00": {
+   "org": "KolibriOS Project Team",
+   "title": "Native Matrix Client for KolibriOS"
+  },
+  "retryoos": {
+   "org": "Eclipse Foundation",
+   "title": "Test Suite for Type Management Refactorings in 4diac IDE"
+  },
+  "proftr55": {
+   "org": "SageMath",
+   "title": "Gabow Arborescence Packing In SageMath"
+  },
+  "stoeckoverflow": {
+   "org": "LLVM Compiler Infrastructure",
+   "title": "Extending Clang API Notes for C++:  Overload-Specific Annotations for Ordinary Methods"
+  },
+  "dorna-gyawali": {
+   "org": "The Honeynet Project",
+   "title": "GreedyBear Injection Event Collector API"
+  },
+  "ebuzerdrmz44": {
+   "org": "Python Software Foundation",
+   "title": "Vorta Architecture Refactoring and Borgmatic Integrations"
+  },
+  "eclipse1605": {
+   "org": "NumFOCUS",
+   "title": "Predictively Oriented Posteriors in PyMC"
+  },
+  "woodman04": {
+   "org": "SymPy",
+   "title": "Improving Symbolic Integration in SymPy: Rationalizing Substitutions and Trigonometric Methods"
+  },
+  "edk12564": {
+   "org": "Apache Software Foundation",
+   "title": "Create a new Backend for Frontend and Frontend POC for Apache Fineract"
+  },
+  "eeshu-yadav": {
+   "org": "OpenWISP",
+   "title": "Persistent & Scheduled Firmware Upgrades"
+  },
+  "eliaaazzz": {
+   "org": "Apache Software Foundation",
+   "title": "Native Streaming Transforms for the Apache Beam Python SDK"
+  },
+  "nsvke": {
+   "org": "GNU Compiler Collection (GCC)",
+   "title": "[gccrs] Adding Infrastructure to Compile the Rust 'alloc' Crate"
+  },
+  "evanluo42": {
+   "org": "Blender Foundation",
+   "title": "Improved Mesh Smoothing for Blender"
+  },
+  "fahdfady": {
+   "org": "MetaCall",
+   "title": "Improve MetaSSR"
+  },
+  "faheem12005": {
+   "org": "Jenkins",
+   "title": "Jenkins email notifications using Outlook SMTP with OAuth"
+  },
+  "shirsakm": {
+   "org": "MetaBrainz Foundation Inc",
+   "title": "Integrate MusicBrainz events into ListenBrainz"
+  },
+  "falloficaruss": {
+   "org": "Project Mesa",
+   "title": "Hypergraph-Based Meta-Agents for Mesa"
+  },
+  "faraz-shamim": {
+   "org": "INCF",
+   "title": "BreathState: A Cross Platform App for HRV Biofeedback and Resonance Breathing Protocols"
+  },
+  "berardifra": {
+   "org": "The Honeynet Project",
+   "title": "IntelOwl: Integrating a Self-Deployed LLM Chatbot for Threat Intelligence"
+  },
+  "efpiem": {
+   "org": "KolibriOS Project Team",
+   "title": "RSS news reader"
+  },
+  "notkanye23": {
+   "org": "Debian",
+   "title": "Attack of the Clones: Fight Back Using Code Duplication Detection From Security Patches"
+  },
+  "garvitkhandelwal31": {
+   "org": "Submitty",
+   "title": "AI/ML to Enhance and Streamline Manual/TA Grading"
+  },
+  "gativarshney": {
+   "org": "The Linux Foundation",
+   "title": "AI Driven Printer Compatibility and Recommendation Portal"
+  },
+  "gaurav02081": {
+   "org": "CCExtractor Development",
+   "title": "Sample Platform NG Modernisation & AI-Ready Testing Infrastructure"
+  },
+  "alphaleporus": {
+   "org": "gprMax",
+   "title": "Reactive Simulation and Analytics Integrating marimo with gprMax"
+  },
+  "geetxnshgoyal": {
+   "org": "openSUSE Project",
+   "title": "Uyuni Event-Driven Automation via MQTT and Node-RED"
+  },
+  "gianmarcoschifone": {
+   "org": "checkstyle",
+   "title": "Coverage of Documentation Comments Style Guide"
+  },
+  "humanai-foundation": {
+   "org": "HumanAI",
+   "title": "AI for Mental Health: Bias-Aware Crisis Signal Detection and Confidence-Based Scoring System"
+  },
+  "gkbishnoi07": {
+   "org": "Global Alliance for Genomics and Health",
+   "title": "GA4GH ServiceInfo Sidecar"
+  },
+  "guptapratykshh": {
+   "org": "Ste||ar group",
+   "title": "Modernizing HPX: Architectural stdexec Migration and Subsystem Integration"
+  },
+  "lagmator22": {
+   "org": "OpenVINO Toolkit",
+   "title": "Agentic Toolkit for AI PC with OpenVINO"
+  },
+  "pacokwon": {
+   "org": "The P4 Language Consortium",
+   "title": "Enhancing P4-SpecTec Usability: A Mechanized Specification for Nano-P4"
+  },
+  "pluto-han": {
+   "org": "JabRef e.V.",
+   "title": "Improved LibreOffice-JabRef integration"
+  },
+  "hanzalahwaheed": {
+   "org": "C2SI",
+   "title": "DataLoom"
+  },
+  "zealot-zew": {
+   "org": "Sugar Labs",
+   "title": "Git backend for Music Blocks Part 2"
+  },
+  "karruharin": {
+   "org": "International Catrobat Association",
+   "title": "Dynamic Procedural Map Generation System"
+  },
+  "hariprakazz": {
+   "org": "D Language Foundation",
+   "title": "Ninja Build Backend for DUB"
+  },
+  "harkeerat24": {
+   "org": "CircuitVerse.org",
+   "title": "Structured Format for Saved Circuit Data"
+  },
+  "harzhmehta": {
+   "org": "Liquid Galaxy project",
+   "title": "Local AI with Gemma by Google"
+  },
+  "harshalatre": {
+   "org": "UC OSPO",
+   "title": "PeerSky Mobile Browser: Bringing P2P Web Browsing to Phone"
+  },
+  "harshitg927": {
+   "org": "FOSSology",
+   "title": "Report Aggregation for Compliance"
+  },
+  "harshitbansal184507": {
+   "org": "Konflux",
+   "title": "prefetch: Adding support for the uv Python package manager to the Hermeto project"
+  },
+  "harshitverma109": {
+   "org": "OWASP Foundation",
+   "title": "OWASP Community Snapshots"
+  },
+  "hassnaa9": {
+   "org": "Dart",
+   "title": "C++/C Compatibility Tool for FFIgen"
+  },
+  "haydaramru": {
+   "org": "The Honeynet Project",
+   "title": "Improving Metrics for EventHorizon Tarpits"
+  },
+  "hossamsaberr": {
+   "org": "Pharo Consortium",
+   "title": "High-Performance Data Structures for Pharo Containers"
+  },
+  "sseinmmbaga": {
+   "org": "Wikimedia Foundation",
+   "title": "Enhancing Wikisource Bulk OCR User Controls and Feedback Modal"
+  },
+  "iasonaskrpr": {
+   "org": "LLVM Compiler Infrastructure",
+   "title": "Adding native Fortran support in LLDB"
+  },
+  "iasonmanolas": {
+   "org": "CGAL Project",
+   "title": "Parallel tetrahedral remeshing using TBB"
+  },
+  "incharajayaram": {
+   "org": "Kornia",
+   "title": "GPU Acceleration for kornia-tensor and kornia-imgproc"
+  },
+  "induwaragunasena": {
+   "org": "The Linux Foundation",
+   "title": "BSI TR-03183-2 Conformance and Structural Graph Validation for SPDX SBOMs"
+  },
+  "bitsarebits": {
+   "org": "NumFOCUS",
+   "title": "Reduced Order Modelling with Neural Operators in Gridap.jl"
+  },
+  "joeonit": {
+   "org": "GNU Radio",
+   "title": "Graphical interoperability between CyberEther and GNU Radio (OOT module)."
+  },
+  "itzanway": {
+   "org": "MariaDB",
+   "title": "Optimize INFORMATION_SCHEMA Queries (MDEV-31342 & MDEV-31535)"
+  },
+  "jkelman1324": {
+   "org": "UC OSPO",
+   "title": "LMS Toolkit Functionality for Moodle"
+  },
+  "jwgarber": {
+   "org": "MalariaGEN",
+   "title": "Development of Accurate Relatedness Estimation for Malaria Vectors"
+  },
+  "ijaidev": {
+   "org": "Unikraft",
+   "title": "Add KraftKit Support for Hyperlight"
+  },
+  "jainam-not-a-robot": {
+   "org": "Fortran-lang",
+   "title": "Implementing Coarray Support in LFortran"
+  },
+  "jmesyou": {
+   "org": "Typelevel",
+   "title": "Compile-time Specialization for Scala 3 via Inline Traits"
+  },
+  "jayds22": {
+   "org": "Accord Project",
+   "title": "APAP and MCP Server"
+  },
+  "jayvenn21": {
+   "org": "Apache Software Foundation",
+   "title": "Virtual Filesystem for Molecular Dynamics Dataset Metadata in Apache Airavata"
+  },
+  "jayantparashar10": {
+   "org": "FOSSASIA",
+   "title": "PyTorch Deep Integration Auto Logging for Visdom"
+  },
+  "jnnfrpyn": {
+   "org": "Typelevel",
+   "title": "A Faster Immutable List"
+  },
+  "jophiequ": {
+   "org": "Apache Software Foundation",
+   "title": "Apache SkyWalking Natural Language to BydbQL"
+  },
+  "jeetubhati": {
+   "org": "The FreeBSD Project",
+   "title": "Capsicumize fts(3)"
+  },
+  "jndlansh": {
+   "org": "Submitty",
+   "title": "Interactive User Interfaces With Vue.js — Submitty"
+  },
+  "jocho-smith": {
+   "org": "NumFOCUS",
+   "title": "Stateless API for Scalable and Composable Inference in sbi"
+  },
+  "johyeongseob": {
+   "org": "OpenVINO Toolkit",
+   "title": "Agentic AI for Predictive Maintenance using OpenVINO"
+  },
+  "jorge-1501": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "Quantum Sinusoidal Kolmogorov Arnold Networks for High Energy Physics"
+  },
+  "jpyamamoto": {
+   "org": "Haskell.org",
+   "title": "Restoring Typeclass Refinement Support in LiquidHaskell"
+  },
+  "jayatheerthkulkarni": {
+   "org": "Git",
+   "title": "Improve the new git repo command"
+  },
+  "kabirkhanuja": {
+   "org": "Liquid Galaxy project",
+   "title": "AI Tour Director: An Omni-Agent System for Liquid Galaxy"
+  },
+  "deeptive": {
+   "org": "INCF",
+   "title": "The Virtual Brian : New graphical  widgets for JupyterLab"
+  },
+  "kami922": {
+   "org": "FLARE",
+   "title": "Recover Struct Field Tags and Interface Method Names in GoReSym"
+  },
+  "shahkarnav115-beep": {
+   "org": "OpenVINO Toolkit",
+   "title": "GGUF Reader V2 in OpenVINO GenAI for Direct GGUF Execution via Dynamic Graph Translation"
+  },
+  "kartikangiras": {
+   "org": "JBoss Community",
+   "title": "Debezium Source Connector for Milvus"
+  },
+  "kartiksuryavanshi": {
+   "org": "Oppia Foundation",
+   "title": "1.3. Re-design the topic page"
+  },
+  "kpj2006": {
+   "org": "AOSSIE",
+   "title": "Context-Aware AI Infrastructure & CI/CD-Native XOps for Open Source Governance"
+  },
+  "kaushik-kumar-ceg": {
+   "org": "AboutCode",
+   "title": "ScanCode-Toolkit : Mark required phrases for rules automatically using NLP/AI"
+  },
+  "kboltiz": {
+   "org": "LabLua",
+   "title": "Evaluating Structured Reactive Patterns in Atmos"
+  },
+  "kedar-beginner": {
+   "org": "The ns-3 Network Simulator Project",
+   "title": "Flent Application API Integration and Validation in ns-3"
+  },
+  "keshav0479": {
+   "org": "Joplin",
+   "title": "Idea #7: Local Note Encryption"
+  },
+  "k5602": {
+   "org": "MetaCall",
+   "title": "Rust Multi-Language AST & Cross-Language Dependency Graph"
+  },
+  "khizarshah01": {
+   "org": "rocket.chat",
+   "title": "Agenda Jobs Admin Page"
+  },
+  "kinshukss2": {
+   "org": "OSGeo (Open Source Geospatial Foundation)",
+   "title": "Authentication and Role-Based Access Control for istSOS4"
+  },
+  "kmohnishm": {
+   "org": "JBoss Community",
+   "title": "PyDebeziumAI: Real-time CDC Integration for LangChain & LangGraph using Debezium"
+  },
+  "krish2882005": {
+   "org": "VideoLAN",
+   "title": "Improving the VLC for Unity Developer Experience and Ecosystem"
+  },
+  "krishoncloud": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "Linear attention vision transformers for end to end mass regression and classification"
+  },
+  "krishanyadav333": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "EXXA - Denoising Astronomical Observations of Protoplanetary Disks"
+  },
+  "krxgu": {
+   "org": "LLVM Compiler Infrastructure",
+   "title": "Static Memory Planner for MLIR"
+  },
+  "krishnagandhicode": {
+   "org": "Joomla!",
+   "title": "Translator Feedback Loop for Joomla (Inspired by RLHF)"
+  },
+  "deathgun44": {
+   "org": "Apache Software Foundation",
+   "title": "Fineract-Client-Feign usage for Integration Tests"
+  },
+  "krishna-kg732": {
+   "org": "Kubeflow",
+   "title": "Project 6: MCP Server for Kubeflow SDK"
+  },
+  "geethegreat": {
+   "org": "Processing Foundation",
+   "title": "E2E testing for the p5.js web editor"
+  },
+  "krrish175-byte": {
+   "org": "FOSSology",
+   "title": "Improve CycloneDX Support and Update CycloneDX Exports to Spec Version 1.7"
+  },
+  "amityush-lgtm": {
+   "org": "OpenAstronomy",
+   "title": "Modernizing radiospectra: A Coordinate-Aware and Interoperable Spectral Data Framework"
+  },
+  "banana-three-join": {
+   "org": "Meshery",
+   "title": "Graph Database Integration"
+  },
+  "luca-berton1": {
+   "org": "SymPy",
+   "title": "Enhancement of gcd for polynomials in the sparse representation"
+  },
+  "mohi-devhub": {
+   "org": "Uramaki LAB",
+   "title": "Focus Group Management and Analysis Module for RUXAILAB"
+  },
+  "mfazrinizar": {
+   "org": "Dart",
+   "title": "Android JCA Backend for package:webcrypto"
+  },
+  "madhankumarai": {
+   "org": "Invesalius",
+   "title": "Lightweight TotalSegmentator Integration for CT & MRI Anatomical Segmentation in InVesalius"
+  },
+  "mahi-anol": {
+   "org": "IOOS",
+   "title": "Enhancing CrocoLakeTools with IOOS Data Sync from ERDDAP"
+  },
+  "mairacs": {
+   "org": "Open Technologies Alliance - GFOSS",
+   "title": "Unified SBOM Management via RDF Database Abstraction - Maira Papadopoulou"
+  },
+  "majintosh": {
+   "org": "The FreeBSD Project",
+   "title": "Bluetooth Support for HID Devices"
+  },
+  "rachit7168": {
+   "org": "FOSSASIA",
+   "title": "Polish the eventyay Platform: Stability, Unified UI, APIs, Docs, and User Feedback"
+  },
+  "mallasiddharthreddy": {
+   "org": "DBpedia",
+   "title": "Agentic Question Answering over DBpedia"
+  },
+  "arjun-713": {
+   "org": "Jenkins",
+   "title": "Continue AI-Powered Chatbot for Quick Access to Jenkins Resources"
+  },
+  "link2324": {
+   "org": "VideoLAN",
+   "title": "Auto-synchronise downloaded subtitle with audio using whisper.cpp"
+  },
+  "manik-khajuria-5": {
+   "org": "FOSSASIA",
+   "title": "Smart Experiment Management & Meta-Analysis for Visdom"
+  },
+  "manocormen": {
+   "org": "AnkiDroid",
+   "title": "Open LLM Flashcard Generation for AnkiDroid"
+  },
+  "manshusainishab": {
+   "org": "OWASP Foundation",
+   "title": "OpenCRE Noise & Relevance Filtering Pipeline"
+  },
+  "sa4dus": {
+   "org": "The Rust Foundation",
+   "title": "A Frontend for Safe GPU Offloading in Rust"
+  },
+  "castanedam": {
+   "org": "R project for statistical computing",
+   "title": "nicheR shiny: Interactive GUI for ellipsoid-based virtual niches"
+  },
+  "jarmuszz": {
+   "org": "Typelevel",
+   "title": "Cats Effect & FS2 for Wasm/WASI"
+  },
+  "mathewvallejo": {
+   "org": "INCF",
+   "title": "Towards a Generalized Mapping Framework For Gesture-Responsive Music and Speech Generation"
+  },
+  "mateeb-haider": {
+   "org": "FOSSASIA",
+   "title": "Cross-Platform SCM Support for Scrum Helper"
+  },
+  "matou1306": {
+   "org": "KolibriOS Project Team",
+   "title": "ExtX File System Improvement"
+  },
+  "mayank4352": {
+   "org": "AOSSIE",
+   "title": "Resonate-V4"
+  },
+  "iammazapan": {
+   "org": "omegaUp",
+   "title": "Query Optimization and Performance Benchmarking"
+  },
+  "mahaboobunnisa123": {
+   "org": "OWASP Foundation",
+   "title": "AI Agent for Security User Story Generation from Cornucopia"
+  },
+  "waqibsk": {
+   "org": "MetaBrainz Foundation Inc",
+   "title": "Development of a new Calibre plugin for BookBrainz"
+  },
+  "md61421": {
+   "org": "Open Science Initiative for Perfusion Imaging",
+   "title": "A User Repository of Artifacts for Perfusion Imaging (AURA) Platform"
+  },
+  "mpm-cvr": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "Quantum Latent Diffusion Models for High-Resolution Simulation"
+  },
+  "milansamuel609": {
+   "org": "JBoss Community",
+   "title": "JBoss Web Server Diagnostic Configuration Validation Toolkit"
+  },
+  "alexandraminca": {
+   "org": "OpenAFS",
+   "title": "Implement shell completion for OpenAFS commands"
+  },
+  "mithanielvillard": {
+   "org": "GRAME",
+   "title": "Faust Integration in Godot Game Engine"
+  },
+  "moghit-eou": {
+   "org": "INCF",
+   "title": "Reusable DSOMM Security Pipeline for EBRAINS MIP Platform"
+  },
+  "moabo3li": {
+   "org": "The Rust Foundation",
+   "title": "Priroda: A Debugger for Miri"
+  },
+  "hulxv": {
+   "org": "LLVM Compiler Infrastructure",
+   "title": "Use LLVM libc math routines for compiler-rt floating point routines"
+  },
+  "atif09": {
+   "org": "OpenWISP",
+   "title": "Automatic Extraction of OpenWrt Firmware Image Metadata"
+  },
+  "mohammedrattia": {
+   "org": "Haiku",
+   "title": "Modernizing Haiku's Bluetooth Stack: HCI Completion and HID Profile Implementation"
+  },
+  "mohitbankar": {
+   "org": "ScummVM",
+   "title": "Finishing Implementation of Incomplete Engines"
+  },
+  "mohittalwar23": {
+   "org": "The Linux Foundation",
+   "title": "Extending and hardening mpipe audio support into a real-time loopback infrastructure on Zephyr"
+  },
+  "montekkundan": {
+   "org": "INCF",
+   "title": "Contribute to LORIS: Improving reliability and maintainability in the electrophysiology browser"
+  },
+  "mudit06mah": {
+   "org": "NumFOCUS",
+   "title": "QuTiP: GPU-enabled circuit simulation in qutip-qip"
+  },
+  "aliarif2050": {
+   "org": "Genome Assembly and Annotation",
+   "title": "Browser-Native Genomic Feature Search using SQLite WASM and JBrowse"
+  },
+  "deez-automations": {
+   "org": "OWASP Foundation",
+   "title": "FinBot CTF: The Autonomous Threat Track"
+  },
+  "harissabil": {
+   "org": "International Catrobat Association",
+   "title": "AI Tutor for Pocket Code and Embroidery Designer Students"
+  },
+  "khanrayyan3622": {
+   "org": "Free and Open Source Silicon Foundation",
+   "title": "Using AI to Improve Open-Source IP"
+  },
+  "mukundc25": {
+   "org": "FOSSASIA",
+   "title": "Implement Team Shift Planning and Management Plugin (TeamShifts)"
+  },
+  "muneeb-ahmad-404": {
+   "org": "Invesalius",
+   "title": "Adapt PACS Implementation in InVesalius using DICOM Query/Retrieve (C-FIND, C-GET, C-MOVE)"
+  },
+  "nakul-krishnakumar": {
+   "org": "stdlib",
+   "title": "Add batch machine learning algorithms in Javascript and C"
+  },
+  "naman79820": {
+   "org": "CircuitVerse.org",
+   "title": "Enterprise & Institutional Organization Features — CircuitVerse"
+  },
+  "historicattle": {
+   "org": "Rizin",
+   "title": "Classes Analysis For C++/ObjectiveC/Swift/Dlang/Java"
+  },
+  "nareshmeena12": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "Linear Attention Vision Transformers for CMS End-to-End Jet Classification and Mass Regression"
+  },
+  "natinew77-creator": {
+   "org": "Python Software Foundation",
+   "title": "MNE Python Scaling Documentation Interactivity via JupyterLite and Interactive Plotting"
+  },
+  "nayeraneru": {
+   "org": "Metasploit",
+   "title": "Automated Vulnerable Environment Provisioning for Metasploit"
+  },
+  "neelbarke": {
+   "org": "OpenVINO Toolkit",
+   "title": "Web-Based AI-Assisted OS Image Builder for Intel Edge AI Suites"
+  },
+  "nihaldr": {
+   "org": "CCExtractor Development",
+   "title": "Ultimate Alarm Clock III"
+  },
+  "mrspideynihal": {
+   "org": "MetaCall",
+   "title": "Code Coverage and Memory Tracking Improvements for MetaCall Core"
+  },
+  "nihalxkumar": {
+   "org": "Qubes OS",
+   "title": "Automate template version upgrade"
+  },
+  "nirupon123": {
+   "org": "FOSSASIA",
+   "title": "SUSI Interpretation Project"
+  },
+  "nithurshen": {
+   "org": "EROFS filesystem",
+   "title": "Multi-Threaded Decompression Support in fsck.erofs"
+  },
+  "nitinawari": {
+   "org": "OWASP Foundation",
+   "title": "OWASP FinBot:Guardrail & Detection Framework with Realistic Agentic Security Scenarios (MCP-Ready)"
+  },
+  "nitish084": {
+   "org": "Oppia Foundation",
+   "title": "1.1. Web user feedback"
+  },
+  "nixxx19": {
+   "org": "Processing Foundation",
+   "title": "Enabling Full Multi-Material and Texture Support for .mtl Files in p5.js"
+  },
+  "nonnonhere": {
+   "org": "The Rust Foundation",
+   "title": "Improving Ergonomics and Safety of serialport-rs"
+  },
+  "nuhiat-arefin": {
+   "org": "CCExtractor Development",
+   "title": "Create an XDG DESKTOP PORTAL Backend for Regolith"
+  },
+  "oedfio": {
+   "org": "HumanAI",
+   "title": "AutoEIT Audio-to-text transcription for second/additional language learner data"
+  },
+  "junnygram": {
+   "org": "Meshery",
+   "title": "Expanding and Refining AWS Service Relationships in Meshery"
+  },
+  "omiii-215": {
+   "org": "OpenAstronomy",
+   "title": "Spectral Timing in Julia: Extending Stingray.jl for X-ray Astronomy"
+  },
+  "virus-0-0": {
+   "org": "FOSSASIA",
+   "title": "Eventyay-Hubspot Plugin & VEditor"
+  },
+  "omkar-334": {
+   "org": "OpenVINO Toolkit",
+   "title": "Multi-Object Tracking Integration for OpenVINO Training Extensions (OTX)"
+  },
+  "omkarsarkar204": {
+   "org": "ArduPilot",
+   "title": "AI Assisted ArduPilot Log Diagnostics and Configurator Recommendation System"
+  },
+  "oscmoar07": {
+   "org": "Open Robotics",
+   "title": "QA of Reset of Core Systems"
+  },
+  "osemafadhel": {
+   "org": "The Libreswan Project",
+   "title": "Add Support For Announcing Authentication Methods To Libreswan"
+  },
+  "owen-omalley": {
+   "org": "Blender Foundation",
+   "title": "MaterialX Shader Authoring in Blender"
+  },
+  "p-r-a-v-i-n": {
+   "org": "Django Software Foundation",
+   "title": "Add generate_series() support to contrib.postgres"
+  },
+  "pacoalbacetec": {
+   "org": "OpenStreetMap",
+   "title": "Enhance Pedestrian Routing"
+  },
+  "padmashree06": {
+   "org": "Swift",
+   "title": "DocC Language Features in SourceKit-LSP"
+  },
+  "pakhi-7831": {
+   "org": "INCF",
+   "title": "ImageJ Active Segmentation platform:  Parallel Engine for ASP/IJ"
+  },
+  "paragforwork": {
+   "org": "FreeCAD",
+   "title": "Integrate a client for buildingSMART Data  Dictionary web service."
+  },
+  "pardhavmaradani": {
+   "org": "MDAnalysis",
+   "title": "Dashboard for tracking MD simulation progress with the new streaming interface"
+  },
+  "pareshjoshij": {
+   "org": "Python Software Foundation",
+   "title": "Expanding Global Financial Markets"
+  },
+  "parthaggarwal16": {
+   "org": "OWASP Foundation",
+   "title": "OWASP OpenCRE Module A: Incremental Information Harvesting Pipeline"
+  },
+  "parvm1102": {
+   "org": "The Julia Language",
+   "title": "Improving Automatic Differentiation Support and Performance for GraphNeuralNetworks.jl"
+  },
+  "passavee-losripat": {
+   "org": "OpenVINO Toolkit",
+   "title": "Optimizing Quantized Model Inference on ARM with OpenVINO"
+  },
+  "cppavithra": {
+   "org": "The Linux Foundation",
+   "title": "Implement Missing Greybus Protocols in Zephyr"
+  },
+  "phinart98": {
+   "org": "Data for the Common Good",
+   "title": "Building a Multi-Provider SMART on FHIR Backend for Patient Health Record Access"
+  },
+  "piyush-goenka": {
+   "org": "Ruby",
+   "title": "HTTP Streaming"
+  },
+  "piyush140104": {
+   "org": "OWASP Foundation",
+   "title": "Community Driven Plugin Ecosystem for OWTF"
+  },
+  "prafulgulani": {
+   "org": "Django Software Foundation",
+   "title": "Implementing a Formal Experimental API Framework for Django Core"
+  },
+  "pragnyakhandelwal": {
+   "org": "Python Software Foundation",
+   "title": "Modernizing the EGI MFF Reader for MNE Python via mffpy Integration"
+  },
+  "prajjwalbajpai": {
+   "org": "stdlib",
+   "title": "Add support for Low-Level Singular Value Decomposition via LAPACK"
+  },
+  "pbanakar": {
+   "org": "Apache Software Foundation",
+   "title": "Native RoaringBitmap Integration for Apache Fluss"
+  },
+  "pranavangrish": {
+   "org": "52°North Spatial Information Research GmbH",
+   "title": "MCP for OGC APIs — Developing Model Context Protocols for the Suite of OGC APIs"
+  },
+  "pranjalmanhgaye": {
+   "org": "preCICE",
+   "title": "System Tests Improvements for preCICE"
+  },
+  "pranjal0410": {
+   "org": "C2SI",
+   "title": "Agentic Cognitive Firewall SDK"
+  },
+  "prarthana-1910": {
+   "org": "UC OSPO",
+   "title": "EnergyAPI: An End-to-End API for Energy-Aware Forecasting and Scheduling"
+  },
+  "prasannamishra001": {
+   "org": "omegaUp",
+   "title": "Cronjob Optimization"
+  },
+  "prashant-thakur77": {
+   "org": "Learning Equality",
+   "title": "Implement an accessible, multi-select dropdown component"
+  },
+  "prasu-baran": {
+   "org": "Neutralinojs",
+   "title": "Extending Neutralinojs Native API with Cross-Platform System-Level Capabilities"
+  },
+  "prat260104": {
+   "org": "Invesalius",
+   "title": "Export and import using the .3MF format with Multi-Surface and RGBA Support in InVesalius"
+  },
+  "pratikpawar1401": {
+   "org": "HumanAI",
+   "title": "ISSR - AI-Powered Funding Intelligence (FOA Ingestion + Semantic Tagging)"
+  },
+  "priyadp1": {
+   "org": "DeepChem",
+   "title": "OLMo Support For 7B models In DeepChem"
+  },
+  "pritesh-30": {
+   "org": "Zulip",
+   "title": "Improve Zulip’s Native Integrations and Features around Keyboard and Settings."
+  },
+  "priyanshuthapliyal2005": {
+   "org": "VideoLAN",
+   "title": "Improve CrashDragon for VideoLAN's Crash Reporting Infrastructure in Go and Vue.js"
+  },
+  "pri-yan-shu": {
+   "org": "Mixxx",
+   "title": "Pipewire support for Mixxx"
+  },
+  "prjctimg": {
+   "org": "Processing Foundation",
+   "title": "Friendly gamified learning app for p5.js"
+  },
+  "abhishek-punhani": {
+   "org": "Learning Equality",
+   "title": "Editing of QTI Question types"
+  },
+  "pushpenderrathore": {
+   "org": "Metasploit",
+   "title": "Inline Kerberos and Certificate Trace Presenters for the Metasploit Framework"
+  },
+  "pushpitkamboj": {
+   "org": "OpenWISP",
+   "title": "Add more timeseries database clients to OpenWISP Monitoring"
+  },
+  "raduandreitudorica": {
+   "org": "Unikraft",
+   "title": "Updating Application Libraries (Redis and Nginx)"
+  },
+  "imraflip": {
+   "org": "The Honeynet Project",
+   "title": "Expanding Artemis Coverage with Improved Discovery and Vulnerability Detection"
+  },
+  "raghaddahi": {
+   "org": "Wagtail",
+   "title": "Guide website revamp"
+  },
+  "therazorbill": {
+   "org": "rocket.chat",
+   "title": "Room Header Buttons Ordering"
+  },
+  "rahul-2k4": {
+   "org": "CCExtractor Development",
+   "title": "Build a COSMIC-based Wayland Session for Regolith"
+  },
+  "rajatshedshyal": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "Spectral Operators for Resampling Robust CAC Segmentation"
+  },
+  "rajnisht7": {
+   "org": "FOSSASIA",
+   "title": "Publication & Reproducibility Suite for Visdom:  From Experiment Tracking to Paper-Ready Outputs"
+  },
+  "ramyakappagantu": {
+   "org": "Open Food Facts",
+   "title": "Canadian OLAP Integrated Database"
+  },
+  "ramyak-sharma": {
+   "org": "ScummVM",
+   "title": "Improving Director Engine Compatibility and Tooling"
+  },
+  "ralkhleef": {
+   "org": "Open Science Initiative for Perfusion Imaging",
+   "title": "A Standardized Python Pipeline for Reviewing OSIPI Perfusion Challenge Submissions"
+  },
+  "rawan10101": {
+   "org": "Neovim",
+   "title": "Support WASM as a Neovim Build Target"
+  },
+  "reda-muhamed": {
+   "org": "Joomla!",
+   "title": "Multicategory Support for Joomla Items"
+  },
+  "reemhamraz": {
+   "org": "OpenAstronomy",
+   "title": "Hardening Astropy's Core Stability"
+  },
+  "jean-regis-m": {
+   "org": "OWASP Foundation",
+   "title": "FinBot-AEGIS: Runtime Policy Enforcement and Adversarial Benchmarking for Multi-Agent LLM Systems"
+  },
+  "giuliorinalduzzi": {
+   "org": "The Mifos Initiative",
+   "title": "Update Payment Hub EE dependencies"
+  },
+  "rovertrack": {
+   "org": "Wikimedia Foundation",
+   "title": "Implement lossless JPG transformations in the Commons Android App"
+  },
+  "theroy666": {
+   "org": "INCF",
+   "title": "Project 39 NeuroSim As A Physics Constrained Model for Finite Horizon Network Control Theory"
+  },
+  "codefromlani": {
+   "org": "JSON Schema",
+   "title": "Unify the JSON Schema Test Suite"
+  },
+  "rohan-unbeg": {
+   "org": "Oppia Foundation",
+   "title": "Extend translation infrastructure to exploration metadata and skills"
+  },
+  "rohanshrma222": {
+   "org": "International Catrobat Association",
+   "title": "Gemini-Powered Ecosystem Narration and Analysis Interface"
+  },
+  "rohan-pandeyy": {
+   "org": "AOSSIE",
+   "title": "PictoPy: Expanding into Semantic Intelligence, Memories, Video, and Secure Sharing"
+  },
+  "rohans02": {
+   "org": "AOSSIE",
+   "title": "Fate Protocol: Bull/Bear Coins as Native Oracles"
+  },
+  "rkt0209": {
+   "org": "The Linux Foundation",
+   "title": "CI Testing Programs & Upstream Integration  for OpenPrinting"
+  },
+  "pinjinx": {
+   "org": "AOSSIE",
+   "title": "Rein: Virtual Input System and WebRTC Integration"
+  },
+  "newtronreal": {
+   "org": "Rizin",
+   "title": "Diffing mode"
+  },
+  "rudransh-shrivastava": {
+   "org": "OWASP Foundation",
+   "title": "Nest - OWASP Board Activity and Candidate Verification Framework"
+  },
+  "imrcpan": {
+   "org": "EROFS filesystem",
+   "title": "Porting EROFS to FreeBSD Kernel"
+  },
+  "ryoari": {
+   "org": "AOSSIE",
+   "title": "End to End Open Verifiable LLM:  Deterministic Training & Verification"
+  },
+  "coco-japan-pan": {
+   "org": "The Rust Foundation",
+   "title": "Implementing impl and mut restrictions"
+  },
+  "sxxaq": {
+   "org": "FOSSASIA",
+   "title": "Eventyay Social Media Automation Plugin"
+  },
+  "sachinn-64": {
+   "org": "stdlib",
+   "title": "Expanding the Vega engine to support the analysis of multidimensional data"
+  },
+  "sach2004": {
+   "org": "AOSSIE",
+   "title": "Gluon: Multi-Oracle Reactor Architecture for EVM"
+  },
+  "saadte": {
+   "org": "MalariaGEN",
+   "title": "Building a machine-learning taxon classifier for genomic classification in malaria mosquitoes"
+  },
+  "sahibjotsingh05": {
+   "org": "gprMax",
+   "title": "Building a Comprehensive Test Suite for gprMax"
+  },
+  "yo-whats-up2": {
+   "org": "Zulip",
+   "title": "Cluster of priority features and completing some unfinished projects"
+  },
+  "saket0187": {
+   "org": "NumFOCUS",
+   "title": "Add Spatio-Temporal Datasets Support to GRASS Data Catalog GUI"
+  },
+  "sakirr05": {
+   "org": "OSGeo (Open Source Geospatial Foundation)",
+   "title": "Implementing Planar Face Extraction and K-Core Decomposition Algorithms for pgRouting"
+  },
+  "saksham-sirohi": {
+   "org": "FOSSASIA",
+   "title": "Modernizing eventyay-flowspace: Migrating to Vue 3 with Modern Jitsi Integration"
+  },
+  "salastro": {
+   "org": "SymPy",
+   "title": "Extending Rule-Based Symbolic Integration"
+  },
+  "salmaaliia": {
+   "org": "PostgreSQL",
+   "title": "B-tree Index Bloat Reduction (Page Merge)"
+  },
+  "salva24": {
+   "org": "CERN-HSF",
+   "title": "CARTopiaX: Extending a Next-Generation Platform for Computational Cancer Biology"
+  },
+  "samheckle": {
+   "org": "Processing Foundation",
+   "title": "Expanding L5 Tooling, Starter Flow, and Community Ecosystem"
+  },
+  "goku2099": {
+   "org": "Kubeflow",
+   "title": "Kubeflow SDK/SparkClient - Batch Jobs, Observability & Production Readiness"
+  },
+  "8sami": {
+   "org": "Open HealthCare Network",
+   "title": "IM Wrapper Plugin Proposal For Care (with POC)"
+  },
+  "samk1710": {
+   "org": "AboutCode",
+   "title": "VulnerableCode Insights"
+  },
+  "samuelfoo": {
+   "org": "Open Robotics",
+   "title": "Next-Gen Open-RMF Traffic Management"
+  },
+  "sandipmandal25": {
+   "org": "SW360",
+   "title": "Integration of SW360 and LicenseDB"
+  },
+  "saniyafatima07": {
+   "org": "FLARE",
+   "title": "Capa - Native Script Analysis Support"
+  },
+  "santamrc": {
+   "org": "CircuitVerse.org",
+   "title": "CircuitVerse Mobile App Enhancement"
+  },
+  "sanvishukla": {
+   "org": "Open Science Labs",
+   "title": "Automating Event Sync Pipelines via Github Actions and Building Client-Side Logic for DU Event Board"
+  },
+  "musaqlain": {
+   "org": "NumFOCUS",
+   "title": "DeepForest P_2: Recovering Pixel-Accurate Forest Damage Maps from Coarse Aerial-Survey Polygons"
+  },
+  "sarthaksarthak9": {
+   "org": "CERN-HSF",
+   "title": "AI-Assisted PostgreSQL Optimization Using EXPLAIN Plans"
+  },
+  "sathwikshetty33": {
+   "org": "Zulip",
+   "title": "Extending and improving Zulip’s native integrations and incoming webhook framework."
+  },
+  "satwiksps": {
+   "org": "NumFOCUS",
+   "title": "Neural Network Builder API Refactor"
+  },
+  "saurabh4269": {
+   "org": "OWASP Foundation",
+   "title": "MiTM Proxy Upgrade for OWTF"
+  },
+  "sawankshrma": {
+   "org": "OWASP Foundation",
+   "title": "Modernizing the DSOMM Application: Angular 13 to 22"
+  },
+  "theseyan": {
+   "org": "BRL-CAD",
+   "title": "IfcOpenShell C API, Improved WASM builds, and migration of high-level APIs from Python"
+  },
+  "sayantan-maity-hub": {
+   "org": "GNU Radio",
+   "title": "Hardware in the loop CI"
+  },
+  "segun-ogundipe": {
+   "org": "UC OSPO",
+   "title": "Kubernetes-Native LLM Chatbot for Intelligent Network Diagnostics"
+  },
+  "sjo99-kr": {
+   "org": "Free and Open Source Silicon Foundation",
+   "title": "Robust Implementation and Verification of RISC-V Svadu, Svpbmt, and Svinval for Ariane+OpenPiton"
+  },
+  "sezallagwal": {
+   "org": "rocket.chat",
+   "title": "Minimal MCP Server Generator for Rocket.Chat"
+  },
+  "shaannarendran": {
+   "org": "AnkiDroid",
+   "title": "Redesign Deck Picker"
+  },
+  "shaileshukla529": {
+   "org": "Liquid Galaxy project",
+   "title": "Liquid Galaxy RPG — A Multiplayer 2D Fantasy Game"
+  },
+  "euphoricair7": {
+   "org": "CRIU",
+   "title": "Forensic Checkpointing Framework for Kubernetes"
+  },
+  "katara-jayprakash": {
+   "org": "openSUSE Project",
+   "title": "kubectl-like get command for mgrctl"
+  },
+  "shashaanks": {
+   "org": "52°North Spatial Information Research GmbH",
+   "title": "Weather Routing Tool - QGIS Plugin"
+  },
+  "shashidhar-bm": {
+   "org": "PostgreSQL",
+   "title": "pgmoneta: Storage engines"
+  },
+  "shehrozkashif": {
+   "org": "OpenVINO Toolkit",
+   "title": "Autonomous Desktop GUI Agent Powered by Local LLM/VLM Inference with Intel OpenVINO"
+  },
+  "shinigami-777": {
+   "org": "R project for statistical computing",
+   "title": "hyperSpec-HPC: Fast Sparse Spectral Kernels in R and Rust"
+  },
+  "skr4n": {
+   "org": "GNU Project",
+   "title": "Port parts of GNU libcdio to Rust"
+  },
+  "shivamrut": {
+   "org": "SW360",
+   "title": "GSoC 2026 Proposal: Remove Apache Thrift and Migrate to Direct Spring Service Calls"
+  },
+  "kahnsvaer": {
+   "org": "International Catrobat Association",
+   "title": "Skeleton Based Procedural Animation System for Marine Organisms"
+  },
+  "shivvani-r": {
+   "org": "OpenMRS",
+   "title": "Archiving Voided Data"
+  },
+  "shravanngoswamii": {
+   "org": "The Julia Language",
+   "title": "CLI Tools for Efficient MCMC Inference in TuringLang"
+  },
+  "shreya-khanna": {
+   "org": "HumanAI",
+   "title": "AutoEITesp: Automated Scoring System for (Spanish) Elicited Imitation Task Responses"
+  },
+  "ssz2605": {
+   "org": "Sugar Labs",
+   "title": "Music Blocks Performance"
+  },
+  "ss-9098": {
+   "org": "TARDIS RT Collaboration",
+   "title": "Migrating Visualization Module to Panel."
+  },
+  "shubham-bari": {
+   "org": "DeepChem",
+   "title": "DeepChem-Compatible RFDiffusion Implementation"
+  },
+  "shubham5080": {
+   "org": "AOSSIE",
+   "title": "Gitcord: Local-First Discord-GitHub Integration Bot"
+  },
+  "rampage270906": {
+   "org": "FOSSASIA",
+   "title": "Simplifying Bootloader Entry for LED Badge Magic Devices"
+  },
+  "siddhantcvdi": {
+   "org": "JBoss Community",
+   "title": "Debezium: Source Connector for SQLite"
+  },
+  "siddharthshrimali": {
+   "org": "Git",
+   "title": "Improve Disk Space Recovery for Partial Clones"
+  },
+  "hopessugar": {
+   "org": "The Mifos Initiative",
+   "title": "Mifos X Smart Contract & Loan Agreement Summarization with LLMs"
+  },
+  "sir-sloth-the-lazy": {
+   "org": "MLLAM",
+   "title": "Generalizing to Probabilistic Forecasting Models"
+  },
+  "staree14": {
+   "org": "IOOS",
+   "title": "Enhancing noaa_coops: Bringing Software Engineering Best Practices to Ocean Data Access"
+  },
+  "srishtiii28": {
+   "org": "R project for statistical computing",
+   "title": "Real-Time Detection Transformers and Native C++ Operators for Production-Grade Computer Vision in R"
+  },
+  "stealthwhizz": {
+   "org": "OWASP Foundation",
+   "title": "TRACE: Threat-chain Reconnaissance and Attack-Chain Evidence Engine for Cross-Agent Attack Chains"
+  },
+  "sdass1918": {
+   "org": "Internet Archive",
+   "title": "AI-Assisted Wayback Machine Extension Using Client-Side Prompt API"
+  },
+  "sujalkumar06": {
+   "org": "SymPy",
+   "title": "Enhancing Assumptions via EUF Integration, LRA Robustness, and Property-Based Testing"
+  },
+  "sujaltripathi": {
+   "org": "LibreHealth",
+   "title": "Web Component-based Drag-and-Drop Form Designer for LibreHealth"
+  },
+  "sujay-d07": {
+   "org": "Ceph",
+   "title": "Kafka Security Project"
+  },
+  "sukumarsawant": {
+   "org": "LLVM Compiler Infrastructure",
+   "title": "Enable float80/float128 on Unsupported Targets for LLVM libc"
+  },
+  "sumayabee": {
+   "org": "NumFOCUS",
+   "title": "Conversational Data Visualization: A Live, Interactive Data-Viz Rendering System for LLMs over MCP"
+  },
+  "shinichishi": {
+   "org": "CircuitVerse.org",
+   "title": "CircuitVerse Simulator Integration"
+  },
+  "supriyo760": {
+   "org": "Learning Unlimited",
+   "title": "New Module Management UI"
+  },
+  "omasho-codes": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "Foundation models for End-to-End event reconstruction"
+  },
+  "susmit108": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "Physics Guided Machine Learning on Real Gravitational Lensing Images"
+  },
+  "suubi-joshua": {
+   "org": "OpenMRS",
+   "title": "Support for horizontal scaling of OpenMRS instances."
+  },
+  "swarnadip-kar": {
+   "org": "Mixxx",
+   "title": "Canonical Master Release Track (CMRT) based on the Complete Chromaprint Fingerprint"
+  },
+  "swastikcommits": {
+   "org": "Open Food Facts",
+   "title": "Open Food Facts Explorer - a new generation Frontend"
+  },
+  "syedali237": {
+   "org": "Ceph",
+   "title": "Ceph Dashboard Carbonization and UX Consistency Improvements"
+  },
+  "kh-ub-ayb": {
+   "org": "Sugar Labs",
+   "title": "Music Blocks 4 Program Builder"
+  },
+  "vid-szabi": {
+   "org": "Genome Assembly and Annotation",
+   "title": "Sequence similarity networks for the visualisation and exploration of MGnify Proteins"
+  },
+  "taanvi2205": {
+   "org": "SW360",
+   "title": "Archival and Restore Feature for SW360"
+  },
+  "tahazahid05": {
+   "org": "NumFOCUS",
+   "title": "Trainite: A Toolbox for Machine Learning Experimentation"
+  },
+  "talhaasif7": {
+   "org": "Drupal Association",
+   "title": "AI-Powered Toxic Content and Spam Detection for Drupal"
+  },
+  "yyovil": {
+   "org": "NixOS Foundation",
+   "title": "Enrich Nixpkgs with correct PURLs for accurate SBOMs"
+  },
+  "tarunyaprogrammer": {
+   "org": "C2SI",
+   "title": "WebiU Website and NPM Pack - C2SI / SCoRe Lab"
+  },
+  "tejas7007": {
+   "org": "PEcAn Project",
+   "title": "Benchmarking PEcAn’s Carbon Reanalysis Against TRENDY and CMIP6 Using ILAMB"
+  },
+  "tejasv-singh": {
+   "org": "Project Mesa",
+   "title": "Modernizing Mesa-Geo: PropertyLayer Refactor, Cell/Agent Decoupling & Visualization Overhaul"
+  },
+  "tenerife-q": {
+   "org": "C2SI",
+   "title": "LensMint Compression Resilient ZK Proofs and Rust Upgrade"
+  },
+  "thekalpeshpawar": {
+   "org": "The Mifos Initiative",
+   "title": "Mifos X Open Banking App"
+  },
+  "machine-moon": {
+   "org": "Apache Software Foundation",
+   "title": "An HTTP/3 Module for the Apache HTTP Server Using OpenSSL QUIC and nghttp3"
+  },
+  "timon-schelling": {
+   "org": "Graphite",
+   "title": "GPU-Accelerated Brush and integration with Drawing Tablet Input"
+  },
+  "anonymoux47": {
+   "org": "GNOME Foundation",
+   "title": "Recover from GPU Resets"
+  },
+  "dorakingx": {
+   "org": "Machine Learning for Science (ML4SCI)",
+   "title": "Quantum Circuit Design with LLMs"
+  },
+  "trxvorr": {
+   "org": "PostgreSQL",
+   "title": "pgagroal: Advanced security"
+  },
+  "vtushar06": {
+   "org": "JSON Schema",
+   "title": "Comprehensive Test Suite for Format Validation"
+  },
+  "uchout": {
+   "org": "QEMU",
+   "title": "USB Device Redirection for qemu-rdp"
+  },
+  "ujjawalprabhat": {
+   "org": "OpenMRS",
+   "title": "Service Queues"
+  },
+  "ujjwx1": {
+   "org": "Open Technologies Alliance - GFOSS",
+   "title": "Visual Studio Code plugin for CScout"
+  },
+  "uninterpretable-evolving-blackbox": {
+   "org": "Genome Assembly and Annotation",
+   "title": "askVEPai: AI chatbot interface for Ensembl VEP web"
+  },
+  "utkarshmer05": {
+   "org": "CGAL Project",
+   "title": "Enhancing CGAL Python Bindings"
+  },
+  "utkuyilmaz1903": {
+   "org": "NumFOCUS",
+   "title": "SciML Comprehensive Non Uniform Grid Support for MethodOfLines"
+  },
+  "v4vansh": {
+   "org": "GNU Image Manipulation Program",
+   "title": "Revamping the GIMP Text Engine HarfBuzz and OpenType"
+  },
+  "decodex15": {
+   "org": "AOSSIE",
+   "title": "EduAI - Move Your Body - Vaibhav Aryan"
+  },
+  "vai-man": {
+   "org": "R project for statistical computing",
+   "title": "Classbound: Exploring Boundaries for Classifiers"
+  },
+  "vaishnavionpc": {
+   "org": "CERN-HSF",
+   "title": "Generative-AI Assisted Testing of Complex Stacks of Spack Packages"
+  },
+  "vanitascodes": {
+   "org": "CERN-HSF",
+   "title": "Constellation: Web Interface for Controlling and Monitoring Experimental Setups"
+  },
+  "v4xsh": {
+   "org": "Ste||ar group",
+   "title": "Scalable Tracy Integration for HPX: Unified Task Lifecycle and Causal Tracing"
+  },
+  "algofoe": {
+   "org": "Neuroinformatics Unit",
+   "title": "BrainGlobe: Miscellaneous maintenance work on BrainGlobe overall infrastructure (Varun)"
+  },
+  "this-is-varunxyz": {
+   "org": "International Catrobat Association",
+   "title": "Pocket Paint Flutter: antialiasing and smoothing (advanced options)"
+  },
+  "varun-lakhyani": {
+   "org": "Apache Software Foundation",
+   "title": "Improving Iceberg Read Performance"
+  },
+  "vedansh-5": {
+   "org": "FOSSASIA",
+   "title": "Transforming Visdom into a Collaborative Lab Server Platform"
+  },
+  "vedantag17": {
+   "org": "German Center for Open Source AI",
+   "title": "sktime - Interfacing Foundation models"
+  },
+  "vedant2005goyal": {
+   "org": "CERN-HSF",
+   "title": "Consolidate and advance the GPU infrastructure in Clad"
+  },
+  "vedh1234": {
+   "org": "Open Robotics",
+   "title": "Physical AI Inference & Trajectory Upscaling for ros2_control"
+  },
+  "vee1e": {
+   "org": "FLARE",
+   "title": "Extend FLOSS to use the rendering techniques pioneered by QUANTUMSTRAND"
+  },
+  "yatesmold": {
+   "org": "OpenStreetMap",
+   "title": "Make closures.osm.ch Production Ready"
+  },
+  "vennelavarshini18": {
+   "org": "HumanAI",
+   "title": "TCAMP: Automated Team Communication Analysis Pipeline for Human-Factors Research"
+  },
+  "vib3ss": {
+   "org": "The Honeynet Project",
+   "title": "Improving the DICOMHawk Medical Honeypot: Profile-Driven Deception with Fingerprinting & Sandbox"
+  },
+  "viiccwen": {
+   "org": "Apache Software Foundation",
+   "title": "Apache Mahout: Automated API Documentation Pipeline for Qumat & QDP"
+  },
+  "vickysharma-prog": {
+   "org": "NumFOCUS",
+   "title": "DeepForest: Recovering computer vision annotations from historical airborne imagery monitoring"
+  },
+  "thevidz": {
+   "org": "Global Alliance for Genomics and Health",
+   "title": "GA4GH-aligned Trustworthy Federated AI"
+  },
+  "vidith-hundekar": {
+   "org": "The FreeBSD Project",
+   "title": "EFI-Backed Persistent Boot Counter for Early-Boot HMAC in FreeBSD"
+  },
+  "vikramaditya33": {
+   "org": "Kiwix",
+   "title": "Gutenberg UI and Architectural Refactor: Towards a Multi-Source Scraper"
+  },
+  "vineet1101": {
+   "org": "The P4 Language Consortium",
+   "title": "Improving The Traffic Manager of the P4Sim Switch"
+  },
+  "vipulpandey21": {
+   "org": "Learning Unlimited",
+   "title": "Systematic Regression Test Expansion for ESP"
+  },
+  "vishakbaddur": {
+   "org": "C2SI",
+   "title": "B0Bot Agentic AI Framework with LangGraph and Multi-turn Dialogue"
+  },
+  "vishmayraj": {
+   "org": "OSGeo (Open Source Geospatial Foundation)",
+   "title": "istSOS Metadata Connector for Data Spaces and STAC"
+  },
+  "vishruth-thimmaiah": {
+   "org": "The Rust Foundation",
+   "title": "Link Linux kernel and its Modules with Wild"
+  },
+  "vtorlima": {
+   "org": "Open Science Initiative for Perfusion Imaging",
+   "title": "Strengthening pyaslreport reliability through automated testing and CI"
+  },
+  "vtusharr": {
+   "org": "Unikraft",
+   "title": "Expanding the Unikraft Software Catalog"
+  },
+  "awaleed-ahmed": {
+   "org": "BRL-CAD",
+   "title": "BRLCAD Python bindings"
+  },
+  "pig8pig": {
+   "org": "The P4 Language Consortium",
+   "title": "Integrating P4 Based In Network Machine Learning Framework into P4Pi"
+  },
+  "sinyita": {
+   "org": "INCF",
+   "title": "Fix outstanding issues in Brian2CUDA"
+  },
+  "lworakan": {
+   "org": "CERN-HSF",
+   "title": "Transformer based Reconstruction for LHCb PicoCal Calorimeter"
+  },
+  "xbastille": {
+   "org": "CERN-HSF",
+   "title": "AI-Accelerated Signal Reconstruction for the ATLAS Tile Calorimeter at the HL-LHC"
+  },
+  "xonx4l": {
+   "org": "The Rust Foundation",
+   "title": "Port std::arch test suite to rust-lang/rust"
+  },
+  "xevrion": {
+   "org": "KDE Community",
+   "title": "Improving Effect Widgets for Kdenlive"
+  },
+  "yash": {
+   "org": "RTEMS Project",
+   "title": "Add Support for C11 Annex K Bounds-Checking Functions in RTEMS"
+  },
+  "victowolf": {
+   "org": "Dart",
+   "title": "Add WebSocket/GRPC Support to Flutter DevTools Network panel"
+  },
+  "yash-kumarx": {
+   "org": "Accord Project",
+   "title": "Create a new Concerto Runtime in Rust for multi platform deployment"
+  },
+  "ya-shh": {
+   "org": "Kubeflow",
+   "title": "Project 11 - Composable Kale Notebooks with Visual Pipeline Editor"
+  },
+  "yashsuthar983": {
+   "org": "FreeCAD",
+   "title": "3D Constraint driven sketcher/wireframe workbench"
+  },
+  "phantomsoldierking": {
+   "org": "Blender Foundation",
+   "title": "Improving Regression Test Coverage"
+  },
+  "yosfkenawy": {
+   "org": "VideoLAN",
+   "title": "Qt Integration Tests"
+  },
+  "lyraluoyu": {
+   "org": "INCF",
+   "title": "A Machine-Learning Interface for NiMARE"
+  },
+  "yugalkaushik": {
+   "org": "Joplin",
+   "title": "AI-Generated Note Graphs"
+  },
+  "zedddie": {
+   "org": "The Rust Foundation",
+   "title": "Reorganizing tests/ui/issues"
+  },
+  "ziadabdelfatah": {
+   "org": "JabRef e.V.",
+   "title": "Improve handling of older documents by OCR and AI"
+  },
+  "arizmendiwan": {
+   "org": "Open Robotics",
+   "title": "UI/UX improvements to the Crossflow Diagram Editor"
+  },
+  "tonypzy": {
+   "org": "FOSSASIA",
+   "title": "Metadata Tracking and Hyperparameter Visualization for Visdom"
+  },
+  "zhuzhu81998": {
+   "org": "Boa",
+   "title": "A Copy-and-Patch Just-in-Time Compiler for Boa"
+  },
+  "ziadfahmyzewailcity": {
+   "org": "GNU Radio",
+   "title": "GSOC’26: OOT Module for web-based remotePlotting of running flow graphs in GNU Radio 4"
+  },
+  "pdggk": {
+   "org": "Apache Software Foundation",
+   "title": "Enhancing ThingsBoard Integration with IoTDB 2.X Table Mode"
+  },
+  "zikunz": {
+   "org": "MIT App Inventor",
+   "title": "LMS Integration for MIT App Inventor, LTI 1.3 and Google Classroom"
+  }
+ },
+ "names": {
+  "2022": [
+   "52 north spatial information research gmbh",
+   "aboutcode",
+   "aflplusplus",
+   "ankidroid",
+   "aossie",
+   "apache software foundation",
+   "ardupilot",
+   "audacity",
+   "beagleboard org",
+   "blender foundation",
+   "brl cad",
+   "casbin",
+   "cbioportal for cancer genomics",
+   "ccextractor development",
+   "center for translational data science",
+   "ceph",
+   "cern hsf",
+   "cgal project",
+   "chaoss",
+   "checkstyle",
+   "chips alliance",
+   "chromium",
+   "circuitverse org",
+   "cncf",
+   "coreboot",
+   "criu",
+   "cuneiform digital library initiative cdli",
+   "dart",
+   "dbpedia",
+   "debian",
+   "department of biomedical informatics emory university",
+   "django software foundation",
+   "drupal association",
+   "eclipse foundation",
+   "electron",
+   "ffmpeg",
+   "flashrom",
+   "forschungszentrum jülich",
+   "fortran lang",
+   "fossology",
+   "free and open source silicon foundation",
+   "freetype",
+   "freifunk",
+   "frrouting",
+   "genome assembly and annotation",
+   "gentoo foundation",
+   "geomscale",
+   "git",
+   "gitlab",
+   "global alliance for genomics and health",
+   "gnome foundation",
+   "gnss sdr",
+   "gnu compiler collection gcc",
+   "gnu image manipulation program",
+   "gnu octave",
+   "gnu radio",
+   "godot engine",
+   "grame",
+   "haiku",
+   "haskell org",
+   "homebrew",
+   "incf",
+   "inkscape",
+   "intel video and audio for linux",
+   "international catrobat association",
+   "internet health report",
+   "ioos",
+   "jabref e v",
+   "jboss community",
+   "jderobot",
+   "jenkins",
+   "jenkins x",
+   "jitsi",
+   "joomla",
+   "joplin",
+   "kart project",
+   "kde community",
+   "keptn",
+   "kodi",
+   "leap encryption access project",
+   "learning equality",
+   "libcamera",
+   "librecube initiative",
+   "librehealth",
+   "libreoffice",
+   "libssh",
+   "libvirt",
+   "liquid galaxy project",
+   "llvm compiler infrastructure",
+   "machine learning for science ml4sci",
+   "mariadb",
+   "mathesar",
+   "matrix org",
+   "mayor s office of new urban mechanics",
+   "mbdyn",
+   "mdanalysis",
+   "metabrainz foundation inc",
+   "metacall",
+   "metasploit",
+   "micro electronics research lab uitu",
+   "mit app inventor",
+   "mixxx",
+   "mlpack",
+   "moja global",
+   "monado",
+   "moveit",
+   "musescore",
+   "mzmine",
+   "national resource for network biology nrnb",
+   "neutralinojs",
+   "numfocus",
+   "omegaup",
+   "open bioinformatics foundation obf",
+   "open chemistry",
+   "open food facts",
+   "open genome informatics",
+   "open robotics",
+   "open technologies alliance gfoss",
+   "open3d team",
+   "openafs",
+   "openastronomy",
+   "opencv",
+   "openmrs",
+   "openstreetmap",
+   "opensuse project",
+   "openvino toolkit",
+   "openwisp",
+   "oppia foundation",
+   "orcasound",
+   "organic maps",
+   "osgeo open source geospatial foundation",
+   "our world in data",
+   "owasp foundation",
+   "pecan project",
+   "performance co pilot",
+   "plone foundation",
+   "polypheny",
+   "postgresql",
+   "powerdns",
+   "processing foundation",
+   "public lab",
+   "purr data",
+   "python software foundation",
+   "qemu",
+   "r project for statistical computing",
+   "radar base",
+   "reactos foundation",
+   "red hen lab",
+   "responsible ai and human centred technology",
+   "rizin",
+   "robocomp",
+   "robolectric",
+   "rocket chat",
+   "rtems project",
+   "ruby",
+   "sagemath",
+   "scala center",
+   "score lab",
+   "scummvm",
+   "seaql",
+   "sktime",
+   "society for arts and technology sat",
+   "software heritage",
+   "spdx",
+   "ste ar group",
+   "strace",
+   "submitty",
+   "sugar labs",
+   "swift",
+   "sympy",
+   "synfig",
+   "syslog ng",
+   "tardis rt collaboration",
+   "tensorflow",
+   "the enigma team",
+   "the freebsd project",
+   "the honeynet project",
+   "the jpf team",
+   "the julia language",
+   "the linux foundation",
+   "the mifos initiative",
+   "the netbsd foundation",
+   "the ns 3 network simulator project",
+   "the palisadoes foundation",
+   "the tor project",
+   "tianocore",
+   "uc ospo",
+   "unikraft",
+   "videolan",
+   "wagtail",
+   "weaviate",
+   "wellcome sanger tree of life",
+   "wikimedia foundation",
+   "x org foundation",
+   "xfce",
+   "xmpp standards foundation",
+   "xwiki",
+   "zulip"
+  ],
+  "2023": [
+   "52 north spatial information research gmbh",
+   "aboutcode",
+   "aflplusplus",
+   "aossie",
+   "apache software foundation",
+   "apertium",
+   "ardupilot",
+   "beagleboard org",
+   "blender foundation",
+   "brl cad",
+   "camicroscope",
+   "carbon language",
+   "cbioportal for cancer genomics",
+   "ccextractor development",
+   "ceph",
+   "cern hsf",
+   "cgal project",
+   "checkstyle",
+   "chips alliance",
+   "chromium",
+   "circuitverse org",
+   "cloudcv",
+   "cncf",
+   "cockpit project",
+   "coreboot",
+   "creative commons",
+   "criu",
+   "dart",
+   "dbpedia",
+   "department of biomedical informatics emory university",
+   "django software foundation",
+   "drupal association",
+   "eclipse foundation",
+   "ffmpeg",
+   "flare",
+   "fortran lang",
+   "fossology",
+   "free and open source silicon foundation",
+   "freecad",
+   "freetype",
+   "freifunk",
+   "gcp scanner",
+   "genome assembly and annotation",
+   "gentoo foundation",
+   "geomscale",
+   "git",
+   "gitlab",
+   "global alliance for genomics and health",
+   "gnome foundation",
+   "gnu compiler collection gcc",
+   "gnu image manipulation program",
+   "gnu octave",
+   "gnu project",
+   "gnu radio",
+   "gnutls",
+   "gprmax",
+   "grame",
+   "haiku",
+   "incf",
+   "inkscape",
+   "international catrobat association",
+   "internet archive",
+   "internet health report",
+   "invesalius",
+   "ivy lets unify ai",
+   "jderobot",
+   "jenkins",
+   "jina ai",
+   "kde community",
+   "keploy",
+   "kiwix",
+   "kotlin foundation",
+   "kubevirt",
+   "learning equality",
+   "libcamera",
+   "librehealth",
+   "libreoffice",
+   "libssh",
+   "liquid galaxy project",
+   "llvm compiler infrastructure",
+   "machine learning for science ml4sci",
+   "mantis",
+   "mariadb",
+   "mathesar",
+   "mayor s office of new urban mechanics",
+   "mdanalysis",
+   "metabrainz foundation inc",
+   "metacall",
+   "metasploit",
+   "micro electronics research lab uitu",
+   "mit app inventor",
+   "mlpack",
+   "moveit",
+   "musescore",
+   "mzmine and ms dial",
+   "national resource for network biology nrnb",
+   "numfocus",
+   "omegaup",
+   "open chemistry",
+   "open genome informatics",
+   "open robotics",
+   "open technologies alliance gfoss",
+   "openastronomy",
+   "opencv",
+   "openmrs",
+   "openstreetmap",
+   "opensuse project",
+   "openvino toolkit",
+   "openwisp",
+   "oppia foundation",
+   "organic maps",
+   "osgeo open source geospatial foundation",
+   "owasp foundation",
+   "pecan project",
+   "pharo consortium",
+   "pitivi",
+   "plone foundation",
+   "postgresql",
+   "postman",
+   "processing foundation",
+   "purr data",
+   "python software foundation",
+   "qdrant",
+   "qemu",
+   "r project for statistical computing",
+   "red hen lab",
+   "rizin",
+   "rocket chat",
+   "rtems project",
+   "ruby",
+   "sagemath",
+   "scala center",
+   "scalable parallel computing laboratory",
+   "score lab",
+   "scummvm",
+   "society for arts and technology sat",
+   "software and computational systems lab at lmu munich",
+   "spdx",
+   "sqlancer",
+   "ste ar group",
+   "stratosphere laboratory czech technical university in prague",
+   "submitty",
+   "sugar labs",
+   "swift",
+   "sympy",
+   "synfig",
+   "tardis rt collaboration",
+   "tensorflow",
+   "the enigma team",
+   "the freebsd project",
+   "the honeynet project",
+   "the jpf team",
+   "the julia language",
+   "the linux foundation",
+   "the mifos initiative",
+   "the netbsd foundation",
+   "the ns 3 network simulator project",
+   "the palisadoes foundation",
+   "the tor project",
+   "uc ospo",
+   "unikraft",
+   "videolan",
+   "wagtail",
+   "wikimedia foundation",
+   "x org foundation",
+   "xmpp standards foundation",
+   "xwiki",
+   "zulip"
+  ],
+  "2024": [
+   "52 north spatial information research gmbh",
+   "aboutcode",
+   "accord project",
+   "aflplusplus",
+   "alaska",
+   "ankidroid",
+   "aossie",
+   "apache software foundation",
+   "apertium",
+   "api dash",
+   "ardupilot",
+   "asyncapi",
+   "beagleboard org",
+   "blender foundation",
+   "brl cad",
+   "c2si",
+   "camicroscope",
+   "cbioportal for cancer genomics",
+   "ccextractor development",
+   "ceph",
+   "cern hsf",
+   "cgal project",
+   "checkstyle",
+   "chips alliance",
+   "chromium",
+   "circuitverse org",
+   "city of boston",
+   "cloudcv",
+   "cncf",
+   "creative commons",
+   "criu",
+   "cvat",
+   "dart",
+   "data for the common good",
+   "datenlord",
+   "dbpedia",
+   "debian",
+   "deepchem",
+   "department of biomedical informatics emory university",
+   "django software foundation",
+   "drupal association",
+   "eclipse foundation",
+   "electron",
+   "eunomia bpf",
+   "ffmpeg",
+   "flare",
+   "fortran lang",
+   "fossasia",
+   "fossology",
+   "free and open source silicon foundation",
+   "freecad",
+   "freetype",
+   "freifunk",
+   "geomscale",
+   "git",
+   "global alliance for genomics and health",
+   "gnome foundation",
+   "gnss sdr",
+   "gnu compiler collection gcc",
+   "gnu image manipulation program",
+   "gnu octave",
+   "gnu project",
+   "gnu radio",
+   "gprmax",
+   "grame",
+   "graphite",
+   "haiku",
+   "haskell org",
+   "humanai",
+   "incf",
+   "inkscape",
+   "international catrobat association",
+   "internet archive",
+   "internet health report",
+   "invesalius",
+   "ioos",
+   "jabref e v",
+   "jderobot",
+   "jenkins",
+   "jitsi",
+   "joplin",
+   "json schema",
+   "kde community",
+   "keploy",
+   "kiwix",
+   "kolibrios project team",
+   "kotlin foundation",
+   "kubeflow",
+   "kubevirt",
+   "lablua",
+   "lappis",
+   "learning equality",
+   "librecube initiative",
+   "libreoffice",
+   "libssh",
+   "libvirt",
+   "liquid galaxy project",
+   "llvm compiler infrastructure",
+   "machine learning for science ml4sci",
+   "mariadb",
+   "mautic",
+   "mbdyn",
+   "mdanalysis",
+   "metabrainz foundation inc",
+   "metacall",
+   "micro electronics research lab uitu",
+   "mit app inventor",
+   "mixxx",
+   "mlpack",
+   "moveit",
+   "musescore",
+   "national resource for network biology nrnb",
+   "neutralinojs",
+   "nightwatch js",
+   "nixos foundation",
+   "numfocus",
+   "omegaup",
+   "open chemistry",
+   "open chromosome collective",
+   "open climate fix",
+   "open healthcare network",
+   "open robotics",
+   "open science initiative for perfusion imaging",
+   "open technologies alliance gfoss",
+   "open transit software foundation",
+   "openastronomy",
+   "opencv",
+   "openelis global",
+   "openmrs",
+   "openrefine",
+   "openstreetmap",
+   "opensuse project",
+   "openvino toolkit",
+   "openwisp",
+   "oppia foundation",
+   "organic maps",
+   "osgeo open source geospatial foundation",
+   "owasp foundation",
+   "pecan project",
+   "plone foundation",
+   "polypheny",
+   "postgresql",
+   "project mesa",
+   "prometheus operator",
+   "purr data",
+   "python software foundation",
+   "qc devs",
+   "r project for statistical computing",
+   "red hen lab",
+   "rizin",
+   "robolectric",
+   "rocket chat",
+   "rtems project",
+   "sagemath",
+   "scala center",
+   "scalable parallel computing laboratory",
+   "scummvm",
+   "sktime",
+   "software and computational systems lab at lmu munich",
+   "stdlib",
+   "ste ar group",
+   "stichting su2",
+   "stratosphere laboratory czech technical university in prague",
+   "submitty",
+   "sugar labs",
+   "swift",
+   "sympy",
+   "synfig",
+   "tardis rt collaboration",
+   "the enigma team",
+   "the freebsd project",
+   "the honeynet project",
+   "the jpf team",
+   "the julia language",
+   "the linux foundation",
+   "the mifos initiative",
+   "the netbsd foundation",
+   "the ns 3 network simulator project",
+   "the p4 language consortium",
+   "the palisadoes foundation",
+   "the rust foundation",
+   "uc ospo",
+   "unicode inc",
+   "unikraft",
+   "uramaki lab",
+   "videolan",
+   "wagtail",
+   "waycrate",
+   "webpack",
+   "wellcome sanger tree of life",
+   "wikimedia foundation",
+   "xmpp standards foundation",
+   "zendalona",
+   "zulip"
+  ],
+  "2025": [
+   "52 north spatial information research gmbh",
+   "aboutcode",
+   "accord project",
+   "aflplusplus",
+   "alaska",
+   "ankidroid",
+   "aossie",
+   "apache datafusion",
+   "apache software foundation",
+   "api dash",
+   "ardupilot",
+   "asyncapi",
+   "beagleboard org",
+   "blender foundation",
+   "brl cad",
+   "cbioportal for cancer genomics",
+   "ccextractor development",
+   "center for translational data science",
+   "ceph",
+   "cern hsf",
+   "cgal project",
+   "chaoss",
+   "checker framework",
+   "checkstyle",
+   "chromium",
+   "circuitverse org",
+   "cloudcv",
+   "cncf",
+   "criu",
+   "d language foundation",
+   "dart",
+   "data for the common good",
+   "dbpedia",
+   "debian",
+   "deepchem",
+   "department of biomedical informatics emory university",
+   "django software foundation",
+   "dora rs",
+   "drupal association",
+   "eclipse foundation",
+   "electron",
+   "fedora project",
+   "ffmpeg",
+   "flare",
+   "fortran lang",
+   "fossasia",
+   "fossology",
+   "free and open source silicon foundation",
+   "freecad",
+   "freifunk",
+   "geomscale",
+   "git",
+   "gitlab",
+   "gnome foundation",
+   "gnss sdr",
+   "gnu compiler collection gcc",
+   "gnu image manipulation program",
+   "gnu octave",
+   "gnu radio",
+   "google deepmind",
+   "gprmax",
+   "grame",
+   "graphite",
+   "haskell org",
+   "humanai",
+   "incf",
+   "inkscape",
+   "international catrobat association",
+   "internet archive",
+   "internet health report",
+   "invesalius",
+   "ioos",
+   "jabref e v",
+   "jax and keras",
+   "jderobot",
+   "jenkins",
+   "jitsi",
+   "joomla",
+   "json schema",
+   "kde community",
+   "keploy",
+   "kiwix",
+   "kornia",
+   "kotlin foundation",
+   "kro kube resource orchestrator",
+   "kubeflow",
+   "kubevirt",
+   "lablua",
+   "learning equality",
+   "libreoffice",
+   "libssh",
+   "liquid galaxy project",
+   "llvm compiler infrastructure",
+   "machine learning for science ml4sci",
+   "mariadb",
+   "mbdyn",
+   "mdanalysis",
+   "meshery",
+   "metabrainz foundation inc",
+   "micro electronics research lab uitu",
+   "mit app inventor",
+   "mixxx",
+   "national resource for network biology nrnb",
+   "neovim",
+   "neuroinformatics unit",
+   "numfocus",
+   "omegaup",
+   "open climate fix",
+   "open food facts",
+   "open healthcare network",
+   "open robotics",
+   "open science initiative for perfusion imaging",
+   "open science labs",
+   "open technologies alliance gfoss",
+   "open transit software foundation",
+   "openafs",
+   "openastronomy",
+   "opencv",
+   "openelis global",
+   "openmrs",
+   "openms",
+   "openstreetmap",
+   "opensuse project",
+   "openvino toolkit",
+   "openwisp",
+   "oppia foundation",
+   "organic maps",
+   "osgeo open source geospatial foundation",
+   "owasp foundation",
+   "pal robotics",
+   "pecan project",
+   "pharo consortium",
+   "plone foundation",
+   "postgresql",
+   "processing foundation",
+   "project mesa",
+   "prometheus operator",
+   "python software foundation",
+   "qc devs",
+   "qemu",
+   "r project for statistical computing",
+   "rizin",
+   "rocket chat",
+   "rspamd",
+   "rtems project",
+   "sagemath",
+   "scala center",
+   "scummvm",
+   "society for arts and technology sat",
+   "software and computational systems lab at lmu munich",
+   "sqlancer",
+   "st jude children s research hospital",
+   "stdlib",
+   "ste ar group",
+   "stichting su2",
+   "sugar labs",
+   "sw360",
+   "swift",
+   "sympy",
+   "synfig",
+   "tardis rt collaboration",
+   "the freebsd project",
+   "the honeynet project",
+   "the jpf team",
+   "the julia language",
+   "the linux foundation",
+   "the mifos initiative",
+   "the netbsd foundation",
+   "the ns 3 network simulator project",
+   "the p4 language consortium",
+   "the palisadoes foundation",
+   "the rust foundation",
+   "the tor project",
+   "typelevel",
+   "uc ospo",
+   "unicode inc",
+   "unikraft",
+   "uramaki lab",
+   "videolan",
+   "wagtail",
+   "waycrate",
+   "webpack",
+   "wellcome sanger tree of life",
+   "zendalona",
+   "zulip"
+  ],
+  "2026": [
+   "52 north spatial information research gmbh",
+   "aboutcode",
+   "accord project",
+   "alaska",
+   "ankidroid",
+   "aossie",
+   "apache software foundation",
+   "api dash",
+   "ardupilot",
+   "blender foundation",
+   "boa",
+   "brl cad",
+   "c2si",
+   "cbioportal for cancer genomics",
+   "ccextractor development",
+   "ceph",
+   "cern hsf",
+   "cgal project",
+   "checkstyle",
+   "circuitverse org",
+   "cncf",
+   "criu",
+   "cuneiform digital library initiative cdli",
+   "d language foundation",
+   "dart",
+   "data for the common good",
+   "dbpedia",
+   "debian",
+   "deepchem",
+   "django software foundation",
+   "dora rs",
+   "drupal association",
+   "eclipse foundation",
+   "erofs filesystem",
+   "ffmpeg",
+   "flare",
+   "fortran lang",
+   "fossasia",
+   "fossology",
+   "free and open source silicon foundation",
+   "freecad",
+   "gambit the package for computation in game theory",
+   "gemini cli",
+   "genome assembly and annotation",
+   "geomscale",
+   "german center for open source ai",
+   "git",
+   "global alliance for genomics and health",
+   "gnome foundation",
+   "gnu compiler collection gcc",
+   "gnu image manipulation program",
+   "gnu mailman",
+   "gnu octave",
+   "gnu project",
+   "gnu radio",
+   "gprmax",
+   "grame",
+   "graphite",
+   "haiku",
+   "haskell org",
+   "humanai",
+   "incf",
+   "international catrobat association",
+   "internet archive",
+   "invesalius",
+   "ioos",
+   "jabref e v",
+   "jboss community",
+   "jderobot",
+   "jenkins",
+   "jitsi",
+   "joomla",
+   "joplin",
+   "json schema",
+   "kde community",
+   "kiwix",
+   "kolibrios project team",
+   "konflux",
+   "kornia",
+   "kotlin foundation",
+   "kubeflow",
+   "kubevirt",
+   "lablua",
+   "learning equality",
+   "learning unlimited",
+   "librecube initiative",
+   "librehealth",
+   "libreoffice",
+   "libssh",
+   "liquid galaxy project",
+   "llvm compiler infrastructure",
+   "machine learning for science ml4sci",
+   "malariagen",
+   "mariadb",
+   "mdanalysis",
+   "meshery",
+   "metabrainz foundation inc",
+   "metacall",
+   "metaflow",
+   "metasploit",
+   "mit app inventor",
+   "mixxx",
+   "mllam",
+   "mofa org",
+   "moganlab",
+   "national resource for network biology nrnb",
+   "neovim",
+   "neuroinformatics unit",
+   "neutralinojs",
+   "nixos foundation",
+   "numfocus",
+   "omegaup",
+   "open food facts",
+   "open genome informatics",
+   "open healthcare network",
+   "open robotics",
+   "open science initiative for perfusion imaging",
+   "open science labs",
+   "open technologies alliance gfoss",
+   "open transit software foundation",
+   "openafs",
+   "openastronomy",
+   "openelis global",
+   "openmrs",
+   "openms inc",
+   "openstreetmap",
+   "opensuse project",
+   "openvino toolkit",
+   "openwisp",
+   "oppia foundation",
+   "osgeo open source geospatial foundation",
+   "owasp foundation",
+   "pecan project",
+   "pharo consortium",
+   "postgresql",
+   "precice",
+   "processing foundation",
+   "project mesa",
+   "python software foundation",
+   "qc devs",
+   "qemu",
+   "qubes os",
+   "r project for statistical computing",
+   "rizin",
+   "rocket chat",
+   "rtems project",
+   "ruby",
+   "sagemath",
+   "scummvm",
+   "st jude children s research hospital",
+   "stdlib",
+   "ste ar group",
+   "stichting su2",
+   "submitty",
+   "sugar labs",
+   "sw360",
+   "swift",
+   "sympy",
+   "synfig",
+   "tardis rt collaboration",
+   "the freebsd project",
+   "the honeynet project",
+   "the jpf team",
+   "the julia language",
+   "the libreswan project",
+   "the linux foundation",
+   "the mifos initiative",
+   "the netbsd foundation",
+   "the ns 3 network simulator project",
+   "the openroad initiative",
+   "the p4 language consortium",
+   "the rust foundation",
+   "tiled",
+   "typelevel",
+   "uc ospo",
+   "unikraft",
+   "united nations office of information communication technology",
+   "uramaki lab",
+   "videolan",
+   "wagtail",
+   "webpack",
+   "wikimedia foundation",
+   "zulip"
+  ]
+ },
+ "timeline": {
+  "prog_announce": "2026-12-09",
+  "org_application_start": "2027-01-18",
+  "org_application_deadline": "2027-02-02",
+  "org_notification": "2027-02-17",
+  "org_announce_public": "2027-02-18",
+  "contributor_proposals_open": "2027-03-15",
+  "proposal_deadline": "2027-03-30",
+  "proposal_ranking_deadline": "2027-04-20",
+  "project_announce_oa": "2027-04-28",
+  "project_announce_public": "2027-04-29",
+  "project_work_start": "2027-05-24",
+  "program_end": "2027-11-10",
+  "midterm_evaluation_start": "2027-07-05",
+  "midterm_evaluation_deadline": "2027-07-09",
+  "final_submission_start": "2027-08-16",
+  "final_submission_deadline": "2027-08-23",
+  "final_evaluation_start": "2027-08-23",
+  "final_evaluation_deadline": "2027-08-30",
+  "project_completion": "2027-11-08"
+ }
+}

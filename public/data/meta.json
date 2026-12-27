@@ -1,0 +1,101 @@
+{
+ "updated": "2026-12-27T08:17Z",
+ "then": "2025-12-27",
+ "year": 2026,
+ "years": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "listed": [
+  1054,
+  904,
+  1127,
+  1191,
+  1096
+ ],
+ "early": [
+  533,
+  53,
+  74,
+  26,
+  35
+ ],
+ "final": [
+  257,
+  105,
+  188,
+  107,
+  64
+ ],
+ "measuredLatest": 721,
+ "measured": 2078,
+ "active": 1240,
+ "target": 13,
+ "back": {
+  "3": 87,
+  "1": 62,
+  "2": 72
+ },
+ "timeline": {
+  "prog_announce": "2026-12-09",
+  "org_application_start": "2027-01-18",
+  "org_application_deadline": "2027-02-02",
+  "org_notification": "2027-02-17",
+  "org_announce_public": "2027-02-18",
+  "contributor_proposals_open": "2027-03-15",
+  "proposal_deadline": "2027-03-30",
+  "proposal_ranking_deadline": "2027-04-20",
+  "project_announce_oa": "2027-04-28",
+  "project_announce_public": "2027-04-29",
+  "project_work_start": "2027-05-24",
+  "program_end": "2027-11-10",
+  "midterm_evaluation_start": "2027-07-05",
+  "midterm_evaluation_deadline": "2027-07-09",
+  "final_submission_start": "2027-08-16",
+  "final_submission_deadline": "2027-08-23",
+  "final_evaluation_start": "2027-08-23",
+  "final_evaluation_deadline": "2027-08-30",
+  "project_completion": "2027-11-08"
+ },
+ "missing": [
+  {
+   "login": "Voyagerroc-Lab",
+   "name": null
+  },
+  {
+   "login": "dyk1454683243-sudo",
+   "name": null
+  },
+  {
+   "login": "Aayush-Raj07022008",
+   "name": "AAYUSH RAJ"
+  },
+  {
+   "login": "bhavyarajsinh1510",
+   "name": "Bhavyarajsinh Bhemsinh Amala"
+  },
+  {
+   "login": "Harshita-max4484",
+   "name": "Harshita Dhakad"
+  },
+  {
+   "login": "kartikyadav090607",
+   "name": "Kartik Yadav"
+  },
+  {
+   "login": "ritujain8638-source",
+   "name": "Samyak jain"
+  },
+  {
+   "login": "Layyzyyy",
+   "name": "Lay Shah"
+  },
+  {
+   "login": "SHIVANSH-ux-ys",
+   "name": "Shivansh Goel"
+  }
+ ]
+}
