@@ -31,6 +31,13 @@ class Rules(unittest.TestCase):
         self.assertEqual(build.band_of(99, 0, {"target": 8, "low": 3, "own": False}), "track")
 
 
+    def test_outlook(self):
+        errors = [[-1, 2], [-2.6, 3], [-.4, .4]]
+        self.assertEqual(build.outlook([1, 3, 5, 6], errors), {"avg": 3.8, "exp": 6, "span": [3, 9]})
+        self.assertEqual(build.outlook([1], errors)["span"], [1, 3])
+        self.assertEqual(build.outlook([10, 20], errors)["span"], [10, 22])
+
+
 class Data(unittest.TestCase):
     def test_references_resolve(self):
         slugs = {o["slug"] for o in load("orgs")}
@@ -69,6 +76,20 @@ class Data(unittest.TestCase):
         self.assertGreater(len(last), 50)
         for o in last:
             self.assertEqual(o["target"], build.target_of([len(r) for r in rows[o["slug"]]]), o["slug"])
+
+    def test_every_org_has_an_outlook(self):
+        for o in load("orgs"):
+            self.assertTrue(o["took"] and o["span"][0] <= o["exp"] <= o["span"][1], o["slug"])
+
+    def test_standings_make_sense(self):
+        ranks, placed = load("standing"), 0
+        for m in load("members"):
+            for r in m["orgs"]:
+                if "at" in r:
+                    placed += 1
+                    self.assertTrue(1 <= r["at"]["rank"] <= ranks[r["at"]["repo"]]["people"], m["l"])
+                    self.assertLessEqual(r["at"]["all"], r["all"], m["l"])
+        self.assertGreater(placed, 50)
 
     def test_histograms_add_up(self):
         meta = load("meta")

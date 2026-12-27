@@ -39,7 +39,7 @@ def mark(people, owners):
         for prs, dates in zip(jobs.values(), pool.map(lambda j: landed(*j[0], j[1]), jobs.items())):
             for p in prs:
                 if p["url"] in dates:
-                    p["state"], p["merged"] = "MERGED", dates[p["url"]]
+                    p["state"], p["merged"], p["hand"] = "MERGED", dates[p["url"]], True
                     count += 1
                     print("landed by hand:", p["url"])
     print(sum(map(len, jobs.values())), "closed PRs checked,", count, "landed by hand")

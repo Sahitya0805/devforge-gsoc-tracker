@@ -1,0 +1,2371 @@
+{
+"announced": false,
+"coming": 2027,
+"errors": [
+[
+-1.0,
+2.12
+],
+[
+-2.6,
+3.0
+],
+[
+-0.45,
+0.41
+]
+],
+"orgs": {
+"52north-spatial-information-research-gmbh": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/52north-spatial-information-research-gmbh/",
+"years": {
+"2016": 3,
+"2017": 1,
+"2018": 1,
+"2019": 2,
+"2020": 3,
+"2021": 3,
+"2022": 5,
+"2023": 3,
+"2024": 2,
+"2025": 2,
+"2026": 2
+}
+},
+"aboutcode": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/aboutcode/",
+"years": {
+"2017": 4,
+"2019": 3,
+"2020": 5,
+"2021": 4,
+"2022": 5,
+"2023": 2,
+"2024": 4,
+"2025": 5,
+"2026": 2
+}
+},
+"accord-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/accord-project/",
+"years": {
+"2020": 2,
+"2021": 3,
+"2024": 3,
+"2025": 5,
+"2026": 5
+}
+},
+"alaska": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/alaska/",
+"years": {
+"2024": 4,
+"2025": 8,
+"2026": 8
+}
+},
+"ankidroid": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/ankidroid/",
+"years": {
+"2021": 2,
+"2022": 3,
+"2024": 3,
+"2025": 2,
+"2026": 2
+}
+},
+"aossie": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/aossie/",
+"years": {
+"2016": 6,
+"2017": 13,
+"2018": 13,
+"2019": 18,
+"2020": 9,
+"2021": 11,
+"2022": 8,
+"2023": 6,
+"2024": 18,
+"2025": 19,
+"2026": 21
+}
+},
+"apache-software-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-apache-software-foundation/",
+"years": {
+"2016": 35,
+"2017": 23,
+"2018": 23,
+"2019": 17,
+"2020": 17,
+"2021": 28,
+"2022": 33,
+"2023": 25,
+"2024": 20,
+"2025": 25,
+"2026": 34
+}
+},
+"api-dash": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/api-dash/",
+"years": {
+"2024": 1,
+"2025": 2,
+"2026": 3
+}
+},
+"ardupilot": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/ardupilot/",
+"years": {
+"2017": 3,
+"2018": 5,
+"2019": 5,
+"2020": 5,
+"2021": 3,
+"2022": 4,
+"2023": 4,
+"2024": 4,
+"2025": 5,
+"2026": 2
+}
+},
+"blender-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/blender-foundation/",
+"years": {
+"2016": 8,
+"2017": 5,
+"2018": 5,
+"2019": 7,
+"2020": 9,
+"2021": 8,
+"2022": 3,
+"2023": 5,
+"2024": 6,
+"2025": 8,
+"2026": 8
+}
+},
+"boa": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/boa/",
+"years": {
+"2026": 2
+}
+},
+"brl-cad": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/brl-cad/",
+"years": {
+"2016": 9,
+"2017": 8,
+"2018": 7,
+"2019": 8,
+"2020": 8,
+"2021": 6,
+"2022": 7,
+"2023": 5,
+"2024": 9,
+"2025": 6,
+"2026": 7
+}
+},
+"c2si": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/c2si/",
+"years": {
+"2024": 12,
+"2026": 14
+}
+},
+"cbioportal-for-cancer-genomics": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/cbioportal-for-cancer-genomics/",
+"years": {
+"2016": 5,
+"2017": 6,
+"2019": 6,
+"2022": 2,
+"2023": 6,
+"2024": 9,
+"2025": 3,
+"2026": 5
+}
+},
+"ccextractor-development": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/ccextractor-development/",
+"years": {
+"2016": 6,
+"2017": 6,
+"2018": 6,
+"2019": 10,
+"2020": 8,
+"2021": 9,
+"2022": 10,
+"2023": 7,
+"2024": 8,
+"2025": 10,
+"2026": 6
+}
+},
+"ceph": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/ceph-foundation/",
+"years": {
+"2016": 4,
+"2017": 4,
+"2020": 4,
+"2021": 7,
+"2022": 1,
+"2023": 3,
+"2024": 3,
+"2025": 5,
+"2026": 3
+}
+},
+"cern-hsf": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/cern-hsf/",
+"years": {
+"2017": 20,
+"2018": 26,
+"2019": 29,
+"2020": 34,
+"2021": 25,
+"2022": 21,
+"2023": 16,
+"2024": 17,
+"2025": 25,
+"2026": 25
+}
+},
+"cgal-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/cgal-project/",
+"years": {
+"2017": 4,
+"2018": 7,
+"2019": 9,
+"2020": 7,
+"2021": 5,
+"2022": 6,
+"2023": 10,
+"2024": 5,
+"2025": 5,
+"2026": 7
+}
+},
+"checkstyle": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/checkstyle/",
+"years": {
+"2017": 5,
+"2020": 3,
+"2021": 2,
+"2022": 1,
+"2023": 2,
+"2024": 3,
+"2025": 5,
+"2026": 6
+}
+},
+"circuitverseorg": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/circuitverse.org/",
+"years": {
+"2019": 3,
+"2020": 4,
+"2021": 6,
+"2022": 4,
+"2023": 4,
+"2024": 5,
+"2025": 6,
+"2026": 6
+}
+},
+"cncf": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/cncf/",
+"years": {
+"2017": 6,
+"2018": 7,
+"2019": 15,
+"2020": 17,
+"2021": 16,
+"2022": 16,
+"2023": 14,
+"2024": 11,
+"2025": 11,
+"2026": 5
+}
+},
+"criu": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/criu/",
+"years": {
+"2019": 1,
+"2020": 3,
+"2021": 3,
+"2022": 2,
+"2023": 3,
+"2024": 3,
+"2025": 3,
+"2026": 4
+}
+},
+"cuneiform-digital-library-initiative-cdli": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/cuneiform-digital-library-initiative-(cdli)/",
+"years": {
+"2018": 2,
+"2019": 5,
+"2020": 9,
+"2021": 7,
+"2022": 7,
+"2026": 4
+}
+},
+"d-language-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/d-language-foundation/",
+"years": {
+"2016": 4,
+"2019": 5,
+"2025": 2,
+"2026": 3
+}
+},
+"dart": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/dart/",
+"years": {
+"2020": 5,
+"2021": 3,
+"2022": 3,
+"2023": 2,
+"2024": 4,
+"2025": 5,
+"2026": 5
+}
+},
+"data-for-the-common-good": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/data-for-the-common-good/",
+"years": {
+"2024": 4,
+"2025": 4,
+"2026": 5
+}
+},
+"dbpedia": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/dbpedia/",
+"years": {
+"2016": 8,
+"2017": 7,
+"2018": 3,
+"2019": 6,
+"2020": 7,
+"2021": 10,
+"2022": 4,
+"2023": 6,
+"2024": 5,
+"2025": 5,
+"2026": 5
+}
+},
+"debian": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/debian/",
+"years": {
+"2016": 20,
+"2018": 22,
+"2019": 5,
+"2020": 8,
+"2021": 5,
+"2022": 2,
+"2024": 7,
+"2025": 8,
+"2026": 5
+}
+},
+"deepchem": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/deepchem/",
+"years": {
+"2024": 8,
+"2025": 6,
+"2026": 5
+}
+},
+"django-software-foundation-8o": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/django-software-foundation/",
+"years": {
+"2016": 1,
+"2019": 2,
+"2020": 2,
+"2021": 4,
+"2022": 2,
+"2023": 1,
+"2024": 4,
+"2025": 3,
+"2026": 4
+}
+},
+"dora-rs-tb": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/dora-rs/",
+"years": {
+"2025": 2,
+"2026": 4
+}
+},
+"drupal-association": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/drupal-association/",
+"years": {
+"2016": 9,
+"2017": 6,
+"2018": 1,
+"2019": 2,
+"2020": 1,
+"2022": 3,
+"2023": 4,
+"2024": 6,
+"2025": 7,
+"2026": 5
+}
+},
+"eclipse-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/eclipse-foundation/",
+"years": {
+"2016": 11,
+"2017": 10,
+"2018": 7,
+"2019": 10,
+"2020": 7,
+"2022": 5,
+"2023": 6,
+"2024": 5,
+"2025": 5,
+"2026": 6
+}
+},
+"erofs-filesystem": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/erofs-filesystem/",
+"years": {
+"2026": 3
+}
+},
+"ffmpeg": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/ffmpeg/",
+"years": {
+"2016": 7,
+"2017": 6,
+"2018": 5,
+"2019": 6,
+"2020": 5,
+"2021": 5,
+"2022": 2,
+"2023": 3,
+"2024": 7,
+"2025": 3,
+"2026": 3
+}
+},
+"flare": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/flare/",
+"years": {
+"2023": 4,
+"2024": 1,
+"2025": 2,
+"2026": 4
+}
+},
+"fortran-lang": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/fortran-lang/",
+"years": {
+"2021": 5,
+"2022": 5,
+"2023": 3,
+"2024": 3,
+"2025": 4,
+"2026": 4
+}
+},
+"fossasia-bg": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/fossasia/",
+"years": {
+"2016": 18,
+"2017": 51,
+"2018": 32,
+"2019": 14,
+"2024": 5,
+"2025": 16,
+"2026": 18
+}
+},
+"fossology": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/fossology/",
+"years": {
+"2018": 1,
+"2019": 3,
+"2020": 3,
+"2021": 7,
+"2022": 6,
+"2023": 5,
+"2024": 7,
+"2025": 10,
+"2026": 7
+}
+},
+"free-and-open-source-silicon-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/free-and-open-source-silicon-foundation/",
+"years": {
+"2016": 3,
+"2017": 4,
+"2018": 6,
+"2019": 7,
+"2020": 4,
+"2021": 11,
+"2022": 8,
+"2023": 5,
+"2024": 6,
+"2025": 5,
+"2026": 5
+}
+},
+"freecad": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/freecad/",
+"years": {
+"2023": 4,
+"2024": 1,
+"2025": 3,
+"2026": 4
+}
+},
+"gambit-the-package-for-computation-in-game-theory": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gambit:-the-package-for-computation-in-game-theory/",
+"years": {
+"2016": 3,
+"2026": 3
+}
+},
+"gemini-cli": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gemini-cli/",
+"years": {
+"2026": 2
+}
+},
+"genome-assembly-and-annotation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/genome-assembly-and-annotation/",
+"years": {
+"2021": 3,
+"2022": 6,
+"2023": 5,
+"2026": 7
+}
+},
+"geomscale": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/geomscale/",
+"years": {
+"2020": 3,
+"2021": 5,
+"2022": 6,
+"2023": 3,
+"2024": 7,
+"2025": 6,
+"2026": 4
+}
+},
+"german-center-for-open-source-ai": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/german-center-for-open-source-ai/",
+"years": {
+"2026": 5
+}
+},
+"git": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/git/",
+"years": {
+"2016": 1,
+"2017": 1,
+"2018": 3,
+"2019": 2,
+"2020": 3,
+"2021": 2,
+"2022": 2,
+"2023": 2,
+"2024": 3,
+"2025": 3,
+"2026": 4
+}
+},
+"global-alliance-for-genomics-and-health": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/global-alliance-for-genomics-and-health/",
+"years": {
+"2016": 3,
+"2017": 2,
+"2018": 4,
+"2019": 5,
+"2020": 4,
+"2021": 7,
+"2022": 8,
+"2023": 7,
+"2024": 5,
+"2026": 4
+}
+},
+"gnome-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gnome-foundation/",
+"years": {
+"2016": 18,
+"2017": 19,
+"2018": 13,
+"2019": 8,
+"2020": 14,
+"2021": 12,
+"2022": 9,
+"2023": 9,
+"2024": 8,
+"2025": 5,
+"2026": 6
+}
+},
+"gnu-compiler-collection-gcc": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gnu-compiler-collection-(gcc)/",
+"years": {
+"2018": 1,
+"2019": 6,
+"2020": 2,
+"2021": 3,
+"2022": 3,
+"2023": 6,
+"2024": 7,
+"2025": 6,
+"2026": 5
+}
+},
+"gnu-image-manipulation-program": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gnu-image-manipulation-program/",
+"years": {
+"2022": 1,
+"2023": 3,
+"2024": 3,
+"2025": 3,
+"2026": 4
+}
+},
+"gnu-mailman": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gnu-mailman-project/",
+"years": {
+"2016": 3,
+"2019": 1,
+"2026": 3
+}
+},
+"gnu-octave": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gnu-octave/",
+"years": {
+"2016": 5,
+"2017": 4,
+"2018": 3,
+"2020": 1,
+"2021": 1,
+"2022": 3,
+"2023": 2,
+"2024": 2,
+"2025": 2,
+"2026": 2
+}
+},
+"gnu-project-av": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gnu-project/",
+"years": {
+"2016": 15,
+"2017": 13,
+"2018": 9,
+"2019": 5,
+"2020": 7,
+"2023": 7,
+"2024": 3,
+"2026": 4
+}
+},
+"gnu-radio": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gnu-radio/",
+"years": {
+"2016": 2,
+"2017": 2,
+"2018": 2,
+"2019": 2,
+"2020": 1,
+"2021": 1,
+"2022": 1,
+"2023": 1,
+"2024": 2,
+"2025": 4,
+"2026": 3
+}
+},
+"gprmax": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/gprmax/",
+"years": {
+"2019": 2,
+"2021": 4,
+"2023": 4,
+"2024": 4,
+"2025": 4,
+"2026": 3
+}
+},
+"grame": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/grame/",
+"years": {
+"2022": 1,
+"2023": 2,
+"2024": 4,
+"2025": 3,
+"2026": 2
+}
+},
+"graphite": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/graphite/",
+"years": {
+"2024": 3,
+"2025": 4,
+"2026": 4
+}
+},
+"haiku": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/haiku/",
+"years": {
+"2017": 5,
+"2018": 2,
+"2019": 1,
+"2020": 4,
+"2021": 3,
+"2022": 3,
+"2023": 3,
+"2024": 5,
+"2026": 3
+}
+},
+"haskellorg": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/haskell.org/",
+"years": {
+"2018": 15,
+"2019": 15,
+"2020": 12,
+"2021": 10,
+"2022": 10,
+"2024": 4,
+"2025": 3,
+"2026": 3
+}
+},
+"humanai": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/humanai/",
+"years": {
+"2024": 11,
+"2025": 14,
+"2026": 13
+}
+},
+"incf": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/incf/",
+"years": {
+"2016": 12,
+"2017": 13,
+"2018": 16,
+"2019": 17,
+"2020": 21,
+"2021": 21,
+"2022": 35,
+"2023": 22,
+"2024": 27,
+"2025": 25,
+"2026": 22
+}
+},
+"international-catrobat-association": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/international-catrobat-association/",
+"years": {
+"2016": 7,
+"2017": 5,
+"2018": 5,
+"2019": 9,
+"2020": 12,
+"2021": 13,
+"2022": 11,
+"2023": 7,
+"2024": 8,
+"2025": 7,
+"2026": 12
+}
+},
+"internet-archive": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/internet-archive/",
+"years": {
+"2017": 2,
+"2018": 5,
+"2019": 2,
+"2020": 3,
+"2021": 2,
+"2023": 5,
+"2024": 2,
+"2025": 5,
+"2026": 3
+}
+},
+"invesalius": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/invesalius/",
+"years": {
+"2023": 2,
+"2024": 5,
+"2025": 6,
+"2026": 5
+}
+},
+"ioos": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/ioos/",
+"years": {
+"2021": 3,
+"2022": 4,
+"2024": 6,
+"2025": 8,
+"2026": 7
+}
+},
+"jabref-ev": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/jabref-e.v./",
+"years": {
+"2019": 1,
+"2021": 2,
+"2022": 1,
+"2024": 3,
+"2025": 3,
+"2026": 3
+}
+},
+"jboss-community": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/jboss-community/",
+"years": {
+"2016": 9,
+"2017": 3,
+"2018": 3,
+"2019": 8,
+"2020": 10,
+"2021": 10,
+"2022": 9,
+"2026": 8
+}
+},
+"jderobot": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/jderobot/",
+"years": {
+"2017": 4,
+"2018": 5,
+"2019": 6,
+"2020": 5,
+"2021": 6,
+"2022": 6,
+"2023": 4,
+"2024": 5,
+"2025": 7,
+"2026": 5
+}
+},
+"jenkins-wp": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/jenkins/",
+"years": {
+"2016": 1,
+"2018": 2,
+"2019": 5,
+"2020": 7,
+"2022": 4,
+"2023": 4,
+"2024": 5,
+"2025": 5,
+"2026": 5
+}
+},
+"jitsi": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/jitsi/",
+"years": {
+"2017": 3,
+"2018": 3,
+"2022": 6,
+"2024": 4,
+"2025": 5,
+"2026": 5
+}
+},
+"joomla": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/joomla!/",
+"years": {
+"2016": 5,
+"2017": 8,
+"2018": 7,
+"2019": 3,
+"2021": 5,
+"2022": 4,
+"2025": 4,
+"2026": 3
+}
+},
+"joplin": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/joplin/",
+"years": {
+"2020": 2,
+"2021": 5,
+"2022": 6,
+"2024": 4,
+"2026": 5
+}
+},
+"json-schema": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/json-schema/",
+"years": {
+"2024": 8,
+"2025": 6,
+"2026": 5
+}
+},
+"kde-community": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/kde-community/",
+"years": {
+"2016": 32,
+"2017": 24,
+"2018": 17,
+"2019": 22,
+"2020": 19,
+"2021": 15,
+"2022": 6,
+"2023": 7,
+"2024": 10,
+"2025": 12,
+"2026": 11
+}
+},
+"kiwix": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/kiwix/",
+"years": {
+"2018": 2,
+"2019": 2,
+"2020": 3,
+"2021": 3,
+"2023": 2,
+"2024": 3,
+"2025": 2,
+"2026": 3
+}
+},
+"kolibrios-project-team": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/kolibrios-project-team/",
+"years": {
+"2016": 4,
+"2024": 2,
+"2026": 3
+}
+},
+"konflux": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/konflux/",
+"years": {
+"2026": 3
+}
+},
+"kornia": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/kornia/",
+"years": {
+"2025": 2,
+"2026": 2
+}
+},
+"kotlin-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/kotlin-foundation/",
+"years": {
+"2023": 4,
+"2024": 4,
+"2025": 7,
+"2026": 2
+}
+},
+"kubeflow": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/kubeflow/",
+"years": {
+"2020": 2,
+"2024": 8,
+"2025": 11,
+"2026": 8
+}
+},
+"kubevirt": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/kubevirt/",
+"years": {
+"2023": 1,
+"2024": 2,
+"2026": 1
+}
+},
+"lablua": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/lablua/",
+"years": {
+"2016": 8,
+"2017": 6,
+"2018": 5,
+"2019": 5,
+"2020": 6,
+"2021": 4,
+"2024": 4,
+"2025": 3,
+"2026": 4
+}
+},
+"learning-equality": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/learning-equality/",
+"years": {
+"2021": 1,
+"2022": 3,
+"2023": 3,
+"2024": 4,
+"2025": 5,
+"2026": 3
+}
+},
+"learning-unlimited": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/learning-unlimited/",
+"years": {
+"2026": 3
+}
+},
+"librecube-initiative": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/librecube-initiative/",
+"years": {
+"2021": 2,
+"2022": 1,
+"2024": 4,
+"2026": 3
+}
+},
+"librehealth": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/librehealth/",
+"years": {
+"2017": 4,
+"2018": 9,
+"2020": 4,
+"2021": 5,
+"2022": 4,
+"2023": 5,
+"2026": 4
+}
+},
+"libreoffice": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/libreoffice/",
+"years": {
+"2016": 9,
+"2017": 9,
+"2018": 7,
+"2019": 6,
+"2020": 6,
+"2021": 7,
+"2022": 2,
+"2023": 5,
+"2024": 7,
+"2025": 7,
+"2026": 3
+}
+},
+"libssh": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/libssh/",
+"years": {
+"2022": 1,
+"2023": 2,
+"2024": 2,
+"2025": 1,
+"2026": 1
+}
+},
+"liquid-galaxy-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/liquid-galaxy-project/",
+"years": {
+"2016": 4,
+"2017": 3,
+"2019": 7,
+"2020": 8,
+"2021": 11,
+"2022": 9,
+"2023": 11,
+"2024": 11,
+"2025": 10,
+"2026": 10
+}
+},
+"llvm-compiler-infrastructure": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/llvm-compiler-infrastructure/",
+"years": {
+"2016": 7,
+"2017": 8,
+"2018": 8,
+"2019": 8,
+"2020": 15,
+"2021": 16,
+"2022": 13,
+"2023": 20,
+"2024": 12,
+"2025": 13,
+"2026": 11
+}
+},
+"machine-learning-for-science-ml4sci": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/machine-learning-for-science-(ml4sci)/",
+"years": {
+"2021": 19,
+"2022": 20,
+"2023": 23,
+"2024": 26,
+"2025": 31,
+"2026": 30
+}
+},
+"malariagen": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/malariagen/",
+"years": {
+"2026": 2
+}
+},
+"mariadb": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/mariadb/",
+"years": {
+"2016": 5,
+"2017": 1,
+"2018": 1,
+"2019": 4,
+"2020": 2,
+"2021": 4,
+"2022": 6,
+"2023": 5,
+"2024": 4,
+"2025": 6,
+"2026": 8
+}
+},
+"mdanalysis": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/mdanalysis/",
+"years": {
+"2020": 3,
+"2021": 2,
+"2022": 2,
+"2023": 2,
+"2024": 3,
+"2025": 4,
+"2026": 3
+}
+},
+"meshery": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/meshery/",
+"years": {
+"2025": 2,
+"2026": 5
+}
+},
+"metabrainz-foundation-inc": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/metabrainz-foundation-inc/",
+"years": {
+"2016": 4,
+"2017": 5,
+"2018": 5,
+"2019": 6,
+"2020": 7,
+"2021": 5,
+"2022": 7,
+"2023": 7,
+"2024": 8,
+"2025": 6,
+"2026": 7
+}
+},
+"metacall": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/metacall/",
+"years": {
+"2021": 3,
+"2022": 5,
+"2023": 4,
+"2024": 7,
+"2026": 6
+}
+},
+"metaflow": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/metaflow/",
+"years": {
+"2026": 2
+}
+},
+"metasploit": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/metasploit/",
+"years": {
+"2017": 2,
+"2018": 5,
+"2020": 2,
+"2021": 1,
+"2022": 1,
+"2023": 1,
+"2026": 3
+}
+},
+"mit-app-inventor": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/mit-app-inventor/",
+"years": {
+"2016": 5,
+"2017": 4,
+"2019": 4,
+"2020": 6,
+"2021": 5,
+"2022": 5,
+"2023": 6,
+"2024": 5,
+"2025": 5,
+"2026": 3
+}
+},
+"mixxx": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/mixxx/",
+"years": {
+"2016": 2,
+"2017": 2,
+"2018": 2,
+"2020": 3,
+"2022": 2,
+"2024": 2,
+"2025": 3,
+"2026": 3
+}
+},
+"mllam": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/mllam/",
+"years": {
+"2026": 2
+}
+},
+"mofa-org": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/mofa-org/",
+"years": {
+"2026": 2
+}
+},
+"moganlab": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/moganlab/",
+"years": {
+"2026": 2
+}
+},
+"national-resource-for-network-biology-nrnb": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/national-resource-for-network-biology-(nrnb)/",
+"years": {
+"2016": 15,
+"2017": 20,
+"2018": 10,
+"2019": 11,
+"2020": 15,
+"2021": 13,
+"2022": 8,
+"2023": 8,
+"2024": 11,
+"2025": 8,
+"2026": 7
+}
+},
+"neovim": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/neovim/",
+"years": {
+"2018": 2,
+"2019": 2,
+"2020": 1,
+"2025": 3,
+"2026": 2
+}
+},
+"neuroinformatics-unit": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/neuroinformatics-unit/",
+"years": {
+"2025": 2,
+"2026": 3
+}
+},
+"neutralinojs": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/neutralinojs/",
+"years": {
+"2022": 1,
+"2024": 3,
+"2026": 3
+}
+},
+"nixos-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/nixos-foundation/",
+"years": {
+"2024": 3,
+"2026": 4
+}
+},
+"numfocus": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/numfocus/",
+"years": {
+"2016": 7,
+"2017": 10,
+"2018": 40,
+"2019": 19,
+"2020": 28,
+"2021": 45,
+"2022": 37,
+"2023": 24,
+"2024": 35,
+"2025": 31,
+"2026": 26
+}
+},
+"omegaup": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/omegaup/",
+"years": {
+"2018": 1,
+"2022": 1,
+"2023": 3,
+"2024": 2,
+"2025": 3,
+"2026": 3
+}
+},
+"open-food-facts": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/open-food-facts/",
+"years": {
+"2018": 2,
+"2022": 4,
+"2025": 4,
+"2026": 3
+}
+},
+"open-genome-informatics": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/open-genome-informatics/",
+"years": {
+"2016": 6,
+"2017": 8,
+"2020": 5,
+"2021": 6,
+"2022": 2,
+"2023": 1,
+"2026": 3
+}
+},
+"open-healthcare-network": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/open-healthcare-network/",
+"years": {
+"2024": 3,
+"2025": 4,
+"2026": 1
+}
+},
+"open-robotics": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/open-robotics/",
+"years": {
+"2016": 7,
+"2018": 4,
+"2019": 7,
+"2020": 7,
+"2021": 2,
+"2022": 2,
+"2023": 3,
+"2024": 5,
+"2025": 9,
+"2026": 7
+}
+},
+"open-science-initiative-for-perfusion-imaging": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/open-science-initiative-for-perfusion-imaging/",
+"years": {
+"2024": 4,
+"2025": 5,
+"2026": 5
+}
+},
+"open-science-labs": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/open-science-labs/",
+"years": {
+"2025": 4,
+"2026": 7
+}
+},
+"open-technologies-alliance-gfoss": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/open-technologies-alliance-gfoss/",
+"years": {
+"2017": 4,
+"2018": 10,
+"2019": 13,
+"2021": 9,
+"2022": 9,
+"2023": 7,
+"2024": 9,
+"2025": 8,
+"2026": 7
+}
+},
+"open-transit-software-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/open-transit-software-foundation/",
+"years": {
+"2024": 5,
+"2025": 4,
+"2026": 4
+}
+},
+"openafs": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/openafs/",
+"years": {
+"2022": 2,
+"2025": 2,
+"2026": 3
+}
+},
+"openastronomy": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/openastronomy/",
+"years": {
+"2016": 7,
+"2017": 8,
+"2018": 8,
+"2019": 9,
+"2020": 10,
+"2021": 8,
+"2022": 8,
+"2023": 6,
+"2024": 8,
+"2025": 5,
+"2026": 4
+}
+},
+"openelis-global": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/openelis-global/",
+"years": {
+"2024": 5,
+"2025": 4,
+"2026": 4
+}
+},
+"openmrs": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/openmrs/",
+"years": {
+"2016": 9,
+"2017": 15,
+"2018": 10,
+"2019": 12,
+"2020": 9,
+"2021": 11,
+"2022": 5,
+"2023": 9,
+"2024": 6,
+"2025": 8,
+"2026": 7
+}
+},
+"openms-inc": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/openms/",
+"years": {
+"2025": 2,
+"2026": 3
+}
+},
+"openstreetmap": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/openstreetmap/",
+"years": {
+"2016": 4,
+"2017": 5,
+"2018": 5,
+"2019": 5,
+"2020": 4,
+"2021": 4,
+"2022": 4,
+"2023": 4,
+"2024": 4,
+"2025": 5,
+"2026": 4
+}
+},
+"opensuse-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/opensuse-project/",
+"years": {
+"2016": 6,
+"2017": 5,
+"2018": 2,
+"2020": 3,
+"2021": 6,
+"2022": 4,
+"2023": 8,
+"2024": 11,
+"2025": 7,
+"2026": 7
+}
+},
+"openvino-toolkit": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/openvino-toolkit/",
+"years": {
+"2022": 3,
+"2023": 5,
+"2024": 8,
+"2025": 14,
+"2026": 17
+}
+},
+"openwisp": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/openwisp/",
+"years": {
+"2017": 5,
+"2018": 2,
+"2019": 2,
+"2020": 3,
+"2021": 5,
+"2022": 2,
+"2023": 1,
+"2024": 1,
+"2025": 5,
+"2026": 5
+}
+},
+"oppia-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/oppia-foundation/",
+"years": {
+"2016": 1,
+"2017": 3,
+"2018": 7,
+"2019": 4,
+"2020": 12,
+"2021": 18,
+"2022": 14,
+"2023": 5,
+"2024": 7,
+"2025": 6,
+"2026": 7
+}
+},
+"osgeo-open-source-geospatial-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/osgeo-(open-source-geospatial-foundation)/",
+"years": {
+"2016": 20,
+"2017": 13,
+"2018": 10,
+"2019": 7,
+"2020": 10,
+"2021": 12,
+"2022": 6,
+"2023": 7,
+"2024": 7,
+"2025": 9,
+"2026": 6
+}
+},
+"owasp-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/owasp-foundation/",
+"years": {
+"2016": 5,
+"2018": 8,
+"2019": 12,
+"2020": 12,
+"2021": 14,
+"2022": 15,
+"2023": 11,
+"2024": 10,
+"2025": 12,
+"2026": 26
+}
+},
+"pecan-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/pecan-project/",
+"years": {
+"2017": 3,
+"2018": 1,
+"2019": 2,
+"2020": 3,
+"2021": 4,
+"2022": 5,
+"2023": 4,
+"2024": 4,
+"2025": 3,
+"2026": 4
+}
+},
+"pharo-consortium": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/pharo-consortium/",
+"years": {
+"2017": 5,
+"2019": 7,
+"2021": 6,
+"2023": 6,
+"2025": 7,
+"2026": 5
+}
+},
+"postgresql": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/postgresql/",
+"years": {
+"2017": 4,
+"2018": 3,
+"2019": 4,
+"2020": 3,
+"2021": 6,
+"2022": 7,
+"2023": 12,
+"2024": 5,
+"2025": 7,
+"2026": 6
+}
+},
+"precice": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/precice/",
+"years": {
+"2026": 2
+}
+},
+"processing-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/processing-foundation/",
+"years": {
+"2017": 14,
+"2018": 16,
+"2019": 16,
+"2020": 11,
+"2021": 11,
+"2022": 8,
+"2023": 8,
+"2025": 3,
+"2026": 6
+}
+},
+"project-mesa": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/project-mesa/",
+"years": {
+"2024": 3,
+"2025": 4,
+"2026": 3
+}
+},
+"python-software-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/python-software-foundation/",
+"years": {
+"2016": 49,
+"2017": 29,
+"2018": 14,
+"2019": 30,
+"2020": 24,
+"2021": 34,
+"2022": 28,
+"2023": 22,
+"2024": 30,
+"2025": 16,
+"2026": 13
+}
+},
+"qc-devs": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/qc-devs/",
+"years": {
+"2024": 2,
+"2025": 4,
+"2026": 3
+}
+},
+"qemu": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/qemu/",
+"years": {
+"2016": 6,
+"2017": 4,
+"2018": 4,
+"2019": 3,
+"2020": 3,
+"2021": 6,
+"2022": 4,
+"2023": 6,
+"2025": 5,
+"2026": 4
+}
+},
+"qubes-os-f3": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/qubes-os/",
+"years": {
+"2017": 2,
+"2020": 1,
+"2021": 1,
+"2026": 3
+}
+},
+"r-project-for-statistical-computing": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/r-project-for-statistical-computing/",
+"years": {
+"2016": 22,
+"2017": 33,
+"2018": 24,
+"2019": 30,
+"2020": 20,
+"2021": 21,
+"2022": 13,
+"2023": 9,
+"2024": 16,
+"2025": 21,
+"2026": 25
+}
+},
+"rizin": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/rizin/",
+"years": {
+"2021": 3,
+"2022": 2,
+"2023": 1,
+"2024": 1,
+"2025": 2,
+"2026": 4
+}
+},
+"rocketchat": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/rocket.chat/",
+"years": {
+"2017": 4,
+"2018": 7,
+"2019": 15,
+"2020": 7,
+"2021": 12,
+"2022": 12,
+"2023": 10,
+"2024": 17,
+"2025": 19,
+"2026": 10
+}
+},
+"rtems-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/rtems-project/",
+"years": {
+"2016": 5,
+"2017": 4,
+"2018": 4,
+"2019": 4,
+"2020": 5,
+"2021": 4,
+"2022": 4,
+"2023": 3,
+"2024": 5,
+"2025": 8,
+"2026": 8
+}
+},
+"ruby": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/ruby/",
+"years": {
+"2016": 12,
+"2018": 5,
+"2019": 5,
+"2020": 4,
+"2021": 5,
+"2022": 3,
+"2023": 4,
+"2026": 4
+}
+},
+"sagemath": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/sagemath/",
+"years": {
+"2016": 5,
+"2017": 5,
+"2018": 5,
+"2019": 4,
+"2020": 5,
+"2021": 7,
+"2022": 5,
+"2023": 6,
+"2024": 6,
+"2025": 6,
+"2026": 3
+}
+},
+"scummvm": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/scummvm/",
+"years": {
+"2016": 3,
+"2017": 2,
+"2018": 3,
+"2019": 3,
+"2020": 4,
+"2021": 5,
+"2022": 3,
+"2023": 4,
+"2024": 2,
+"2025": 5,
+"2026": 4
+}
+},
+"st-jude-childrens-research-hospital-ai": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/st.-jude-children's-research-hospital/",
+"years": {
+"2025": 2,
+"2026": 1
+}
+},
+"stdlib": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/stdlib/",
+"years": {
+"2024": 4,
+"2025": 5,
+"2026": 5
+}
+},
+"stear-group": {
+"next": null,
+"page": null,
+"years": {
+"2016": 4,
+"2017": 4,
+"2018": 4,
+"2020": 5,
+"2021": 2,
+"2022": 4,
+"2023": 5,
+"2024": 4,
+"2025": 6,
+"2026": 4
+}
+},
+"stichting-su2": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/stichting-su2/",
+"years": {
+"2024": 3,
+"2025": 3,
+"2026": 3
+}
+},
+"submitty": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/submitty/",
+"years": {
+"2018": 2,
+"2019": 4,
+"2020": 3,
+"2022": 3,
+"2023": 3,
+"2024": 4,
+"2026": 3
+}
+},
+"sugar-labs": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/sugar-labs/",
+"years": {
+"2016": 5,
+"2017": 9,
+"2018": 11,
+"2019": 8,
+"2020": 9,
+"2021": 8,
+"2022": 9,
+"2023": 8,
+"2024": 11,
+"2025": 11,
+"2026": 10
+}
+},
+"sw360": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/sw360/",
+"years": {
+"2025": 2,
+"2026": 3
+}
+},
+"swift": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/swift/",
+"years": {
+"2019": 1,
+"2020": 4,
+"2021": 5,
+"2022": 5,
+"2023": 3,
+"2024": 4,
+"2025": 4,
+"2026": 3
+}
+},
+"sympy": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/sympy/",
+"years": {
+"2016": 7,
+"2017": 8,
+"2018": 7,
+"2019": 10,
+"2020": 6,
+"2021": 6,
+"2022": 3,
+"2023": 5,
+"2024": 5,
+"2025": 6,
+"2026": 5
+}
+},
+"synfig": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/synfig/",
+"years": {
+"2019": 2,
+"2020": 2,
+"2022": 2,
+"2023": 2,
+"2024": 2,
+"2025": 2,
+"2026": 2
+}
+},
+"tardis-rt-collaboration": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/tardis-rt-collaboration/",
+"years": {
+"2016": 3,
+"2020": 3,
+"2021": 3,
+"2022": 4,
+"2023": 6,
+"2024": 3,
+"2025": 2,
+"2026": 2
+}
+},
+"the-freebsd-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-freebsd-project/",
+"years": {
+"2016": 12,
+"2017": 5,
+"2018": 8,
+"2019": 6,
+"2020": 6,
+"2021": 5,
+"2022": 7,
+"2023": 6,
+"2024": 9,
+"2025": 12,
+"2026": 10
+}
+},
+"the-honeynet-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-honeynet-project/",
+"years": {
+"2016": 11,
+"2017": 12,
+"2018": 17,
+"2019": 9,
+"2020": 11,
+"2021": 11,
+"2022": 6,
+"2023": 6,
+"2024": 9,
+"2025": 9,
+"2026": 8
+}
+},
+"the-jpf-team-hg": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-jpf-team/",
+"years": {
+"2016": 10,
+"2017": 7,
+"2018": 4,
+"2019": 6,
+"2020": 6,
+"2021": 3,
+"2022": 2,
+"2023": 2,
+"2024": 3,
+"2025": 3,
+"2026": 2
+}
+},
+"the-julia-language": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-julia-language/",
+"years": {
+"2016": 10,
+"2017": 16,
+"2019": 13,
+"2020": 15,
+"2021": 20,
+"2022": 19,
+"2023": 14,
+"2024": 19,
+"2025": 13,
+"2026": 12
+}
+},
+"the-libreswan-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-libreswan-project/",
+"years": {
+"2017": 2,
+"2018": 3,
+"2019": 1,
+"2020": 3,
+"2021": 1,
+"2026": 3
+}
+},
+"the-linux-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-linux-foundation/",
+"years": {
+"2016": 11,
+"2017": 11,
+"2018": 12,
+"2019": 7,
+"2020": 13,
+"2021": 18,
+"2022": 14,
+"2023": 10,
+"2024": 19,
+"2025": 21,
+"2026": 18
+}
+},
+"the-mifos-initiative": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-mifos-initiative/",
+"years": {
+"2016": 6,
+"2017": 10,
+"2018": 12,
+"2019": 14,
+"2020": 17,
+"2022": 9,
+"2023": 10,
+"2024": 11,
+"2025": 13,
+"2026": 13
+}
+},
+"the-netbsd-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-netbsd-foundation/",
+"years": {
+"2016": 4,
+"2017": 3,
+"2018": 4,
+"2019": 7,
+"2020": 6,
+"2022": 5,
+"2023": 2,
+"2024": 4,
+"2025": 3,
+"2026": 4
+}
+},
+"the-ns-3-network-simulator-project": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-ns-3-network-simulator-project/",
+"years": {
+"2017": 5,
+"2018": 5,
+"2019": 4,
+"2020": 4,
+"2021": 3,
+"2022": 2,
+"2023": 3,
+"2024": 3,
+"2025": 4,
+"2026": 5
+}
+},
+"the-openroad-initiative": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-openroad-initiative/",
+"years": {
+"2026": 3
+}
+},
+"the-p4-language-consortium": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-p4-language-consortium/",
+"years": {
+"2024": 4,
+"2025": 4,
+"2026": 5
+}
+},
+"the-rust-foundation": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/the-rust-foundation/",
+"years": {
+"2024": 9,
+"2025": 18,
+"2026": 13
+}
+},
+"tiled": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/tiled/",
+"years": {
+"2017": 3,
+"2026": 2
+}
+},
+"typelevel": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/typelevel/",
+"years": {
+"2025": 2,
+"2026": 4
+}
+},
+"uc-ospo": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/uc-ospo/",
+"years": {
+"2022": 9,
+"2023": 14,
+"2024": 16,
+"2025": 15,
+"2026": 15
+}
+},
+"unikraft": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/unikraft/",
+"years": {
+"2022": 3,
+"2023": 4,
+"2024": 4,
+"2025": 3,
+"2026": 4
+}
+},
+"united-nations-office-of-information-communication-technology": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/united-nations-office-of-information-communication-technology/",
+"years": {
+"2026": 4
+}
+},
+"uramaki-lab": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/uramaki-lab/",
+"years": {
+"2024": 3,
+"2025": 5,
+"2026": 3
+}
+},
+"videolan": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/videolan/",
+"years": {
+"2016": 3,
+"2017": 9,
+"2018": 10,
+"2019": 9,
+"2020": 8,
+"2021": 9,
+"2022": 6,
+"2023": 10,
+"2024": 13,
+"2025": 13,
+"2026": 15
+}
+},
+"wagtail": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/wagtail/",
+"years": {
+"2022": 3,
+"2023": 2,
+"2024": 2,
+"2025": 4,
+"2026": 4
+}
+},
+"webpack": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/webpack/",
+"years": {
+"2018": 3,
+"2019": 2,
+"2020": 1,
+"2024": 3,
+"2025": 1,
+"2026": 3
+}
+},
+"wikimedia-foundation-nd": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/wikimedia-foundation/",
+"years": {
+"2016": 6,
+"2017": 7,
+"2018": 12,
+"2019": 11,
+"2020": 14,
+"2021": 10,
+"2022": 7,
+"2023": 9,
+"2024": 9,
+"2026": 8
+}
+},
+"zulip": {
+"next": null,
+"page": "https://www.gsocorganizations.dev/organization/zulip/",
+"years": {
+"2016": 3,
+"2017": 10,
+"2018": 10,
+"2019": 17,
+"2020": 18,
+"2021": 18,
+"2022": 15,
+"2023": 13,
+"2024": 17,
+"2025": 12,
+"2026": 11
+}
+}
+},
+"totals": {
+"2016": 1032,
+"2017": 1127,
+"2018": 1071,
+"2019": 1134,
+"2020": 1107,
+"2021": 1204,
+"2022": 1054,
+"2023": 904,
+"2024": 1127,
+"2025": 1191,
+"2026": 1096
+}
+}

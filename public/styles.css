@@ -75,3 +75,7 @@ dialog{border:1px solid var(--line);padding:0;margin:0 0 0 auto;width:min(620px,
 [data-theme=mono] body::before{background:#000}
 html{scroll-behavior:auto}}
 @media(max-width:349px){.links a:last-child{display:none}}
+.years .est:last-child i{background:none;border:2px dashed var(--ac);border-bottom:0}
+dialog table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 10px}dialog th{font-weight:500;color:var(--dim);font-size:13px}dialog th,dialog td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}dialog th:nth-child(2),dialog td:nth-child(2){text-align:left}dialog th:first-child,dialog td:first-child{text-align:left;width:44px}
+@media(max-width:760px){.years{gap:6px}.years b{font-size:13px}}
+dialog th{overflow-wrap:normal}dialog th:nth-child(3){white-space:nowrap}

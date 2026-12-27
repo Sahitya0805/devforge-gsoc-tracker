@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:18Z",
+ "updated": "2026-12-27T14:58Z",
  "then": "2025-12-27",
  "year": 2026,
  "years": [
@@ -35,9 +35,9 @@
  "active": 1164,
  "target": 11,
  "back": {
-  "1": 62,
   "3": 87,
-  "2": 72
+  "2": 72,
+  "1": 62
  },
  "timeline": {
   "prog_announce": "2026-12-09",
@@ -60,6 +60,11 @@
   "final_evaluation_deadline": "2027-08-30",
   "project_completion": "2027-11-08"
  },
+ "season": "2026-09-01",
+ "announced": false,
+ "expected": 1140,
+ "average": 1095,
+ "since": 2016,
  "missing": [
   {
    "login": "Aayush-Raj07022008",

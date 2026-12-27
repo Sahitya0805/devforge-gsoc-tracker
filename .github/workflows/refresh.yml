@@ -13,17 +13,20 @@ concurrency: refresh
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/collect.py
+      - run: python3 scripts/history.py
+        continue-on-error: true  # gsocorganizations.dev may be down; yesterday's file stays
+      - run: python3 scripts/standing.py
       - run: python3 scripts/build.py
       - run: python3 -m unittest discover -s tests
       - name: Commit new data
         run: |
           git config user.name "$(git log -1 --format=%an)"
           git config user.email "$(git log -1 --format=%ae)"
-          git add public/data data/known.json
+          git add public/data data/known.json data/history.json data/standing.json
           git diff --cached --quiet || (git commit -m "Refresh member data" && git push)

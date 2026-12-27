@@ -7,6 +7,8 @@ import math
 import statistics as st
 
 from common import DATA, OUT, norm, write_lines
+from history import estimate, size
+from standing import main_repos
 
 CAP = 100          # one veteran with 400 merged PRs must not set the target for everyone
 MIN_PEOPLE = 3     # fewer people with merged PRs than this is too few for an average
@@ -71,6 +73,17 @@ def tips(org, merged, opened, closed, prs, now, deadline):
     return out
 
 
+def outlook(counts, errors):
+    """Average projects per year, and the expected number next year with the range that held 8 times in 10."""
+    if not counts:
+        return {"avg": 0, "exp": None}
+    expected = estimate(counts)
+    low, high = errors[size(expected)]
+    scale = expected if size(expected) == 2 else 1
+    return {"avg": round(st.mean(counts), 1), "exp": max(1, round(expected)),
+            "span": [max(1, round(expected + low * scale)), max(1, round(expected + high * scale))]}
+
+
 def when(pr):
     return dt.datetime.fromisoformat(pr["created"].replace("Z", "+00:00"))
 
@@ -124,6 +137,12 @@ def main(now=None):
     aliases = json.loads((DATA / "aliases.json").read_text())
     now = now or dt.datetime.now(dt.timezone.utc)
     gsoc, orgs, by_owner, overall, dates, back = load_orgs()
+    past = json.loads((DATA / "history.json").read_text())
+    standing = json.loads((DATA / "standing.json").read_text())
+    repos = main_repos(raw["people"], json.loads((DATA / "owners.json").read_text()))
+    for slug, o in orgs.items():
+        h = past["orgs"][slug]
+        o.update(outlook(list(h["years"].values()), past["errors"]), took=len(h["years"]), first=min(h["years"], default=None), page=h["page"], next=h["next"])
     deadline = dt.date.fromisoformat(gsoc["timeline"]["proposal_deadline"])
     season = f"{deadline.year - 1}-09-01"
     members = []
@@ -144,6 +163,11 @@ def main(now=None):
             rows.append({"o": slug, "m": fresh, "all": len(m), "op": len(o), "cl": len(c), "band": band_of(len(m), len(o), orgs[slug]),
                          "last": max(p["created"] for p in prs)[:10], "tips": tips(orgs[slug], len(m), o, c, prs, now, deadline),
                          "prs": [{"t": p["title"], "u": p["url"], "s": p["size"]} for p in sorted(m, key=lambda p: -p["size"])[:3]]})
+        for r in rows:
+            repo = repos[key, r["o"]]
+            place = standing.get(repo, {}).get("club", {}).get(key)
+            if place:
+                r["at"] = {"repo": repo, "rank": place[0], "fresh": place[1], "all": place[2], "m": place[3]}
         rows.sort(key=lambda r: (-RANK[r["band"]], -r["all"], -r["op"]))
         members.append({"l": u["login"], "n": u["name"] or u["roster"] or "", "a": u["avatar"], "loc": u["location"] or "", "j": u["created"][:4],
                         "f": u["followers"], "r": u["repos"], "lang": u["langs"], "src": u["src"], "ext": elsewhere, "orgs": rows,
@@ -155,11 +179,13 @@ def main(now=None):
     early = [sum(d <= then.isoformat() for d in ds) for ds in dates]
     meta = {"updated": now.strftime("%Y-%m-%dT%H:%MZ"), "then": then.isoformat(), "year": gsoc["year"], "years": gsoc["years"], "listed": gsoc["listed"],
             "early": groups(early), "final": groups([len(d) for d in dates]), "measuredLatest": len(dates), "measured": len(overall),
-            "active": sum(c > 0 for c in overall), "target": target_of([len(d) for d in dates]), "back": back, "timeline": gsoc["timeline"],
+            "active": sum(c > 0 for c in overall), "target": target_of([len(d) for d in dates]), "back": back, "timeline": gsoc["timeline"], "season": season, "announced": past["announced"],
+            "expected": round(st.mean(gsoc["listed"][-3:]), -1), "average": round(st.mean(past["totals"].values())), "since": int(min(past["totals"])),
             "missing": [m for m in raw["missing"] if m["login"].lower() not in aliases]}
     OUT.mkdir(parents=True, exist_ok=True)
-    keep = ("slug", "name", "tech", "cat", "ideas", "guide", "ai", "projects", "vals", "own", "basis", "target", "low", "streak", "back")
+    keep = ("slug", "name", "tech", "cat", "ideas", "guide", "ai", "projects", "vals", "own", "basis", "target", "low", "streak", "back", "avg", "exp", "span", "took", "first", "page", "next")
     write_lines(OUT / "members.json", members)
+    (OUT / "standing.json").write_text(json.dumps({r: {k: s[k] for k in ("since", "people", "top")} for r, s in standing.items()}, sort_keys=True) + "\n")
     write_lines(OUT / "orgs.json", [{k: o[k] for k in keep} for o in orgs.values()])
     (OUT / "meta.json").write_text(json.dumps(meta, indent=1) + "\n")
     print(len(members), "members,", len(orgs), "orgs,", dict(collections.Counter(u["orgs"][0]["band"] if u["orgs"] else "no org" for u in members)))
