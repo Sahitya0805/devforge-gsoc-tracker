@@ -23,6 +23,9 @@ class Rules(unittest.TestCase):
         self.assertEqual([build.band_of(m, o, org) for m, o in ((8, 0), (3, 0), (1, 0), (0, 2), (0, 0))],
                          ["strong", "track", "building", "open", "none"])
 
+    def test_older_work_still_counts_as_building(self):
+        self.assertEqual(build.band_of(0, 0, {"target": 8, "low": 3, "own": True}, total=12), "building")
+
     def test_no_strong_without_org_data(self):
         self.assertEqual(build.band_of(99, 0, {"target": 8, "low": 3, "own": False}), "track")
 
@@ -43,6 +46,15 @@ class Data(unittest.TestCase):
         for m in load("members"):
             self.assertEqual(set(m), allowed)
             self.assertNotRegex(m["n"] + m["loc"], r"@\w+\.\w+")
+
+    def test_excluded_people_are_gone(self):
+        out = {l.strip().lower() for l in (ROOT / "data" / "exclude.txt").read_text().splitlines() if l and l[0] != "#"}
+        published = "".join(p.read_text().lower() for p in (ROOT / "public" / "data").glob("*.json"))
+        self.assertEqual([l for l in out if f'"{l}"' in published], [])
+
+    def test_season_never_exceeds_total(self):
+        for m in load("members"):
+            self.assertTrue(all(r["m"] <= r["all"] for r in m["orgs"]), m["l"])
 
     def test_histograms_add_up(self):
         meta = load("meta")

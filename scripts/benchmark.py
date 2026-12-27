@@ -1,4 +1,6 @@
-"""Yearly job: how many PRs did past GSoC contributors have merged before their deadline?
+"""Yearly job: how many PRs did past GSoC contributors get merged in the season they applied?
+
+A season runs from 1 September to the proposal deadline, so years of older work don't count.
 
   python3 scripts/benchmark.py orgs     refresh data/gsoc.json from the public GSoC API
   python3 scripts/benchmark.py 2025     measure one year into data/benchmark/2025.json
@@ -78,7 +80,7 @@ def resolve(items):
                 if same or re.search(r"gsoc|summer.of.code", repo, re.I):
                     t["u"] = hit["login"]
             elif kind == "name":
-                t["u"] = hit["login"]
+                t["u"], t["guess"] = hit["login"], True
     with cf.ThreadPoolExecutor(2) as pool:
         list(pool.map(look, [checks[i:i + 30] for i in range(0, len(checks), 30)]))
 
@@ -92,9 +94,11 @@ def measure(batch, owners, year, deadline):
     for i, t in enumerate(batch):
         count = collections.Counter(n["repository"]["owner"]["login"].lower() for n in seen[f"w{i}"]["nodes"] if n)
         home = [o for o, k in count.most_common(1) if k >= 2]
-        if home or any(o in count for o in owners[t["org"]]):
+        in_org = any(o in count for o in owners[t["org"]])
+        # A display name can belong to a stranger, so a guess counts only with real work in the org.
+        if in_org or (home and not t.get("guess")):
             scope = " ".join("user:" + o for o in dict.fromkeys(owners[t["org"]] + home))
-            todo.append((t, f"is:pr is:merged is:public author:{t['u']} {scope} merged:<={deadline}"))
+            todo.append((t, f"is:pr is:merged is:public author:{t['u']} {scope} merged:{year - 1}-09-01..{deadline}"))
     if not todo:
         return []
     ask = "search(type:ISSUE,first:100,query:%s,after:%s){issueCount pageInfo{hasNextPage endCursor} nodes{... on PullRequest{mergedAt}}}"

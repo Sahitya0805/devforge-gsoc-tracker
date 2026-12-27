@@ -28,26 +28,27 @@ def range_start(counts):
     return max(2, math.ceil(st.quantiles(active, n=4, method="inclusive")[0]))
 
 
-def band_of(merged, opened, org):
+def band_of(merged, opened, org, total=0):
+    """merged counts this season only; total includes older work in the same org."""
     if merged >= org["target"] and org["own"]:
         return "strong"
     if merged >= org["low"]:
         return "track"
-    return "building" if merged else "open" if opened else "none"
+    return "building" if merged or total else "open" if opened else "none"
 
 
 def plural(n, word):
     return f"{n} {word}" + ("" if n == 1 else "s")
 
 
-def tips(org, merged, opened, closed, prs, now, deadline):
+def tips(org, merged, total, opened, closed, prs, now, deadline):
     out, gap = [], org["target"] - merged
     if gap > 0 and now.date() <= deadline:
         out.append(f"Get {plural(gap, 'more PR')} merged by {deadline.day} {deadline:%B} to reach the target of {org['target']}.")
     elif gap <= 0:
         out.append("Your merge count matches people this org selected. Put the effort into the proposal: pick an idea, talk to its mentor and ask for a draft review.")
-    if len(closed) >= 3 and len(closed) >= merged:
-        out.append(f"{len(closed)} PRs were closed without merging, against {merged} merged. Get a maintainer's OK on the issue before writing code, and keep each PR to one change.")
+    if len(closed) >= 3 and len(closed) >= total:
+        out.append(f"{len(closed)} PRs were closed without merging, against {total} merged. Get a maintainer's OK on the issue before writing code, and keep each PR to one change.")
     stale = sum((now - when(p)).days > 30 for p in opened)
     if stale:
         out.append(f"{plural(stale, 'open PR')} {'has' if stale == 1 else 'have'} waited over 30 days. Rebase, answer review comments, then ask politely for a review.")
@@ -116,6 +117,7 @@ def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     gsoc, orgs, by_owner, overall, dates, back = load_orgs()
     deadline = dt.date.fromisoformat(gsoc["timeline"]["proposal_deadline"])
+    season = f"{deadline.year - 1}-09-01"
     members = []
     for key, u in raw["people"].items():
         groups, elsewhere = collections.defaultdict(list), 0
@@ -130,14 +132,15 @@ def main(now=None):
         for slug, prs in groups.items():
             split = {s: [p for p in prs if p["state"] == s] for s in ("MERGED", "OPEN", "CLOSED")}
             m, o, c = split["MERGED"], split["OPEN"], split["CLOSED"]
-            rows.append({"o": slug, "m": len(m), "op": len(o), "cl": len(c), "band": band_of(len(m), len(o), orgs[slug]),
-                         "last": max(p["created"] for p in prs)[:10], "tips": tips(orgs[slug], len(m), o, c, prs, now, deadline),
+            fresh = sum(p["merged"][:10] >= season for p in m)
+            rows.append({"o": slug, "m": fresh, "all": len(m), "op": len(o), "cl": len(c), "band": band_of(fresh, len(o), orgs[slug], len(m)),
+                         "last": max(p["created"] for p in prs)[:10], "tips": tips(orgs[slug], fresh, len(m), o, c, prs, now, deadline),
                          "prs": [{"t": p["title"], "u": p["url"], "s": p["size"]} for p in sorted(m, key=lambda p: -p["size"])[:3]]})
-        rows.sort(key=lambda r: (-RANK[r["band"]], -r["m"], -r["op"]))
+        rows.sort(key=lambda r: (-RANK[r["band"]], -r["m"], -r["all"], -r["op"]))
         members.append({"l": u["login"], "n": u["name"] or u["roster"] or "", "a": u["avatar"], "loc": u["location"] or "", "j": u["created"][:4],
                         "f": u["followers"], "r": u["repos"], "lang": u["langs"], "src": u["src"], "ext": elsewhere, "orgs": rows,
-                        "sug": [] if any(r["m"] for r in rows) else suggest(u, orgs), "sel": gsoc["selected"].get(key)})
-    members.sort(key=lambda u: (-(RANK[u["orgs"][0]["band"]] if u["orgs"] else -1), -(u["orgs"][0]["m"] if u["orgs"] else 0), -u["ext"], u["l"].lower()))
+                        "sug": [] if any(r["all"] for r in rows) else suggest(u, orgs), "sel": gsoc["selected"].get(key)})
+    members.sort(key=lambda u: (-(RANK[u["orgs"][0]["band"]] if u["orgs"] else -1), -(u["orgs"][0]["m"] if u["orgs"] else 0), -(u["orgs"][0]["all"] if u["orgs"] else 0), -u["ext"], u["l"].lower()))
     then = min(now.date().replace(year=now.year - 1, day=min(now.day, 28)) if now.month == 2 else now.date().replace(year=now.year - 1),
                dt.date.fromisoformat(json.loads((DATA / "benchmark" / f"{gsoc['year']}.json").read_text())["deadline"]))
     groups = lambda counts: [sum(a <= c <= b for c in counts) for a, b in ((0, 0), (1, 2), (3, 9), (10, 24), (25, 10**9))]

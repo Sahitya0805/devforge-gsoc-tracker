@@ -10,7 +10,7 @@ ROSTERS = ["members", "first-year-roster", "gssoc-members", "council", "students
 PROFILE = """query($l:String!,$c:String){user(login:$l){login name avatarUrl(size:96) createdAt location
 followers{totalCount} repositories(privacy:PUBLIC,ownerAffiliations:OWNER,first:30,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){totalCount nodes{primaryLanguage{name}}}
 pullRequests(first:SIZE,after:$c,orderBy:{field:CREATED_AT,direction:DESC}){pageInfo{hasNextPage endCursor}
-nodes{state createdAt title url additions deletions repository{isPrivate owner{login}}}}}}"""
+nodes{state createdAt mergedAt title url additions deletions repository{isPrivate owner{login}}}}}}"""
 
 
 def sources():
@@ -71,7 +71,7 @@ def fetch(login):
         "login": user["login"], "name": user["name"], "avatar": user["avatarUrl"], "created": user["createdAt"],
         "location": user["location"], "followers": user["followers"]["totalCount"],
         "repos": user["repositories"]["totalCount"], "langs": [l for l, _ in langs.most_common(3)],
-        "prs": [{"state": p["state"], "created": p["createdAt"], "title": p["title"], "url": p["url"],
+        "prs": [{"state": p["state"], "created": p["createdAt"], "merged": p["mergedAt"], "title": p["title"], "url": p["url"],
                  "size": p["additions"] + p["deletions"], "owner": p["repository"]["owner"]["login"].lower()}
                 for p in prs if not p["repository"]["isPrivate"]],
     }

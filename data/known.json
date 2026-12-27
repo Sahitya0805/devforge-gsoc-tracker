@@ -1277,15 +1277,6 @@
   ],
   "name": "Sagir Alam Sk"
  },
- "sahitya0805": {
-  "login": "Sahitya0805",
-  "src": [
-   "contributor",
-   "fork",
-   "issue or PR"
-  ],
-  "name": null
- },
  "sahitya0xsingh": {
   "login": "sahitya0xsingh",
   "src": [
@@ -1425,13 +1416,6 @@
    "club roster"
   ],
   "name": "Shreya Agrawal"
- },
- "shristibot": {
-  "login": "Shristibot",
-  "src": [
-   "club roster"
-  ],
-  "name": "Kumari Shristi"
  },
  "shubhiam-dev": {
   "login": "shubhIam-dev",

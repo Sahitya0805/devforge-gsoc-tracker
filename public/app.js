@@ -21,7 +21,7 @@ function drawMembers() {
   $("mt").innerHTML = list.slice(0, shownM).map(u => {
     const r = u.orgs.find(x => x.o === slug) || u.orgs[0], t = r && bySlug[r.o].target, more = u.orgs.length - 1;
     return `<button class="m" data-m="${esc(u.l)}"><span class="who">${avatar(u, 44)}<div><b>${esc(u.n || u.l)}</b><small>${esc(u.l)}</small></div></span>
-      ${r ? `<span class="line"><span>${esc(bySlug[r.o].name)}</span><span>${r.m} of ${t} merged</span></span><span class="bar"><i style="width:${Math.min(100, 100 * r.m / t)}%"></i></span>`
+      ${r ? `<span class="line"><span>${esc(bySlug[r.o].name)}</span><span>${r.m} of ${t} this season</span></span><span class="bar"><i style="width:${Math.min(100, 100 * r.m / t)}%"></i></span>`
         : `<span class="line"><span class="dim">${plural(u.ext, "PR")} merged outside GSoC orgs</span></span>`}
       <span class="foot">${tag(r ? r.band : "no")}${more > 0 ? `<span>and ${plural(more, "more org")}</span>` : ""}${u.sel ? "<span>Selected in 2026</span>" : ""}</span></button>`;
   }).join("") || '<p class="dim">No members match. Clear the search or filters.</p>';
@@ -40,7 +40,7 @@ function drawOrgs() {
     return `<article class="o"><div><h3>${esc(o.name)}</h3><p class="dim">${esc(o.tech.slice(0, 4).join(", "))}</p></div>
       <div class="mini" role="img" aria-label="Projects: ${o.projects.map((p, i) => `${meta.years[i]}, ${p}`).join("; ")}">${o.projects.map((p, i) => `<div>${p}<i style="height:${Math.max(2, 24 * p / max)}px"></i>${"’" + String(meta.years[i]).slice(2)}</div>`).join("")}</div>
       <div class="nums"><div><b>${o.target}</b>target merged PRs</div><div><b>${o.back}%</b>chance it returns</div></div>
-      <p class="dim">${o.own ? `From ${o.vals.length} past contributors: ${any} had PRs merged first, up to ${o.vals.at(-1)}.` : `Only ${plural(any, "past contributor")} to compare, so this is the GSoC-wide target.`}</p>
+      <p class="dim">${o.own ? `From ${o.vals.length} past contributors: ${any} had PRs merged that season, up to ${o.vals.at(-1)}.` : `Only ${plural(any, "past contributor")} to compare, so this is the GSoC-wide target.`}</p>
       ${people.length ? `<div class="ppl">${people.slice(0, 5).map(u => `<button data-m="${esc(u.l)}">${esc(u.n || u.l)}</button>`).join("")}${people.length > 5 ? `<button data-org="${esc(o.slug)}">See all ${people.length}</button>` : ""}</div>` : ""}
       <div class="lnk">${[["Ideas", o.ideas], ["Guide", o.guide], ["AI policy", o.ai]].filter(l => link(l[1])).map(l => `<a href="${link(l[1])}" target="_blank" rel="noopener">${l[0]}</a>`).join("")}</div></article>`;
   }).join("") || '<p class="dim">No orgs match.</p>';
@@ -49,8 +49,8 @@ function drawOrgs() {
 
 function scale(o, merged) {
   const max = Math.max(...o.vals, merged, o.target), at = v => 100 * Math.sqrt(v / max), x = at(merged);
-  return `<div class="scale" role="img" aria-label="${merged} merged now. Past selected contributors ranged from ${o.vals[0]} to ${o.vals.at(-1)}.">${o.vals.map(v => `<i style="left:${at(v)}%"></i>`).join("")}<b style="left:${x}%"></b><span style="${x > 55 ? `right:${100 - x}%` : `left:${x}%`}">Now: ${merged}</span></div>
-    <p class="note">Each purple mark is one person the org selected, ${meta.years[0]} to ${meta.year}, by PRs merged before the deadline (${o.vals[0]} to ${o.vals.at(-1)}).</p>`;
+  return `<div class="scale" role="img" aria-label="${merged} merged this season. Past selected contributors ranged from ${o.vals[0]} to ${o.vals.at(-1)}.">${o.vals.map(v => `<i style="left:${at(v)}%"></i>`).join("")}<b style="left:${x}%"></b><span style="${x > 55 ? `right:${100 - x}%` : `left:${x}%`}">Now: ${merged}</span></div>
+    <p class="note">Each grey mark is one person the org selected, ${meta.years[0]} to ${meta.year}, by PRs merged in their season (${o.vals[0]} to ${o.vals.at(-1)}).</p>`;
 }
 
 function show(login) {
@@ -59,13 +59,13 @@ function show(login) {
   const facts = [u.loc, `on GitHub since ${u.j}`, plural(u.r, "original public repo"), plural(u.f, "follower"), u.lang.join(", "), `found as ${u.src.join(", ")}`].filter(Boolean);
   const rows = u.orgs.map(r => {
     const o = bySlug[r.o], p = o.projects;
-    return `<section class="org"><h3>${esc(o.name)} ${tag(r.band)}</h3><p>${r.m} merged of a ${o.target} target, ${r.op} open, ${r.cl} closed. Last PR ${day(r.last, true)}.</p>
+    return `<section class="org"><h3>${esc(o.name)} ${tag(r.band)}</h3><p>${r.m} merged this season of a ${o.target} target${r.all > r.m ? `, ${r.all} in total` : ""}. ${r.op} open, ${r.cl} closed. Last PR ${day(r.last, true)}.</p>
       ${o.own ? scale(o, r.m) : '<p class="note">Too few past contributors to compare here, so the target is the GSoC-wide average.</p>'}
       <p class="note">${plural(p.at(-1), "project")} in 2026, ${p.at(-2)} in 2025. ${o.back}% chance the org returns.</p>
       ${r.tips.length ? `<b>How to improve</b><ul>${r.tips.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       ${r.prs.length ? `<b>Largest merged PRs</b><ul>${r.prs.map(x => `<li><a href="${link(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a> <small>${plural(x.s, "line")}</small></li>`).join("")}</ul>` : ""}</section>`;
   }).join("");
-  const start = u.orgs.some(r => r.m) ? "" : `<section class="org"><h3>${u.orgs.length ? "Nothing merged in a GSoC org yet" : "No GSoC org yet"}</h3>
+  const start = u.orgs.some(r => r.all) ? "" : `<section class="org"><h3>${u.orgs.length ? "Nothing merged in a GSoC org yet" : "No GSoC org yet"}</h3>
     <p>${plural(u.ext, "PR")} merged outside GSoC orgs.</p><b>How to start</b><ul><li>Pick one org and get its project running on your computer this week.</li><li>Fix one small, confirmed issue first, then build up steadily until proposals close on ${day(meta.timeline.proposal_deadline)}.</li><li>Join the org's chat and read its ideas list early.</li></ul>
     ${u.sug.length ? `<b>Orgs that match their languages</b><ul>${u.sug.map(s => `<li><a href="${link(bySlug[s].ideas)}" target="_blank" rel="noopener">${esc(bySlug[s].name)}</a> <small>${plural(bySlug[s].projects.at(-1), "project")} in 2026, target ${bySlug[s].target}</small></li>`).join("")}</ul>` : ""}</section>`;
   $("in").innerHTML = `<header class="dh">${avatar(u, 60)}<div><h2 id="dn">${esc(u.n || u.l)}</h2><a href="https://github.com/${esc(u.l)}" target="_blank" rel="noopener">github.com/${esc(u.l)}</a></div><button id="x">Close</button></header>
@@ -84,10 +84,10 @@ function route() {
 function fill() {
   const t = meta.timeline, zero = Math.round(100 * meta.early[0] / meta.measuredLatest), withOrg = members.filter(u => u.orgs.length).length;
   const left = Math.ceil((new Date(t.proposal_deadline + "T18:00:00Z") - Date.now()) / 864e5);
-  $("stats").innerHTML = [[members.length, "GitHub accounts"], [withOrg, "have a PR in a GSoC org"], [members.filter(u => u.orgs.some(r => r.m)).length, "have one merged"],
+  $("stats").innerHTML = [[members.length, "GitHub accounts"], [withOrg, "have a PR in a GSoC org"], [members.filter(u => u.orgs.some(r => r.all)).length, "have one merged"],
     [left > 0 ? left : "Closed", left > 0 ? "days to the proposal deadline" : "proposals for this season"]].map(s => `<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
   $("fh").textContent = `${zero}% of the ${meta.year} class had nothing merged by ${day(meta.then)}`;
-  $("fp").textContent = `PRs merged in their org, for the ${num(meta.measuredLatest)} selected contributors who could be measured.`;
+  $("fp").textContent = `PRs merged in their org since 1 September, for the ${num(meta.measuredLatest)} selected contributors who could be measured.`;
   const max = Math.max(...meta.early, ...meta.final);
   $("hist").innerHTML = ["None", "1 to 2", "3 to 9", "10 to 24", "25 or more"].map((l, i) => `<div><b>${l}</b><div>${[meta.early[i], meta.final[i]].map(v => `<span><i style="width:${100 * v / max}%"></i>${v}</span>`).join("")}</div></div>`).join("");
   $("k1").textContent = `By ${day(meta.then, true)}`;
@@ -106,7 +106,7 @@ function fill() {
   $("miss").innerHTML = `<summary>${plural(meta.missing.length, "listed account")} no longer on GitHub</summary><p class="dim" style="margin-top:12px">Deleted or renamed, so their work can't be loaded.</p><ul>${meta.missing.map(m => `<li>${esc(m.login)}${m.name ? ` (${esc(m.name)})` : ""}</li>`).join("")}</ul>`;
   $("osum").textContent = `All ${orgs.length} orgs from ${meta.year}. The ${meta.year + 1} list is announced on ${day(t.org_announce_public)}, so treat every org as likely, not certain.`;
   $("yr").textContent = `${meta.years[0]} to ${meta.year}`;
-  $("zero").textContent = `Of ${num(meta.measured)} past contributors measured, ${num(meta.measured - meta.active)} had no merged PR we could find in their org by the deadline. The target is a goal to aim for, not a requirement.`;
+  $("zero").textContent = `Of ${num(meta.measured)} past contributors measured, ${num(meta.measured - meta.active)} had no merged PR we could find in their org that season. The target is a goal to aim for, not a requirement.`;
   $("rets").textContent = `Based on who came back in 2025 and 2026: ${meta.back[3]}% of orgs with three or more years in a row returned, ${meta.back[2]}% with two, and ${meta.back[1]}% with one.`;
   $("upd").textContent = `Updated ${new Date(meta.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.`;
 }
@@ -136,7 +136,7 @@ Promise.all(["members", "orgs", "meta"].map(f => fetch(`/data/${f}.json`).then(r
   .then(([m, o, x]) => {
     [members, orgs, meta] = [m, o, x];
     bySlug = Object.fromEntries(orgs.map(g => [g.slug, g]));
-    for (const u of members) for (const r of u.orgs) if (r.m || r.op) (here[r.o] ??= []).push(u);
+    for (const u of members) for (const r of u.orgs) if (r.all || r.op) (here[r.o] ??= []).push(u);
     fill(); drawMembers(); drawOrgs(); route();
   })
   .catch(err => { console.error(err); $("mt").innerHTML = '<p>The data didn\'t load. Check your connection and reload the page.</p>'; });

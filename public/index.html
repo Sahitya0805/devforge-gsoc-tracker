@@ -3,14 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DevForge GSoC Tracker</title>
+<title>MergeBoard</title>
 <meta name="description" content="See which Google Summer of Code orgs DevForge members contribute to, how they compare with past selected contributors, and what to improve.">
-<meta name="theme-color" content="#010107">
-<meta property="og:title" content="DevForge GSoC Tracker">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="MergeBoard">
 <meta property="og:description" content="Members, their GSoC orgs, and how they compare with past selected contributors.">
 <meta property="og:type" content="website">
-<link rel="icon" href="/favicon-32x32.png" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
@@ -19,14 +18,14 @@
 <body>
 <a class="skip" href="#members">Skip to members</a>
 <nav aria-label="Main"><div class="wrap">
-  <a class="brand" href="#top"><img src="/logo.png" alt="" width="40" height="40"><span>Dev<b>Forge</b></span></a>
+  <a class="brand" href="#top"><img src="/icon.svg" alt="" width="40" height="40"><span>MergeBoard</span></a>
   <div class="links"><a href="#members">Members</a><a href="#orgs">Orgs</a><a href="#method">How it works</a></div>
   <a class="pill" href="https://devforge.club">Club site</a>
 </div></nav>
 <main id="top">
 <header class="wrap hero">
-  <h1>GSoC <b>tracker</b></h1>
-  <p class="lead">Every DevForge GitHub account, the Google Summer of Code orgs they contribute to, and how they compare with people selected before.</p>
+  <h1>MergeBoard</h1>
+  <p class="lead">DevForge members, the Google Summer of Code orgs they contribute to, and how they compare with people selected before.</p>
   <div class="stats" id="stats"></div>
 </header>
 <section class="wrap two">
@@ -53,8 +52,8 @@
 <section class="wrap" id="method">
   <h2>How it works</h2>
   <div class="grid how">
-    <div class="card"><h3>What the target is</h3><p>The average number of PRs that people selected by that org had merged there before the proposal deadline, across <span id="yr"></span>. The average counts people with at least one merged PR, and no one counts for more than 100.</p></div>
-    <div class="card"><h3>What each standing means</h3><p><b>Strong:</b> at or above the target. <b>On track:</b> inside the range the org usually selects. <b>Building:</b> something merged, below that range. <b>Open only:</b> PRs waiting, none merged. <b>None merged:</b> all PRs closed.</p></div>
+    <div class="card"><h3>What the target is</h3><p>The average number of PRs that people selected by that org got merged there in the season they applied, from 1 September to the proposal deadline, across <span id="yr"></span>. It counts people with at least one, and no one counts for more than 100. Members are counted over the same months.</p></div>
+    <div class="card"><h3>What each standing means</h3><p><b>Strong:</b> at or above the target. <b>On track:</b> inside the range the org usually selects. <b>Building:</b> something merged, below that range or before this season. <b>Open only:</b> PRs waiting, none merged. <b>None merged:</b> all PRs closed.</p></div>
     <div class="card"><h3>It isn't a probability</h3><p>GSoC doesn't publish how many people apply to each org, so nobody can work out a true percentage. The proposal, mentor contact and project fit also matter, and can't be seen here.</p></div>
     <div class="card"><h3>Many are selected with none merged</h3><p id="zero"></p></div>
     <div class="card"><h3>Chance an org returns</h3><p id="rets"></p></div>

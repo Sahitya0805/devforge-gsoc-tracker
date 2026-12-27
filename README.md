@@ -1,4 +1,4 @@
-# DevForge GSoC Tracker
+# MergeBoard
 
 A website showing the GitHub accounts linked to the [DevForge](https://github.com/NST-DEVFORGE) club, the Google Summer of Code orgs they contribute to, how they compare with people those orgs selected before, and what to improve.
 
@@ -26,7 +26,7 @@ Once a season, after the previous programme ends, update the years in `scripts/b
 
 ## How the target works
 
-The target is the average number of PRs that people selected by an org had merged there before the proposal deadline, from 2022 to 2026. It counts people with at least one merged PR and caps each person at 100. Orgs with fewer than three such people use the GSoC-wide average. It's a goal, not a probability of selection.
+The target is the average number of PRs that people selected by an org got merged there in the season they applied (1 September to the proposal deadline), from 2022 to 2026. Members are counted over the same months. It counts people with at least one merged PR and caps each person at 100. Orgs with fewer than three such people use the GSoC-wide average. It's a goal, not a probability of selection.
 
 ## Leave someone out
 
