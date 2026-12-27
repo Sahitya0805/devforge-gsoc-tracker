@@ -1,6 +1,7 @@
 """Checks on the scoring rules and on the published data files."""
 import json
 import pathlib
+import re
 import sys
 import unittest
 
@@ -60,6 +61,14 @@ class Data(unittest.TestCase):
         meta = load("meta")
         self.assertEqual(sum(meta["early"]), meta["measuredLatest"])
         self.assertEqual(sum(meta["final"]), meta["measuredLatest"])
+
+
+class Themes(unittest.TestCase):
+    def test_every_theme_has_colours(self):
+        listed = re.findall(r'\["(\w+)", "', (ROOT / "public" / "theme.js").read_text())
+        styled = re.findall(r"^\[data-theme=(\w+)\]\{--ac-400", (ROOT / "public" / "styles.css").read_text(), re.M)
+        self.assertEqual(sorted(listed), sorted(styled))
+        self.assertEqual(len(listed), 13)
 
 
 if __name__ == "__main__":

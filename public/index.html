@@ -14,17 +14,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/styles.css">
+<script src="/theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#members">Skip to members</a>
 <nav aria-label="Main"><div class="wrap">
-  <a class="brand" href="#top"><img src="/icon.svg" alt="" width="40" height="40"><span>MergeBoard</span></a>
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><g fill="none" stroke="#000" stroke-width="2.6"><circle cx="10" cy="8.5" r="2.7"/><circle cx="10" cy="23.5" r="2.7"/><circle cx="22" cy="18" r="2.7"/><path d="M10 11.2v9.6M10 11.5c.5 4 4 6.5 9.3 6.5"/></g></svg><span>MergeBoard</span></a>
   <div class="links"><a href="#members">Members</a><a href="#orgs">Orgs</a><a href="#method">How it works</a></div>
+  <div id="theme"><button id="tb" aria-label="Change colour theme" aria-expanded="false" aria-controls="tm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 4-4 4h-2.5a2 2 0 0 0-1.5 3.3c.9 1.100.2 2.700-2 2.700Z"/><circle cx="7.500" cy="11.500" r=".8" fill="currentColor"/><circle cx="11" cy="7.200" r=".8" fill="currentColor"/><circle cx="16" cy="8.500" r=".8" fill="currentColor"/></svg></button><div id="tm" role="radiogroup" aria-label="Colour theme" hidden></div></div>
   <a class="pill" href="https://devforge.club">Club site</a>
 </div></nav>
 <main id="top">
 <header class="wrap hero">
-  <h1>MergeBoard</h1>
+  <h1>Merge<b>Board</b></h1>
   <p class="lead">DevForge members, the Google Summer of Code orgs they contribute to, and how they compare with people selected before.</p>
   <div class="stats" id="stats"></div>
 </header>
