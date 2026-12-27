@@ -9,7 +9,7 @@ import statistics as st
 from common import DATA, OUT, norm, write_lines
 
 CAP = 100          # one veteran with 400 merged PRs must not set the target for everyone
-MIN_PEOPLE = 3     # below this, an org uses the average across all of GSoC
+MIN_PEOPLE = 3     # fewer people with merged PRs than this is too few for an average
 RANK = {"strong": 4, "track": 3, "building": 2, "open": 1, "none": 0}
 TAGS = {"Python": ["python"], "TypeScript": ["typescript", "javascript", "react", "node.js"], "JavaScript": ["javascript", "react", "node.js"],
         "Java": ["java"], "C++": ["c++", "c/c++"], "C": ["c", "c/c++"], "Rust": ["rust"], "Go": ["go", "golang"],
@@ -20,6 +20,12 @@ TAGS = {"Python": ["python"], "TypeScript": ["typescript", "javascript", "react"
 def target_of(counts):
     """Average merged PRs among selected people who had any, rounded up. Needs a non-empty list."""
     return math.ceil(st.mean(min(c, CAP) for c in counts if c))
+
+
+def basis_of(last_year, every_year):
+    """Which people set an org's target: last year's, else every year's, else everyone in GSoC last year."""
+    enough = lambda counts: sum(c > 0 for c in counts) >= MIN_PEOPLE
+    return "last" if enough(last_year) else "all" if enough(every_year) else "gsoc"
 
 
 def range_start(counts):
@@ -73,12 +79,13 @@ def load_orgs():
     gsoc = json.loads((DATA / "gsoc.json").read_text())
     owners = json.loads((DATA / "owners.json").read_text())
     names = {int(y): set(v) for y, v in gsoc["names"].items()}
-    counts, dates = collections.defaultdict(list), []
+    counts, latest, dates = collections.defaultdict(list), collections.defaultdict(list), []
     for year in gsoc["years"]:
         for slug, rows in json.loads((DATA / "benchmark" / f"{year}.json").read_text())["orgs"].items():
             counts[slug] += [len(r) if isinstance(r, list) else r for r in rows]
             if year == gsoc["year"]:
                 dates += rows
+                latest[slug] = [len(r) for r in rows]
     overall = [c for v in counts.values() for c in v]
 
     def streak(name, last):
@@ -95,10 +102,11 @@ def load_orgs():
     back = {k: round(100 * a / b) for k, (a, b) in came.items()}
     orgs = {}
     for o in gsoc["orgs"]:
-        v = sorted(counts[o["slug"]])
-        own = sum(c > 0 for c in v) >= MIN_PEOPLE
-        base, k = (v if own else overall), streak(norm(o["name"]), gsoc["year"])
-        orgs[o["slug"]] = {**o, "vals": v, "own": own, "target": target_of(base), "low": range_start(base), "streak": k, "back": back[k]}
+        slug = o["slug"]
+        basis = basis_of(latest[slug], counts[slug])
+        v = sorted(latest[slug] if basis == "last" else counts[slug])
+        base, k = ([len(d) for d in dates] if basis == "gsoc" else v), streak(norm(o["name"]), gsoc["year"])
+        orgs[o["slug"]] = {**o, "vals": v, "own": basis != "gsoc", "basis": basis, "target": target_of(base), "low": range_start(base), "streak": k, "back": back[k]}
     return gsoc, orgs, {x: s for s, l in owners.items() for x in l}, overall, dates, back
 
 
@@ -147,10 +155,10 @@ def main(now=None):
     early = [sum(d <= then.isoformat() for d in ds) for ds in dates]
     meta = {"updated": now.strftime("%Y-%m-%dT%H:%MZ"), "then": then.isoformat(), "year": gsoc["year"], "years": gsoc["years"], "listed": gsoc["listed"],
             "early": groups(early), "final": groups([len(d) for d in dates]), "measuredLatest": len(dates), "measured": len(overall),
-            "active": sum(c > 0 for c in overall), "target": target_of(overall), "back": back, "timeline": gsoc["timeline"],
+            "active": sum(c > 0 for c in overall), "target": target_of([len(d) for d in dates]), "back": back, "timeline": gsoc["timeline"],
             "missing": [m for m in raw["missing"] if m["login"].lower() not in aliases]}
     OUT.mkdir(parents=True, exist_ok=True)
-    keep = ("slug", "name", "tech", "cat", "ideas", "guide", "ai", "projects", "vals", "own", "target", "low", "streak", "back")
+    keep = ("slug", "name", "tech", "cat", "ideas", "guide", "ai", "projects", "vals", "own", "basis", "target", "low", "streak", "back")
     write_lines(OUT / "members.json", members)
     write_lines(OUT / "orgs.json", [{k: o[k] for k in keep} for o in orgs.values()])
     (OUT / "meta.json").write_text(json.dumps(meta, indent=1) + "\n")

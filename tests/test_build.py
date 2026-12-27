@@ -19,6 +19,9 @@ class Rules(unittest.TestCase):
     def test_target_caps_outliers(self):
         self.assertEqual(build.target_of([1, 419]), 51)
 
+    def test_target_uses_last_year_when_it_can(self):
+        self.assertEqual([build.basis_of([0, 1, 2, 3], [9] * 9), build.basis_of([0, 1, 2], [9] * 9), build.basis_of([4], [4, 5])], ["last", "all", "gsoc"])
+
     def test_bands(self):
         org = {"target": 8, "low": 3, "own": True}
         self.assertEqual([build.band_of(m, o, org) for m, o in ((8, 0), (3, 0), (1, 0), (0, 2), (0, 0))],
@@ -56,6 +59,13 @@ class Data(unittest.TestCase):
     def test_season_never_exceeds_total(self):
         for m in load("members"):
             self.assertTrue(all(r["m"] <= r["all"] for r in m["orgs"]), m["l"])
+
+    def test_targets_match_last_years_file(self):
+        rows = json.loads((ROOT / "data" / "benchmark" / f"{load('meta')['year']}.json").read_text())["orgs"]
+        last = [o for o in load("orgs") if o["basis"] == "last"]
+        self.assertGreater(len(last), 50)
+        for o in last:
+            self.assertEqual(o["target"], build.target_of([len(r) for r in rows[o["slug"]]]), o["slug"])
 
     def test_histograms_add_up(self):
         meta = load("meta")
