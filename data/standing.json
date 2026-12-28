@@ -58,56 +58,56 @@
 "AOSSIE-Org/OpenVerifiableLLM": {
 "club": {
 "vinay34744": [
-25,
-25,
+26,
+26,
 1,
 1,
 [
-15,
+16,
 "udbhav968-creator",
 2,
 2
 ],
 [
-39,
+40,
 "Abuzaid-01",
 0,
 0
 ]
 ]
 },
-"people": 59,
+"people": 60,
 "since": "2026-09-01",
 "top": [
 [
 1,
+"RounakKumarAgarwal",
+32,
+31
+],
+[
+2,
 "Muneerali199",
 29,
 6
 ],
 [
-2,
+3,
 "MPoojaSiyag",
 23,
 23
 ],
 [
-3,
+4,
 "tarunagnihotri534",
 20,
 20
 ],
 [
-4,
+5,
 "AdityasagarR123",
 13,
 13
-],
-[
-5,
-"panshularora",
-11,
-11
 ]
 ]
 },
@@ -188,7 +188,7 @@
 ]
 ]
 },
-"people": 325,
+"people": 327,
 "since": "2026-09-01",
 "top": [
 [
@@ -250,8 +250,8 @@
 [
 1,
 "x15sr71",
-46,
-11
+49,
+14
 ],
 [
 2,
@@ -268,8 +268,8 @@
 [
 4,
 "kaihere14",
-14,
-13
+17,
+16
 ],
 [
 5,
@@ -297,28 +297,28 @@ null
 "ML4SCI/DeepLense-AI-Scientist": {
 "club": {
 "cyberhet": [
-52,
-52,
-2,
-2,
-[
-43,
-"simply-anhadh",
+46,
+46,
 3,
-3
+3,
+[
+33,
+"WiseShrestha",
+4,
+4
 ],
 [
-52,
-"FANGxPC",
-2,
-2
+46,
+"gargi11garad",
+3,
+3
 ]
 ],
 "thatkj": [
 11,
 11,
-8,
-8,
+9,
+9,
 [
 9,
 "shlokgour",
@@ -326,19 +326,19 @@ null
 10
 ],
 [
-11,
-"YuvrajVerma09arch",
+12,
+"Adityasingh9369",
 8,
 8
 ]
 ],
 "yashvi2007-cse": [
-123,
-123,
+128,
+128,
 0,
 0,
 [
-72,
+77,
 "yarrbakr",
 1,
 1
@@ -346,36 +346,36 @@ null
 null
 ]
 },
-"people": 152,
+"people": 154,
 "since": "2026-09-01",
 "top": [
 [
 1,
 "DRJ-YDV",
-15,
-15
+16,
+16
 ],
 [
 2,
 "ADITYA-CODE-SOURCE",
-14,
-14
+15,
+15
 ],
 [
-2,
+3,
 "Rajratna-D",
 14,
 14
 ],
 [
-4,
-"JitinSaxenaa",
-13,
-13
+3,
+"upendra512",
+14,
+14
 ],
 [
-4,
-"upendra512",
+5,
+"JitinSaxenaa",
 13,
 13
 ]
@@ -402,7 +402,7 @@ null
 ]
 ]
 },
-"people": 123,
+"people": 124,
 "since": "2026-09-01",
 "top": [
 [
@@ -496,8 +496,8 @@ null
 "OWASP/CheatSheetSeries": {
 "club": {
 "sujanyd": [
-115,
-115,
+116,
+116,
 0,
 0,
 [
@@ -507,7 +507,7 @@ null
 1
 ],
 [
-115,
+116,
 "tanmay-madan",
 0,
 0
@@ -588,7 +588,7 @@ null
 ]
 ]
 },
-"people": 110,
+"people": 111,
 "since": "2026-09-01",
 "top": [
 [
@@ -674,8 +674,8 @@ null
 [
 5,
 "atul-upadhyay-7",
-9,
-9
+10,
+10
 ]
 ]
 },
@@ -683,24 +683,24 @@ null
 "club": {
 "anshgandhi68-sys": [
 17,
-16,
-4,
-4,
-[
-16,
-"jeffrey-theog06",
+17,
 5,
-4
+5,
+[
+14,
+"vedantvijay",
+6,
+6
 ],
 [
 17,
-"CODER7657",
-4,
+"jeffrey-theog06",
+5,
 4
 ]
 ]
 },
-"people": 45,
+"people": 49,
 "since": "2026-09-01",
 "top": [
 [
@@ -818,8 +818,8 @@ null
 [
 1,
 "Somesh-coding",
-10,
-10
+12,
+12
 ],
 [
 2,
@@ -918,7 +918,7 @@ null
 ]
 ]
 },
-"people": 47,
+"people": 48,
 "since": "2026-09-01",
 "top": [
 [
@@ -1012,44 +1012,44 @@ null
 "apache/airflow": {
 "club": {
 "anushkag6393": [
-239,
-223,
+238,
+222,
 0,
 0,
 [
-172,
+173,
 "Tarantula471",
 1,
 0
 ],
 [
-239,
+238,
 "aoelvp94",
 0,
 0
 ]
 ],
 "goyaladitay11": [
-239,
-223,
+238,
+222,
 0,
 0,
 [
-172,
+173,
 "Tarantula471",
 1,
 0
 ],
 [
-239,
+238,
 "grooverdan",
 0,
 0
 ]
 ]
 },
-"people": 420,
-"since": "2026-11-25",
+"people": 421,
+"since": "2026-11-26",
 "top": [
 [
 1,
@@ -1086,25 +1086,25 @@ null
 "apache/iotdb": {
 "club": {
 "samyak-jain-dev": [
-31,
-25,
+33,
+27,
 2,
 2,
 [
-24,
+26,
 "SamM755",
 4,
 2
 ],
 [
-31,
+33,
 "yumingjs",
 2,
 2
 ]
 ]
 },
-"people": 51,
+"people": 54,
 "since": "2026-09-01",
 "top": [
 [
@@ -1133,17 +1133,17 @@ null
 ],
 [
 5,
-"clayburn",
-98,
-10
+"dragonknightk",
+104,
+104
 ]
 ]
 },
 "apache/superset": {
 "club": {
 "sharmavikas18": [
-98,
-95,
+99,
+96,
 1,
 1,
 [
@@ -1153,15 +1153,15 @@ null
 1
 ],
 [
-98,
+99,
 "sohil-chhabra",
 1,
 1
 ]
 ]
 },
-"people": 201,
-"since": "2026-11-11",
+"people": 202,
+"since": "2026-11-13",
 "top": [
 [
 1,
@@ -1190,8 +1190,8 @@ null
 [
 5,
 "ShivamSharma43",
-93,
-93
+94,
+94
 ]
 ]
 },
@@ -1216,7 +1216,7 @@ null
 ]
 ]
 },
-"people": 168,
+"people": 169,
 "since": "2026-09-01",
 "top": [
 [
@@ -1308,7 +1308,7 @@ null
 ]
 ]
 },
-"people": 230,
+"people": 233,
 "since": "2026-09-01",
 "top": [
 [
@@ -1320,14 +1320,14 @@ null
 [
 2,
 "Ashutosh-Panda2004",
-157,
-157
+159,
+159
 ],
 [
 3,
 "Carbon14-48",
-107,
-15
+108,
+16
 ],
 [
 4,
@@ -1456,7 +1456,7 @@ null
 ]
 ]
 },
-"people": 307,
+"people": 315,
 "since": "2026-09-01",
 "top": [
 [
@@ -1530,7 +1530,7 @@ null
 ]
 ]
 },
-"people": 105,
+"people": 107,
 "since": "2026-09-01",
 "top": [
 [
@@ -1586,7 +1586,7 @@ null
 ]
 ]
 },
-"people": 16,
+"people": 17,
 "since": "2026-09-01",
 "top": [
 [
@@ -1678,7 +1678,7 @@ null
 ]
 ]
 },
-"people": 124,
+"people": 125,
 "since": "2026-10-07",
 "top": [
 [
@@ -1808,7 +1808,7 @@ null
 ]
 ]
 },
-"people": 93,
+"people": 97,
 "since": "2026-09-01",
 "top": [
 [
@@ -2104,7 +2104,7 @@ null
 ]
 ]
 },
-"people": 383,
+"people": 385,
 "since": "2026-09-01",
 "top": [
 [
@@ -2360,26 +2360,26 @@ null
 "kubernetes/website": {
 "club": {
 "pranavchoudhary-tech": [
-190,
+185,
 163,
 1,
 1,
 [
-158,
+154,
 "hongshaoyang",
 2,
 0
 ],
 [
-190,
+185,
 "rasidi3112",
 1,
 1
 ]
 ]
 },
-"people": 367,
-"since": "2026-09-01",
+"people": 364,
+"since": "2026-09-03",
 "top": [
 [
 1,
@@ -2434,7 +2434,7 @@ null
 ]
 ]
 },
-"people": 83,
+"people": 84,
 "since": "2026-09-01",
 "top": [
 [
@@ -2528,38 +2528,38 @@ null
 "llvm/llvm-project": {
 "club": {
 "saksham1319": [
-364,
-348,
+361,
+344,
 0,
 0,
 [
-319,
+315,
 "sscalpone",
 1,
 0
 ],
 [
-364,
+361,
 "shichen521",
 0,
 0
 ]
 ]
 },
-"people": 520,
+"people": 518,
 "since": "2026-12-18",
 "top": [
 [
 1,
 "kazutakahirata",
-2983,
-273
+2984,
+274
 ],
 [
 2,
 "fhahn",
-1535,
-511
+1538,
+514
 ],
 [
 3,
@@ -2664,8 +2664,8 @@ null
 [
 1,
 "AshNicolus",
-115,
-100
+117,
+102
 ],
 [
 2,
@@ -2686,54 +2686,54 @@ null
 38
 ],
 [
-5,
-"RITVIKKAMASETTY",
-35,
-35
+4,
+"HarshDubey23",
+38,
+38
 ]
 ]
 },
 "meshery/meshery": {
 "club": {
 "geetxnshgoyal": [
-298,
 294,
+291,
 0,
 0,
 [
-188,
+191,
 "rid325",
 1,
 0
 ],
 [
-298,
+294,
 "goul4rt",
 0,
 0
 ]
 ],
 "pranavchoudhary-tech": [
-188,
-185,
+191,
+187,
 1,
 1,
 [
-145,
-"vasakb",
+149,
+"Myself-Praveen",
 2,
-2
+1
 ],
 [
-188,
+191,
 "pranavkumar25gt-creator",
 1,
 1
 ]
 ]
 },
-"people": 434,
-"since": "2026-11-18",
+"people": 432,
+"since": "2026-11-20",
 "top": [
 [
 1,
@@ -2756,8 +2756,8 @@ null
 [
 4,
 "tanishgodbole",
-56,
-56
+57,
+57
 ],
 [
 5,
@@ -2856,8 +2856,8 @@ null
 [
 2,
 "yamantaka-singh",
-16,
-16
+19,
+19
 ],
 [
 3,
@@ -2873,9 +2873,9 @@ null
 ],
 [
 4,
-"Gopal7387",
+"Yuvraj-Singh-Negi",
 7,
-3
+7
 ]
 ]
 },
@@ -2887,7 +2887,7 @@ null
 0,
 0,
 [
-42,
+43,
 "42Questions",
 1,
 0
@@ -3158,7 +3158,7 @@ null
 ]
 ]
 },
-"people": 18,
+"people": 19,
 "since": "2026-09-01",
 "top": [
 [
@@ -3380,7 +3380,7 @@ null
 ]
 ]
 },
-"people": 64,
+"people": 65,
 "since": "2026-09-01",
 "top": [
 [
@@ -3492,8 +3492,8 @@ null
 "openvinotoolkit/openvino": {
 "club": {
 "cyberhet": [
-201,
-186,
+202,
+187,
 0,
 0,
 [
@@ -3503,7 +3503,7 @@ null
 0
 ],
 [
-201,
+202,
 "DanyPM",
 0,
 0
@@ -3862,26 +3862,26 @@ null
 "python/cpython": {
 "club": {
 "pranavchoudhary-tech": [
-43,
-52,
+42,
+51,
 7,
 2,
 [
-42,
+41,
 "dpdani",
 8,
 1
 ],
 [
-43,
+42,
 "romuald",
 7,
 2
 ]
 ]
 },
-"people": 393,
-"since": "2026-11-16",
+"people": 388,
+"since": "2026-11-17",
 "top": [
 [
 1,
@@ -3992,7 +3992,7 @@ null
 ]
 ]
 },
-"people": 117,
+"people": 118,
 "since": "2026-09-01",
 "top": [
 [
@@ -4069,18 +4069,18 @@ null
 "rust-lang/rust": {
 "club": {
 "cyberhet": [
-235,
-206,
+236,
+205,
 0,
 0,
 [
-189,
+190,
 "vini-fda",
 1,
 0
 ],
 [
-235,
+236,
 "danhalpe",
 0,
 0
@@ -4143,7 +4143,7 @@ null
 ]
 ]
 },
-"people": 199,
+"people": 200,
 "since": "2026-09-01",
 "top": [
 [
@@ -4329,7 +4329,7 @@ null
 ]
 ]
 },
-"people": 407,
+"people": 413,
 "since": "2026-09-01",
 "top": [
 [
@@ -4390,7 +4390,7 @@ null
 1,
 1,
 [
-49,
+50,
 "Ashutosh-1304",
 2,
 0
@@ -4403,7 +4403,7 @@ null
 ]
 ]
 },
-"people": 141,
+"people": 143,
 "since": "2026-10-02",
 "top": [
 [
@@ -4448,8 +4448,8 @@ null
 [
 35,
 "vedant21-oss",
-23,
-23
+24,
+24
 ],
 [
 38,
@@ -4459,80 +4459,80 @@ null
 ]
 ],
 "prithvi-gif": [
-100,
-97,
+101,
+98,
 3,
 3,
 [
-90,
+91,
 "WKr1shna",
 4,
 4
 ],
 [
-100,
+101,
 "SamsDevForge",
 3,
 3
 ]
 ],
 "samyak-jain-dev": [
-100,
-97,
+101,
+98,
 3,
 3,
 [
-90,
+91,
 "WKr1shna",
 4,
 4
 ],
 [
-100,
+101,
 "shantanukumar22",
 3,
 3
 ]
 ],
 "suspiciouschip": [
-70,
-61,
+71,
+62,
 7,
 7,
 [
-66,
+67,
 "prx-my",
 8,
 7
 ],
 [
-70,
+71,
 "akkki007",
 7,
 6
 ]
 ],
 "thadidaniel-ctrl": [
-114,
-112,
+115,
+113,
 2,
 2,
 [
-100,
+101,
 "vincentKiee",
 3,
 3
 ],
 [
-114,
+115,
 "tushaar-05",
 2,
 2
 ]
 ]
 },
-"people": 270,
-"since": "2026-09-21",
+"people": 274,
+"since": "2026-09-22",
 "top": [
 [
 1,
@@ -4667,7 +4667,7 @@ null
 ]
 ]
 },
-"people": 376,
+"people": 380,
 "since": "2026-09-01",
 "top": [
 [
@@ -4779,7 +4779,7 @@ null
 ]
 ]
 },
-"people": 46,
+"people": 47,
 "since": "2026-09-01",
 "top": [
 [
