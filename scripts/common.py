@@ -53,7 +53,8 @@ def graphql(query, tries=5, partial=False, **variables):
     raise RuntimeError("GraphQL failed: " + last)
 
 
-def write_lines(path, rows):
-    """Write a JSON array with one record per line, so diffs stay readable."""
-    body = ",\n".join(json.dumps(r, ensure_ascii=False, sort_keys=True) for r in rows)
-    path.write_text("[\n" + body + "\n]\n", encoding="utf-8")
+def write_site(path, parts):
+    """Write one JSON object. Lists go one record per line, so diffs stay readable."""
+    dump = lambda x: json.dumps(x, ensure_ascii=False, sort_keys=True)
+    body = lambda v: "[\n" + ",\n".join(map(dump, v)) + "\n]" if isinstance(v, list) else dump(v)
+    path.write_text("{" + ",\n".join(f"{dump(k)}: {body(v)}" for k, v in parts.items()) + "}\n", encoding="utf-8")

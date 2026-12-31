@@ -2,7 +2,7 @@ name: Refresh data
 
 on:
   schedule:
-    - cron: "30 1 * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,5 +28,5 @@ jobs:
         run: |
           git config user.name "$(git log -1 --format=%an)"
           git config user.email "$(git log -1 --format=%ae)"
-          git add public/data data/known.json data/history.json data/standing.json
+          git add public/data data/known.json data/history.json data/standing.json data/landed.json data/hidden.json
           git diff --cached --quiet || (git commit -m "Refresh member data" && git push)

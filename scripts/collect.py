@@ -5,6 +5,7 @@ import json
 import re
 
 from common import CLUB_ORG, DATA, IGNORED, MAIN_REPO, gh, graphql
+from hidden import fill
 from landed import mark
 
 ROSTERS = ["members", "first-year-roster", "gssoc-members", "council", "students"]
@@ -55,6 +56,11 @@ def page_of(login, cursor):
     return graphql(PROFILE.replace("SIZE", "50"), partial=True, l=login, c=cursor)["user"]
 
 
+def shape(p):
+    return {"state": p["state"], "created": p["createdAt"], "merged": p["mergedAt"], "title": p["title"], "url": p["url"],
+            "size": p["additions"] + p["deletions"], "owner": p["repository"]["owner"]["login"].lower()}
+
+
 def fetch(login):
     user, prs, cursor = None, [], None
     while True:
@@ -72,9 +78,7 @@ def fetch(login):
         "login": user["login"], "name": user["name"], "avatar": user["avatarUrl"], "created": user["createdAt"],
         "location": user["location"], "followers": user["followers"]["totalCount"],
         "repos": user["repositories"]["totalCount"], "langs": [l for l, _ in langs.most_common(3)],
-        "prs": [{"state": p["state"], "created": p["createdAt"], "merged": p["mergedAt"], "title": p["title"], "url": p["url"],
-                 "size": p["additions"] + p["deletions"], "owner": p["repository"]["owner"]["login"].lower()}
-                for p in prs if not p["repository"]["isPrivate"]],
+        "prs": [shape(p) for p in prs if not p["repository"]["isPrivate"]],
     }
 
 
@@ -101,6 +105,7 @@ def main():
             people[user["login"].lower()] = user
     if len(people) < 100:
         raise SystemExit(f"Only {len(people)} accounts loaded; refusing to replace good data")
+    fill(people, shape)
     mark(people, {o for owners in json.loads((DATA / "owners.json").read_text()).values() for o in owners})
     known.write_text(json.dumps({k: {**v, "src": sorted(v["src"])} for k, v in sorted(found.items())}, ensure_ascii=False, indent=1) + "\n")
     (DATA / "cache").mkdir(exist_ok=True)

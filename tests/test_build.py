@@ -8,8 +8,9 @@ import unittest
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import build  # noqa: E402
+import standing  # noqa: E402
 
-load = lambda n: json.loads((ROOT / "public" / "data" / f"{n}.json").read_text())
+load = json.loads((ROOT / "public" / "data" / "site.json").read_text()).__getitem__
 
 
 class Rules(unittest.TestCase):
@@ -82,15 +83,21 @@ class Data(unittest.TestCase):
             self.assertTrue(o["took"] and o["span"][0] <= o["exp"] <= o["span"][1], o["slug"])
 
     def test_standings_make_sense(self):
-        ranks, placed, same = load("standing"), 0, 0
+        ranks, placed = load("standing"), 0
         for m in load("members"):
             for r in m["orgs"]:
                 if "at" in r:
                     placed += 1
                     self.assertTrue(1 <= r["at"]["rank"] <= ranks[r["at"]["repo"]]["people"], m["l"])
-                    same += (r["at"]["all"], r["at"]["m"]) == (r["all"], r["m"])
+                    self.assertEqual((r["at"]["all"], r["at"]["m"]), (r["all"], r["m"]), m["l"])
         self.assertGreater(placed, 50)
-        self.assertGreater(same, 0.9 * placed)   # a repo that failed to load keeps yesterday's ranking
+
+    def test_ranking_uses_newest_member_count(self):
+        saved = {"since": "2026-09-01", "rows": [["a", 9, 1], ["Me", 2, 0], ["", 5, 5], ["b", 3, 0]]}
+        t = standing.table(saved, {"me": ["Me", 5, 2]})
+        self.assertEqual(t["people"], 4)
+        self.assertEqual(t["club"]["me"], [2, 2, 5, 2, [1, "a", 9, 1], [4, "b", 3, 0]])
+        self.assertEqual(t["top"], [[1, "a", 9, 1], [2, "Me", 5, 2], [4, "b", 3, 0]])
 
     def test_histograms_add_up(self):
         meta = load("meta")

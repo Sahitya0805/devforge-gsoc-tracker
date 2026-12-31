@@ -1,9 +1,12 @@
 """Find PRs that GitHub shows as closed although a maintainer landed the code by hand."""
 import collections
 import concurrent.futures as cf
+import datetime as dt
 import json
 
-from common import gh
+from common import DATA, gh
+
+FILE = DATA / "landed.json"   # {pull request url: [landing date or null, day checked]}
 
 
 def landed(login, repo, prs):
@@ -28,18 +31,23 @@ def landed(login, repo, prs):
 
 
 def mark(people, owners):
-    """Turn hand-landed PRs into merged ones, in place."""
-    jobs = collections.defaultdict(list)
+    """Turn hand-landed PRs into merged ones, in place. A PR is looked up at most once a day, and never again once it is found."""
+    memory, today = json.loads(FILE.read_text()) if FILE.exists() else {}, dt.datetime.now(dt.timezone.utc).date().isoformat()
+    closed, jobs = [], collections.defaultdict(list)
     for key, user in people.items():
         for p in user["prs"]:
             if p["state"] == "CLOSED" and p["owner"] in owners and p["owner"] != key:
-                jobs[user["login"], "/".join(p["url"].split("/")[3:5])].append(p)
-    count = 0
+                closed.append(p)
+                date, checked = memory.get(p["url"], [None, ""])
+                if not date and checked != today:
+                    jobs[user["login"], "/".join(p["url"].split("/")[3:5])].append(p)
     with cf.ThreadPoolExecutor(4) as pool:
         for prs, dates in zip(jobs.values(), pool.map(lambda j: landed(*j[0], j[1]), jobs.items())):
-            for p in prs:
-                if p["url"] in dates:
-                    p["state"], p["merged"], p["hand"] = "MERGED", dates[p["url"]], True
-                    count += 1
-                    print("landed by hand:", p["url"])
-    print(sum(map(len, jobs.values())), "closed PRs checked,", count, "landed by hand")
+            memory.update({p["url"]: [dates.get(p["url"]), today] for p in prs})
+    memory = {p["url"]: memory[p["url"]] for p in closed}
+    for p in closed:
+        if memory[p["url"]][0]:
+            p["state"], p["merged"], p["hand"] = "MERGED", memory[p["url"]][0], True
+            print("landed by hand:", p["url"])
+    FILE.write_text(json.dumps(memory, indent=0, sort_keys=True) + "\n")
+    print(len(closed), "closed PRs,", sum(map(len, jobs.values())), "checked now")

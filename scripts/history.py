@@ -1,5 +1,6 @@
-"""Project history per org from gsocorganizations.dev, and an estimate for the coming year. Runs daily,
-so an org is marked confirmed as soon as that site lists it for the new year."""
+"""Project history per org from gsocorganizations.dev, and an estimate for the coming year. Asks that
+site once a day, so an org is marked confirmed as soon as that site lists it for the new year."""
+import datetime as dt
 import json
 import re
 import statistics as st
@@ -47,6 +48,9 @@ def past_errors(histories, years):
 
 
 def main():
+    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    if (DATA / "history.json").exists() and json.loads((DATA / "history.json").read_text()).get("checked") == today:
+        return print("already checked today")
     gsoc = json.loads((DATA / "gsoc.json").read_text())
     latest, coming = gsoc["year"], gsoc["year"] + 1
     listed = {key(o["name"]): {int(y): v["num_projects"] for y, v in o["years"].items()} for o in json.loads(fetch(API))}
@@ -66,7 +70,7 @@ def main():
     errors = past_errors(list(listed.values()), range(latest - 4, latest + 1))
     totals = {y: sum(h.get(y, 0) for h in listed.values()) for y in range(2016, latest + 1)}
     totals.update(zip(gsoc["years"], gsoc["listed"]))
-    (DATA / "history.json").write_text(json.dumps({"coming": coming, "announced": announced, "errors": errors, "totals": totals, "orgs": out}, indent=0, sort_keys=True) + "\n")
+    (DATA / "history.json").write_text(json.dumps({"checked": today, "coming": coming, "announced": announced, "errors": errors, "totals": totals, "orgs": out}, indent=0, sort_keys=True) + "\n")
     print(len(out), "orgs with history,", "no match:", missing, "| no page:", [s for s, o in out.items() if not o["page"]], "| errors", errors, "| totals", totals)
 
 

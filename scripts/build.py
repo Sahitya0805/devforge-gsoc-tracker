@@ -1,4 +1,4 @@
-"""Turn collected data into the small JSON files the site loads. No network access."""
+"""Turn collected data into the one JSON file the site loads. No network access."""
 import collections
 import datetime as dt
 import hashlib
@@ -6,9 +6,9 @@ import json
 import math
 import statistics as st
 
-from common import DATA, OUT, norm, write_lines
+from common import DATA, OUT, norm, write_site
 from history import estimate, size
-from standing import main_repos
+from standing import club_counts, main_repos, table
 
 CAP = 100          # one veteran with 400 merged PRs must not set the target for everyone
 MIN_PEOPLE = 3     # fewer people with merged PRs than this is too few for an average
@@ -138,14 +138,16 @@ def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     gsoc, orgs, by_owner, overall, dates, back = load_orgs()
     past = json.loads((DATA / "history.json").read_text())
-    standing = json.loads((DATA / "standing.json").read_text())
-    repos = main_repos(raw["people"], json.loads((DATA / "owners.json").read_text()))
+    owners = json.loads((DATA / "owners.json").read_text())
+    repos = main_repos(raw["people"], owners)
     for slug, o in orgs.items():
         h = past["orgs"][slug]
         o.update(outlook(list(h["years"].values()), past["errors"]), took=len(h["years"]), first=min(h["years"], default=None), page=h["page"], next=h["next"],
                  hist=[h["years"].get(str(y)) for y in range(2016, gsoc["year"] + 1)])
     deadline = dt.date.fromisoformat(gsoc["timeline"]["proposal_deadline"])
     season = f"{deadline.year - 1}-09-01"
+    club, saved = club_counts(raw["people"], owners, season)[0], json.loads((DATA / "standing.json").read_text())
+    standing = {repo: table(saved[repo], who) for repo, who in club.items() if repo in saved}
     members = []
     for key, u in raw["people"].items():
         groups, elsewhere = collections.defaultdict(list), 0
@@ -178,17 +180,16 @@ def main(now=None):
                dt.date.fromisoformat(json.loads((DATA / "benchmark" / f"{gsoc['year']}.json").read_text())["deadline"]))
     groups = lambda counts: [sum(a <= c <= b for c in counts) for a, b in ((0, 0), (1, 2), (3, 9), (10, 24), (25, 10**9))]
     early = [sum(d <= then.isoformat() for d in ds) for ds in dates]
-    meta = {"updated": now.strftime("%Y-%m-%dT%H:%MZ"), "then": then.isoformat(), "year": gsoc["year"], "years": gsoc["years"], "listed": gsoc["listed"],
+    meta = {"v": 1, "updated": now.strftime("%Y-%m-%dT%H:%MZ"), "then": then.isoformat(), "year": gsoc["year"], "years": gsoc["years"], "listed": gsoc["listed"],
             "early": groups(early), "final": groups([len(d) for d in dates]), "measuredLatest": len(dates), "measured": len(overall),
             "active": sum(c > 0 for c in overall), "target": target_of([len(d) for d in dates]), "back": back, "timeline": gsoc["timeline"], "season": season, "announced": past["announced"],
             "expected": round(st.mean(gsoc["listed"][-3:]), -1), "average": round(st.mean(past["totals"].values())), "since": int(min(past["totals"])), "totals": list(past["totals"].values()),
             "missing": [m for m in raw["missing"] if m["login"].lower() not in aliases]}
     OUT.mkdir(parents=True, exist_ok=True)
     keep = ("slug", "name", "tech", "cat", "ideas", "guide", "ai", "projects", "vals", "own", "basis", "target", "low", "streak", "back", "avg", "exp", "span", "took", "first", "page", "next", "hist")
-    write_lines(OUT / "members.json", members)
-    (OUT / "standing.json").write_text(json.dumps({r: {k: s[k] for k in ("since", "people", "top")} for r, s in standing.items()}, sort_keys=True) + "\n")
-    write_lines(OUT / "orgs.json", [{k: o[k] for k in keep} for o in orgs.values()])
-    (OUT / "meta.json").write_text(json.dumps(meta, indent=1) + "\n")
+    # One file, so the page can never mix members from one update with rankings from another.
+    write_site(OUT / "site.json", {"meta": meta, "standing": {r: {k: t[k] for k in ("since", "people", "top")} for r, t in standing.items()},
+                                   "orgs": [{k: o[k] for k in keep} for o in orgs.values()], "members": members})
     print(len(members), "members,", len(orgs), "orgs,", dict(collections.Counter(u["orgs"][0]["band"] if u["orgs"] else "no org" for u in members)))
 
 

@@ -17,14 +17,20 @@ This needs Python 3.11+ and the [GitHub CLI](https://cli.github.com), signed in.
 ```bash
 python3 scripts/collect.py   # find accounts and fetch their public PRs
 python3 scripts/history.py   # projects per year from gsocorganizations.dev
-python3 scripts/standing.py  # rank members in their orgs, takes a few minutes
+python3 scripts/standing.py  # count people in the 14 repos counted longest ago, or --all
 python3 scripts/build.py     # write public/data
 python3 -m unittest discover -s tests
 ```
 
-A GitHub Action runs the same steps every day.
+## How the site stays up to date
 
-Once a season, after the previous programme ends, update the years in `scripts/benchmark.py` and run it with `orgs`, then once per year (`2022`, `2023`, and so on).
+A GitHub Action runs these steps about every 30 minutes and commits the result to `public/data/site.json`. The site reads that file straight from this repo, so new data needs no deploy, and pages left open pick it up too. If the repo can't be reached, the site uses the copy from its last deploy.
+
+Every run fetches all PRs of all members. Other people in the rankings are counted in rotation, a few repos per run, so their numbers can be several hours old. Only changes to the page itself need a deploy: `npx vercel deploy --prod`.
+
+## Once a season
+
+After the previous programme ends, update the years in `scripts/benchmark.py` and run it with `orgs`, then once per year (`2022`, `2023`, and so on).
 
 ## How the target works
 

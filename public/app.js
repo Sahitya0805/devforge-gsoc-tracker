@@ -135,14 +135,16 @@ function fill() {
   $("msum").textContent = "Found through the club's repos, forks, stars, issues and rosters, so some may not be club members. Select anyone for details and tips.";
   const c = {};
   members.forEach(u => { c[standing(u)] = (c[standing(u)] || 0) + 1; });
-  $("fb").innerHTML = [["", "All"], ...Object.entries(BANDS)].map(([k, l]) => `<button data-b="${k}" aria-pressed="${!k}">${l} ${k ? c[k] || 0 : members.length}</button>`).join("");
-  $("fo").innerHTML += orgs.filter(o => members.some(u => u.orgs.some(r => r.o === o.slug))).sort((a, b) => a.name.localeCompare(b.name)).map(o => `<option value="${esc(o.slug)}">${esc(o.name)}</option>`).join("");
+  $("fb").innerHTML = [["", "All"], ...Object.entries(BANDS)].map(([k, l]) => `<button data-b="${k}" aria-pressed="${k === band}">${l} ${k ? c[k] || 0 : members.length}</button>`).join("");
+  const org = $("fo").value;
+  $("fo").innerHTML = '<option value="">All orgs</option>' + orgs.filter(o => members.some(u => u.orgs.some(r => r.o === o.slug))).sort((a, b) => a.name.localeCompare(b.name)).map(o => `<option value="${esc(o.slug)}">${esc(o.name)}</option>`).join("");
+  $("fo").value = org;
   $("miss").hidden = !meta.missing.length;
   $("miss").innerHTML = `<summary>${plural(meta.missing.length, "listed account")} no longer on GitHub</summary><p class="dim" style="margin-top:12px">Deleted or renamed, so their work can't be loaded.</p><ul>${meta.missing.map(m => `<li>${esc(m.login)}${m.name ? ` (${esc(m.name)})` : ""}</li>`).join("")}</ul>`;
   $("osum").textContent = `All ${orgs.length} orgs from ${meta.year}. ${meta.announced ? `The ${meta.year + 1} list is out, and each card says if the org is on it.` : `The ${meta.year + 1} list is announced on ${day(t.org_announce_public)}, so treat every org as likely, not certain.`}`;
   $("zero").textContent = `Of ${num(meta.measured)} past contributors measured, ${num(meta.measured - meta.active)} had no merged PR we could find in their org that season. The target is a goal to aim for, not a requirement.`;
   $("rets").textContent = `Based on who came back in 2025 and 2026: ${meta.back[3]}% of orgs with three or more years in a row returned, ${meta.back[2]}% with two, and ${meta.back[1]}% with one.`;
-  $("upd").textContent = `Updated ${new Date(meta.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.`;
+  $("upd").textContent = `Checked GitHub on ${new Date(meta.updated).toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit", hour12: true })}, and again about every 30 minutes.`;
 }
 
 $("q").oninput = $("fo").onchange = $("so").onchange = () => { shownM = STEP; drawMembers(); };
@@ -166,11 +168,36 @@ $("dlg").addEventListener("close", () => { if (location.hash.startsWith("#gh-"))
 addEventListener("hashchange", route);
 addEventListener("popstate", route);
 
-Promise.all(["members", "orgs", "meta", "standing"].map(f => fetch(`/data/${f}.json`).then(r => { if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); })))
-  .then(([m, o, x, s]) => {
-    [members, orgs, meta, ranks] = [m, o, x, s];
-    bySlug = Object.fromEntries(orgs.map(g => [g.slug, g]));
-    for (const u of members) for (const r of u.orgs) if (r.all || r.op) (here[r.o] ??= []).push(u);
-    fill(); drawMembers(); drawOrgs(); route();
-  })
-  .catch(err => { console.error(err); $("mt").innerHTML = '<p>The data didn\'t load. Check your connection and reload the page.</p>'; });
+// The newest data is in the repo, refreshed by its GitHub Action. The copy deployed with the site is the backup.
+const SOURCES = ["https://raw.githubusercontent.com/Sahitya0805/devforge-gsoc-tracker/main/public/data/site.json", "/data/site.json"];
+
+async function load(url) {
+  const r = await fetch(url, { cache: "no-cache", signal: AbortSignal.timeout(12000) });
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  const d = await r.json();
+  if (d.meta.v !== 1) throw new Error(`${url}: made for another version of this page`);
+  return d;
+}
+
+function use(d) {
+  ({ members, orgs, meta, standing: ranks } = d);
+  bySlug = Object.fromEntries(orgs.map(g => [g.slug, g]));
+  here = {};
+  for (const u of members) for (const r of u.orgs) if (r.all || r.op) (here[r.o] ??= []).push(u);
+  fill(); drawMembers(); drawOrgs();
+}
+
+// Pages left open pick up new data too, but never while someone is reading a profile.
+let checked = Date.now();
+async function recheck() {
+  if (document.hidden || $("dlg").open || Date.now() - checked < 5 * 60e3) return;
+  checked = Date.now();
+  const d = await load(SOURCES[0]).catch(() => null);
+  if (d && d.meta.updated > meta.updated && !$("dlg").open) use(d);
+}
+
+load(SOURCES[0]).catch(err => { console.warn(err); return load(SOURCES[1]); }).then(d => {
+  use(d); route();
+  setInterval(recheck, 60e3);
+  document.addEventListener("visibilitychange", recheck);
+}).catch(err => { console.error(err); $("mt").innerHTML = '<p>The data didn\'t load. Check your connection and reload the page.</p>'; });
