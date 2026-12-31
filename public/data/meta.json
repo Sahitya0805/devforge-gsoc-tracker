@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T08:33Z",
- "then": "2025-12-30",
+ "updated": "2026-12-31T08:34Z",
+ "then": "2025-12-31",
  "year": 2026,
  "years": [
   2022,
@@ -17,9 +17,9 @@
   1096
  ],
  "early": [
-  551,
-  62,
-  67,
+  548,
+  64,
+  68,
   17,
   13
  ],
@@ -35,9 +35,9 @@
  "active": 1164,
  "target": 11,
  "back": {
-  "3": 87,
   "1": 63,
-  "2": 72
+  "2": 72,
+  "3": 87
  },
  "timeline": {
   "prog_announce": "2026-12-09",
@@ -82,6 +82,10 @@
   {
    "login": "Aayush-Raj07022008",
    "name": "AAYUSH RAJ"
+  },
+  {
+   "login": "akshaidev",
+   "name": null
   },
   {
    "login": "bhavyarajsinh1510",
