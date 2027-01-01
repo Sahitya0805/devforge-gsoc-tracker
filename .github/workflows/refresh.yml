@@ -2,11 +2,12 @@ name: Refresh data
 
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "17 */4 * * *"  # only a backup that restarts the chain; GitHub runs schedules hours late
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write  # to start the next run
 
 concurrency: refresh
 
@@ -14,6 +15,7 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    environment: refresh  # its 30 minute wait timer spaces the runs, without keeping a machine busy
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -30,3 +32,6 @@ jobs:
           git config user.email "$(git log -1 --format=%ae)"
           git add public/data data/known.json data/history.json data/standing.json data/landed.json data/hidden.json
           git diff --cached --quiet || (git commit -m "Refresh member data" && git push)
+      - name: Start the next run
+        if: ${{ !cancelled() }}
+        run: gh workflow run refresh.yml --ref main

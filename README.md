@@ -24,7 +24,9 @@ python3 -m unittest discover -s tests
 
 ## How the site stays up to date
 
-A GitHub Action runs these steps about every 30 minutes and commits the result to `public/data/site.json`. The site reads that file straight from this repo, so new data needs no deploy, and pages left open pick it up too. If the repo can't be reached, the site uses the copy from its last deploy.
+A GitHub Action runs these steps about every 35 minutes and commits the result to `public/data/site.json`. The site reads that file straight from this repo, so new data needs no deploy, and pages left open pick it up too. If the repo can't be reached, the site uses the copy from its last deploy.
+
+Each run starts the next one, and the 30 minute wait timer of the `refresh` environment (repo Settings, Environments) spaces them. A schedule every 4 hours restarts the chain if it ever breaks. To stop it, disable the workflow in the Actions tab.
 
 Every run fetches all PRs of all members. Other people in the rankings are counted in rotation, a few repos per run, so their numbers can be several hours old. Only changes to the page itself need a deploy: `npx vercel deploy --prod`.
 

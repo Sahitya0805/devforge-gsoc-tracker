@@ -4,16 +4,15 @@ GitHub sometimes flags a real account. Its profile then lists no pull requests, 
 show them. So look in the repos the person forked, was active in, or was found in before."""
 import concurrent.futures as cf
 import json
-import subprocess
 
-from common import DATA, gh, graphql
+from common import DATA, gh, graphql, run_gh
 
 FILE = DATA / "hidden.json"   # {login: [repos with their pull requests]}
 
 
 def is_hidden(login):
     """Search refuses a hidden author with HTTP 422, and answers 0 for someone who has no PRs."""
-    run = subprocess.run(["gh", "api", "-X", "GET", "search/issues", "-f", f"q=is:pr author:{login}", "-f", "per_page=1"], capture_output=True, text=True, timeout=120)
+    run = run_gh(["-X", "GET", "search/issues", "-f", f"q=is:pr author:{login}", "-f", "per_page=1"])
     return "HTTP 422" in run.stderr
 
 

@@ -17,10 +17,18 @@ def norm(text):
     return re.sub(r"\W+", " ", text.lower()).strip()
 
 
+def run_gh(args):
+    """Run gh once. A request that hangs comes back as a failure, so callers retry it."""
+    try:
+        return subprocess.run(["gh", "api", *args], capture_output=True, text=True, timeout=60)
+    except subprocess.TimeoutExpired:
+        return subprocess.CompletedProcess(args, 1, "", "timed out")
+
+
 def gh(args, tries=4):
     """Run gh api and return stdout. Raises when it keeps failing."""
     for attempt in range(tries):
-        run = subprocess.run(["gh", "api", *args], capture_output=True, text=True, timeout=120)
+        run = run_gh(args)
         if run.returncode == 0:
             return run.stdout
         if "HTTP 404" in run.stderr:
@@ -34,13 +42,13 @@ def gh(args, tries=4):
 
 def graphql(query, tries=5, partial=False, **variables):
     """Run a GraphQL query. NOT_FOUND nodes come back as null; other errors are retried."""
-    args = ["gh", "api", "graphql", "-f", "query=" + query]
+    args = ["graphql", "-f", "query=" + query]
     for key, value in variables.items():
         if value is not None:
             args += ["-f", f"{key}={value}"]
     last = ""
     for attempt in range(tries):
-        run = subprocess.run(args, capture_output=True, text=True, timeout=120)
+        run = run_gh(args)
         last = run.stdout[:300] + run.stderr[:300]
         try:
             body = json.loads(run.stdout)

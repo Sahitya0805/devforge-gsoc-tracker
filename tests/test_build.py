@@ -51,7 +51,7 @@ class Data(unittest.TestCase):
         self.assertGreater(len(logins), 100)
 
     def test_nothing_private(self):
-        allowed = {"l", "n", "a", "loc", "j", "f", "r", "lang", "src", "ext", "orgs", "sug", "sel"}
+        allowed = {"l", "n", "a", "loc", "j", "f", "r", "lang", "src", "ext", "extd", "orgs", "sug", "sel"}
         for m in load("members"):
             self.assertEqual(set(m), allowed)
             self.assertNotRegex(m["n"] + m["loc"], r"@\w+\.\w+")
@@ -98,6 +98,15 @@ class Data(unittest.TestCase):
         self.assertEqual(t["people"], 4)
         self.assertEqual(t["club"]["me"], [2, 2, 5, 2, [1, "a", 9, 1], [4, "b", 3, 0]])
         self.assertEqual(t["top"], [[1, "a", 9, 1], [2, "Me", 5, 2], [4, "b", 3, 0]])
+
+    def test_log_holds_every_pull_request(self):
+        season = load("meta")["season"]
+        for m in load("members"):
+            self.assertEqual(len(m["extd"]), m["ext"], m["l"])
+            for r in m["orgs"]:
+                merged = [x[1] for x in r["log"] if x[1]]
+                self.assertEqual((len(merged), sum(d >= season for d in merged), sum(x[2] == "O" for x in r["log"]), len(r["log"])),
+                                 (r["all"], r["m"], r["op"], r["all"] + r["op"] + r["cl"]), m["l"])
 
     def test_histograms_add_up(self):
         meta = load("meta")

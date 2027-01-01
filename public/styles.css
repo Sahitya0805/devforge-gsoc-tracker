@@ -80,3 +80,8 @@ dialog{border:0;border-left:1px solid var(--line);padding:0;margin:0 0 0 auto;wi
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:640px){#years .chart{--h:150px;padding-top:4px}#years .chart b{writing-mode:vertical-rl;transform:translateY(100%);z-index:1;margin:0;padding:8px 0 0;display:flex;align-items:center;font-size:13px}#years .chart .last b{color:#000}}
 .m>.who{flex:none}.m>.who>span:not(.tag){flex:1;min-width:0}.m>.who .tag{flex:none}
+.when{align-items:center;margin-top:0}.when label{color:var(--dim)}.when select{flex:0 1 240px}.when>span{display:flex;align-items:center;gap:10px}.when>span[hidden]{display:none}.when input{flex:1 1 150px;min-width:0;color-scheme:dark}select[hidden]{display:none}
+.n{flex:none;color:var(--dim);font-size:15px}.n b{color:var(--ink)}.act{margin:20px 0 8px;padding:16px 18px;border:1px solid var(--line);border-radius:18px}.act p{margin:0 0 4px}.act details{margin-top:4px}.act li{margin-bottom:8px}.act small{white-space:nowrap}
+@media(max-width:560px){.when select{flex:1 1 150px}.when>span{flex:1 1 100%}.when input{padding-inline:10px}.act{padding-inline:14px}.act input{font-size:14px;padding-inline:7px}.act .when>span{gap:6px}}
+.m>.who>span.rank:not(.tag){flex:none}
+@media(max-width:349px){.act input{font-size:13px;padding-inline:5px}.act input::-webkit-calendar-picker-indicator{margin-left:0;width:12px}}

@@ -24,10 +24,70 @@ const standing = u => u.orgs[0]?.band || "no";
 const tag = b => `<span class="tag ${b}">${BANDS[b]}</span>`;
 const avatar = (u, s) => `<img src="${link(u.a)}" alt="" width="${s}" height="${s}" loading="lazy">`;
 
+// Time period. null means all time, else [first day, last day] as YYYY-MM-DD.
+const PERIODS = [["", "All time"], ["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["season", "Since 1 September"], ["own", "Choose dates"]];
+let period = "", from = "", to = "";
+const iso = ago => new Date(Date.now() - ago * 864e5).toISOString().slice(0, 10);
+function dates() {
+  if (!period) return null;
+  if (period === "season") return [meta.season, iso(0)];
+  if (period !== "own") return [iso(period - 1), iso(0)];
+  return from && to && from > to ? [to, from] : [from || "2000-01-01", to || iso(0)];
+}
+const inside = (d, w) => d && d >= w[0] && d <= w[1];
+const during = (r, w) => ({ merged: r.log.filter(x => inside(x[1], w)), opened: r.log.filter(x => inside(x[0], w)) });
+const range = w => (period === "own" && !from && !to ? "all dates" : w[0] === "2000-01-01" ? `up to ${day(w[1], true)}` : w[0] === w[1] ? day(w[0], true) : `${day(w[0], w[0].slice(0, 4) !== w[1].slice(0, 4))} to ${day(w[1], true)}`);
+const periodOptions = () => PERIODS.map(([k, l]) => `<option value="${k}"${k === period ? " selected" : ""}>${l}</option>`).join("");
+
+// Member cards for one period: what was merged and opened in it, most merged first.
+function drawPeriod(list, slug, w) {
+  const q = $("q").value.trim(), rows = list.map(u => {
+    const orgs = u.orgs.map(r => ({ r, ...during(r, w) })).filter(x => (!slug || x.r.o === slug) && (x.merged.length || x.opened.length))
+      .sort((a, b) => b.merged.length - a.merged.length || b.opened.length - a.opened.length);
+    const ext = slug ? 0 : u.extd.filter(d => inside(d, w)).length, sum = k => orgs.reduce((n, x) => n + x[k].length, 0);
+    return { u, orgs, ext, merged: sum("merged"), opened: sum("opened") };
+  }).sort((a, b) => b.merged - a.merged || b.opened - a.opened || b.ext - a.ext);
+  const active = rows.filter(x => x.merged || x.opened || x.ext), shown = q ? rows : active, total = k => active.reduce((n, x) => n + x[k], 0);
+  $("mt").innerHTML = shown.slice(0, shownM).map(({ u, orgs, ext, merged, opened }) => `<button class="m" data-m="${esc(u.l)}"><span class="who">${avatar(u, 44)}<span><b>${esc(u.n || u.l)}</b><small>${esc(u.l)}</small></span>
+      ${orgs.length ? `<span class="rank"><b>${merged}</b><small>merged</small></span>` : ""}</span>
+      ${orgs.slice(0, 3).map(x => `<span class="in"><span class="top"><span><b>${esc(bySlug[x.r.o].name)}</b><small>${period === "season" && x.r.at?.m ? `${nth(x.r.at.fresh)} of ${num(ranks[x.r.at.repo].people)} since 1 September` : `${x.opened.length} opened`}</small></span><span class="n"><b>${x.merged.length}</b> merged</span></span></span>`).join("")
+        || `<span class="in"><small>${ext ? "No PRs in GSoC orgs in this period" : "No PRs opened or merged in this period"}</small></span>`}
+      ${orgs.length > 3 || ext ? `<span class="foot">${orgs.length > 3 ? `<span>${plural(orgs.length - 3, "more org")}</span>` : ""}${ext ? `<span>${ext} merged outside GSoC orgs</span>` : ""}</span>` : ""}</button>`).join("")
+    || `<p class="dim">Nobody here opened or merged a PR in this period. Choose a longer one.</p>`;
+  $("mc").textContent = `${range(w)[0].toUpperCase()}${range(w).slice(1)}: ${plural(total("merged"), "PR")} merged and ${total("opened")} opened in GSoC orgs. Showing ${Math.min(shownM, shown.length)} of ${plural(shown.length, q ? "account" : "active account")}.`;
+  $("mm").hidden = shown.length <= shownM;
+}
+
+// The period picker and PR list inside a profile.
+function activity(u) {
+  const w = dates() || ["2000-01-01", "9999-12-31"], items = u.orgs.map(r => ({ r, ...during(r, w) })), sum = k => items.reduce((n, x) => n + x[k].length, 0);
+  const ext = u.extd.filter(d => inside(d, w)).length, state = { O: "open", C: "closed" };
+  return `<div class="tools when"><label for="pper">Time period</label><select id="pper">${periodOptions()}</select>${period === "own" ? `<span><input id="pfrom" type="date" aria-label="From" value="${from}"><span>to</span><input id="pto" type="date" aria-label="To" value="${to}"></span>` : ""}</div>
+    <p><b>${sum("merged")} merged</b> and ${sum("opened")} opened in GSoC orgs${period ? `, ${range(w)}` : ""}.${ext ? ` ${ext} more merged outside GSoC orgs.` : ""}</p>
+    ${items.map(({ r, merged, opened }) => {
+      const list = r.log.filter(x => inside(x[1], w) || inside(x[0], w));
+      return list.length ? `<details><summary>${esc(bySlug[r.o].name)}: ${merged.length} merged, ${opened.length} opened</summary><ul>${list.map(x => `<li><a href="https://github.com/${esc(x[3])}" target="_blank" rel="noopener">${esc(x[4])}</a> <small>${x[1] ? `merged ${day(x[1], true)}` : `${state[x[2]]}, opened ${day(x[0], true)}`}</small></li>`).join("")}</ul></details>` : "";
+    }).join("")}`;
+}
+
+function setPeriod(value, a = from, b = to) {
+  [period, from, to] = [value, a, b];
+  if (period === "own" && !from && !to) [from, to] = [iso(29), iso(0)];
+  $("per").innerHTML = periodOptions();
+  $("own").hidden = period !== "own";
+  $("from").value = from; $("to").value = to;
+  $("so").hidden = !!period;
+  shownM = STEP;
+  drawMembers();
+}
+
 function drawMembers() {
+  if (!members.length) return;  // still loading
   const q = $("q").value.toLowerCase().trim(), slug = $("fo").value;
   const list = members.filter(u => (!band || standing(u) === band) && (!slug || u.orgs.some(r => r.o === slug)) &&
     (!q || [u.l, u.n, ...u.orgs.map(r => bySlug[r.o].name)].join(" ").toLowerCase().includes(q)));
+  const w = dates();
+  if (w) return drawPeriod(list, slug, w);
   const by = $("so").value, spot = r => r?.at?.all ? r.at.rank : 1e9;
   const pick = u => u.orgs.find(x => x.o === slug) || (by === "pos" ? [...u.orgs].sort((a, b) => spot(a) - spot(b)) : by === "all" ? [...u.orgs].sort((a, b) => b.all - a.all) : u.orgs)[0];
   if (by === "all") list.sort((a, b) => (pick(b)?.all || 0) - (pick(a)?.all || 0));
@@ -106,7 +166,13 @@ function show(login) {
     ${u.sug.length ? `<h4>Orgs that match their languages</h4><ul>${u.sug.map(s => `<li><a href="${link(bySlug[s].ideas)}" target="_blank" rel="noopener">${esc(bySlug[s].name)}</a> <small>${plural(bySlug[s].projects.at(-1), "project")} in 2026, target ${bySlug[s].target}</small></li>`).join("")}</ul>` : ""}</section>`;
   $("in").innerHTML = `<header class="dh">${avatar(u, 60)}<div><h2 id="dn">${esc(u.n || u.l)}</h2><a href="https://github.com/${esc(u.l)}" target="_blank" rel="noopener">github.com/${esc(u.l)}</a></div><button id="x">Close</button></header>
     <p class="note">${facts.map(esc).join(" · ")}</p>
-    ${u.sel ? `<p><b>Selected for GSoC 2026</b> with ${esc(u.sel.org)}: ${esc(u.sel.title)}. Check the GSoC rules before applying for another term.</p>` : ""}${rows}${start}`;
+    ${u.sel ? `<p><b>Selected for GSoC 2026</b> with ${esc(u.sel.org)}: ${esc(u.sel.title)}. Check the GSoC rules before applying for another term.</p>` : ""}<section class="act" id="act"></section>${rows}${start}`;
+  const drawAct = () => {
+    $("act").innerHTML = activity(u);
+    $("pper").onchange = e => { setPeriod(e.target.value); drawAct(); $("pper").focus(); };
+    for (const id of ["pfrom", "pto"]) if ($(id)) $(id).onchange = () => { setPeriod("own", $("pfrom").value, $("pto").value); drawAct(); $(id).focus(); };
+  };
+  drawAct();
   $("x").onclick = () => $("dlg").close();
   if (!$("dlg").open) $("dlg").showModal();
   $("dlg").scrollTop = 0;
@@ -144,10 +210,13 @@ function fill() {
   $("osum").textContent = `All ${orgs.length} orgs from ${meta.year}. ${meta.announced ? `The ${meta.year + 1} list is out, and each card says if the org is on it.` : `The ${meta.year + 1} list is announced on ${day(t.org_announce_public)}, so treat every org as likely, not certain.`}`;
   $("zero").textContent = `Of ${num(meta.measured)} past contributors measured, ${num(meta.measured - meta.active)} had no merged PR we could find in their org that season. The target is a goal to aim for, not a requirement.`;
   $("rets").textContent = `Based on who came back in 2025 and 2026: ${meta.back[3]}% of orgs with three or more years in a row returned, ${meta.back[2]}% with two, and ${meta.back[1]}% with one.`;
-  $("upd").textContent = `Checked GitHub on ${new Date(meta.updated).toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit", hour12: true })}, and again about every 30 minutes.`;
+  $("upd").textContent = `Checked GitHub on ${new Date(meta.updated).toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit", hour12: true })}.`;
 }
 
 $("q").oninput = $("fo").onchange = $("so").onchange = () => { shownM = STEP; drawMembers(); };
+$("per").innerHTML = periodOptions();
+$("per").onchange = e => setPeriod(e.target.value);
+$("from").onchange = $("to").onchange = () => setPeriod("own", $("from").value, $("to").value);
 $("oq").oninput = $("os").onchange = () => { shownO = 18; drawOrgs(); };
 $("mm").onclick = () => { shownM += 48; drawMembers(); };
 $("om").onclick = () => { shownO += 48; drawOrgs(); };
@@ -175,7 +244,7 @@ async function load(url) {
   const r = await fetch(url, { cache: "no-cache", signal: AbortSignal.timeout(12000) });
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
   const d = await r.json();
-  if (d.meta.v !== 1) throw new Error(`${url}: made for another version of this page`);
+  if (d.meta.v !== 2) throw new Error(`${url}: made for another version of this page`);
   return d;
 }
 

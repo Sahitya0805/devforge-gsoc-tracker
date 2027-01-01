@@ -150,14 +150,14 @@ def main(now=None):
     standing = {repo: table(saved[repo], who) for repo, who in club.items() if repo in saved}
     members = []
     for key, u in raw["people"].items():
-        groups, elsewhere = collections.defaultdict(list), 0
+        groups, elsewhere = collections.defaultdict(list), []
         for p in u["prs"]:
             if p["owner"] == key:
                 continue
             if p["owner"] in by_owner:
                 groups[by_owner[p["owner"]]].append(p)
             elif p["state"] == "MERGED":
-                elsewhere += 1
+                elsewhere.append(p["merged"][:10])
         rows = []
         for slug, prs in groups.items():
             split = {s: [p for p in prs if p["state"] == s] for s in ("MERGED", "OPEN", "CLOSED")}
@@ -165,6 +165,9 @@ def main(now=None):
             fresh = sum(p["merged"][:10] >= season for p in m)
             rows.append({"o": slug, "m": fresh, "all": len(m), "op": len(o), "cl": len(c), "band": band_of(len(m), len(o), orgs[slug]),
                          "last": max(p["created"] for p in prs)[:10], "tips": tips(orgs[slug], len(m), o, c, prs, now, deadline),
+                         # Every PR, newest first: [day opened, day merged or null, state, link after github.com/, title]
+                         "log": [[p["created"][:10], (p["merged"] or "")[:10] or None, p["state"][0], p["url"].split("github.com/")[1], p["title"]]
+                                 for p in sorted(prs, key=lambda p: p["created"], reverse=True)],
                          "prs": [{"t": p["title"], "u": p["url"], "s": p["size"]} for p in sorted(m, key=lambda p: -p["size"])[:3]]})
         for r in rows:
             repo = repos[key, r["o"]]
@@ -173,14 +176,14 @@ def main(now=None):
                 r["at"] = {"repo": repo, "rank": place[0], "fresh": place[1], "all": place[2], "m": place[3], "up": place[4], "down": place[5]}
         rows.sort(key=lambda r: (-RANK[r["band"]], -r["all"], -r["op"]))
         members.append({"l": u["login"], "n": u["name"] or u["roster"] or "", "a": u["avatar"], "loc": u["location"] or "", "j": u["created"][:4],
-                        "f": u["followers"], "r": u["repos"], "lang": u["langs"], "src": u["src"], "ext": elsewhere, "orgs": rows,
+                        "f": u["followers"], "r": u["repos"], "lang": u["langs"], "src": u["src"], "ext": len(elsewhere), "extd": sorted(elsewhere, reverse=True), "orgs": rows,
                         "sug": [] if any(r["all"] for r in rows) else suggest(u, orgs), "sel": gsoc["selected"].get(key)})
     members.sort(key=lambda u: (-(RANK[u["orgs"][0]["band"]] if u["orgs"] else -1), -(u["orgs"][0]["all"] if u["orgs"] else 0), -u["ext"], u["l"].lower()))
     then = min(now.date().replace(year=now.year - 1, day=min(now.day, 28)) if now.month == 2 else now.date().replace(year=now.year - 1),
                dt.date.fromisoformat(json.loads((DATA / "benchmark" / f"{gsoc['year']}.json").read_text())["deadline"]))
     groups = lambda counts: [sum(a <= c <= b for c in counts) for a, b in ((0, 0), (1, 2), (3, 9), (10, 24), (25, 10**9))]
     early = [sum(d <= then.isoformat() for d in ds) for ds in dates]
-    meta = {"v": 1, "updated": now.strftime("%Y-%m-%dT%H:%MZ"), "then": then.isoformat(), "year": gsoc["year"], "years": gsoc["years"], "listed": gsoc["listed"],
+    meta = {"v": 2, "updated": now.strftime("%Y-%m-%dT%H:%MZ"), "then": then.isoformat(), "year": gsoc["year"], "years": gsoc["years"], "listed": gsoc["listed"],
             "early": groups(early), "final": groups([len(d) for d in dates]), "measuredLatest": len(dates), "measured": len(overall),
             "active": sum(c > 0 for c in overall), "target": target_of([len(d) for d in dates]), "back": back, "timeline": gsoc["timeline"], "season": season, "announced": past["announced"],
             "expected": round(st.mean(gsoc["listed"][-3:]), -1), "average": round(st.mean(past["totals"].values())), "since": int(min(past["totals"])), "totals": list(past["totals"].values()),
